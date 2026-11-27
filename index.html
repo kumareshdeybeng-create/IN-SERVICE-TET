@@ -5,8 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#1e3a8a" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <title>In-Service TET Prep (প্রাথমিক শিক্ষক প্রস্তুতি)</title>
+  <title>WB In-Service TET 90-Day Prep (100% Free)</title>
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
@@ -32,7 +31,7 @@
     .top-bar {
       background: linear-gradient(90deg, #1e3a8a, #1d4ed8);
       color: #fff;
-      padding: 12px 16px;
+      padding: 11px 14px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -41,27 +40,26 @@
       z-index: 100;
       box-shadow: 0 2px 8px rgba(0,0,0,0.12);
     }
-    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand { display: flex; align-items: center; gap: 9px; }
     .badge-icon {
-      width: 40px; height: 40px; border-radius: 10px;
+      width: 38px; height: 38px; border-radius: 10px;
       background: #facc15; color: #1e3a8a;
       display: flex; align-items: center; justify-content: center;
-      font-size: 20px; font-weight: 700;
+      font-size: 15px; font-weight: 800;
     }
-    .brand-title { font-size: 18px; font-weight: 700; line-height: 1.1; }
+    .brand-title { font-size: 16px; font-weight: 700; line-height: 1.1; }
     .brand-sub { font-size: 11px; opacity: 0.9; }
     .status-pill {
-      display: inline-block; font-size: 10px; padding: 2px 7px; border-radius: 99px;
-      background: #fef3c7; color: #b45309; font-weight: 700; margin-left: 4px;
+      display: inline-block; font-size: 9px; padding: 2px 6px; border-radius: 99px;
+      background: #dcfce7; color: #15803d; font-weight: 700; margin-left: 3px;
     }
-    .status-pill.pro { background: #dcfce7; color: #15803d; }
     .btn-top {
       background: rgba(255,255,255,0.2);
       color: #fff;
       border: 1px solid rgba(255,255,255,0.35);
       border-radius: 8px;
-      padding: 6px 10px;
-      font-size: 12px;
+      padding: 6px 8px;
+      font-size: 11px;
       font-weight: 700;
       cursor: pointer;
     }
@@ -71,12 +69,12 @@
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 16px;
+      padding: 15px;
       margin-bottom: 14px;
       box-shadow: 0 2px 5px rgba(0,0,0,0.03);
     }
     .sec-title { font-size: 16px; font-weight: 700; margin: 0 0 6px; color: var(--primary); }
-    .sec-sub { font-size: 13px; color: var(--muted); margin: 0 0 12px; }
+    .sec-sub { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
 
     select, input, textarea {
       width: 100%;
@@ -92,7 +90,7 @@
     .btn {
       border: none;
       border-radius: 10px;
-      padding: 10px 15px;
+      padding: 10px 14px;
       font-family: inherit;
       font-weight: 700;
       font-size: 14px;
@@ -110,7 +108,7 @@
     .btn-red { background: var(--danger); color: #fff; }
     .btn-outline { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; }
 
-    /* Top Ad Banner inside App */
+    /* High-Visibility Ad Strips */
     .ad-strip {
       background: linear-gradient(135deg, #fffbeb, #fef3c7);
       border: 1.5px solid #f59e0b;
@@ -122,191 +120,126 @@
       justify-content: space-between;
       gap: 10px;
     }
+    .ad-strip.blue-ad {
+      background: linear-gradient(135deg, #eff6ff, #dbeafe);
+      border-color: #3b82f6;
+    }
     .ad-badge {
-      background: #d97706;
-      color: #fff;
-      font-size: 9px;
-      font-weight: 700;
-      padding: 2px 6px;
-      border-radius: 4px;
-      display: inline-block;
-      margin-bottom: 2px;
+      background: #d97706; color: #fff; font-size: 9px; font-weight: 700;
+      padding: 2px 6px; border-radius: 4px; display: inline-block; margin-bottom: 2px;
+    }
+    .blue-ad .ad-badge { background: #1d4ed8; }
+
+    /* Suggestion / WhatsApp Request Card */
+    .req-card {
+      background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+      border: 1.5px solid #34d399;
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 14px;
     }
 
-    /* Subject Pills */
-    .pills { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+    .pills { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
     .pill {
-      padding: 7px 12px;
-      border-radius: 99px;
-      border: 1px solid #cbd5e1;
-      background: #fff;
-      font-family: inherit;
-      font-size: 12px;
-      font-weight: 700;
-      color: #475569;
-      cursor: pointer;
+      padding: 7px 11px; border-radius: 99px; border: 1px solid #cbd5e1;
+      background: #fff; font-family: inherit; font-size: 12px; font-weight: 700;
+      color: #475569; cursor: pointer;
     }
     .pill.active { background: var(--primary); color: #fff; border-color: var(--primary); }
 
-    /* Syllabus Accordion */
-    .syl-card {
-      border: 1px solid var(--border);
+    /* QA & Math Cards */
+    .qa-card {
+      border: 1px solid #cbd5e1;
       border-radius: 12px;
-      margin-bottom: 10px;
-      overflow: hidden;
-    }
-    .syl-head {
-      background: #f1f5f9;
-      padding: 12px 14px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      cursor: pointer;
-      font-weight: 700;
-      font-size: 15px;
-    }
-    .syl-body { padding: 12px 14px; display: none; background: #fff; }
-    .syl-body.open { display: block; }
-    .topic-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 8px 0;
-      border-bottom: 1px dashed #e2e8f0;
-      font-size: 14px;
-    }
-    .topic-row:last-child { border-bottom: none; }
-    .topic-chk { width: 18px; height: 18px; accent-color: var(--success); cursor: pointer; }
-
-    /* PDF Notes Cards */
-    .note-card {
-      border: 1px solid #bfdbfe;
-      background: #eff6ff;
-      border-radius: 12px;
-      padding: 14px;
-      margin-bottom: 12px;
-    }
-    .note-card.locked-note {
-      background: #f8fafc;
-      border-color: #cbd5e1;
-    }
-    .note-tag {
-      display: inline-block;
-      background: var(--primary);
-      color: #fff;
-      font-size: 10px;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 99px;
-      margin-bottom: 4px;
-    }
-    .note-title { font-size: 15px; font-weight: 700; margin: 2px 0 6px; }
-    .note-desc {
-      font-size: 13px;
-      color: #1e293b;
-      line-height: 1.65;
-      background: rgba(255,255,255,0.85);
-      padding: 10px 12px;
-      border-radius: 8px;
-      margin-bottom: 10px;
-      white-space: pre-line;
-    }
-    .note-actions { display: flex; gap: 8px; flex-wrap: wrap; }
-
-    /* Mock Test UI */
-    .timer-bar {
-      background: #fef3c7;
-      border: 1px solid #fcd34d;
-      color: #92400e;
-      padding: 8px 12px;
-      border-radius: 10px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-weight: 700;
-      font-size: 14px;
-      margin-bottom: 12px;
-    }
-    .q-box {
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px;
+      padding: 13px;
       margin-bottom: 12px;
       background: #fff;
     }
-    .q-text { font-size: 15px; font-weight: 700; margin-bottom: 10px; }
-    .opt-label {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 9px 12px;
-      border: 1px solid #cbd5e1;
-      border-radius: 8px;
-      margin-bottom: 6px;
-      cursor: pointer;
-      font-size: 14px;
+    .qa-card.cdp-c { border-left: 4px solid #7c3aed; background: #faf5ff; }
+    .qa-card.bn-c { border-left: 4px solid #059669; background: #f0fdf4; }
+    .qa-card.en-c { border-left: 4px solid #2563eb; background: #eff6ff; }
+    .qa-card.math-c { border-left: 4px solid #d97706; background: #fffbeb; }
+    .qa-card.evs-c { border-left: 4px solid #0891b2; background: #ecfeff; }
+
+    .qa-tag {
+      display: inline-block; font-size: 10px; font-weight: 700;
+      padding: 2px 8px; border-radius: 99px; background: var(--primary); color: #fff;
+      margin-bottom: 5px;
     }
-    .opt-label.correct-ans { background: #dcfce7; border-color: #22c55e; font-weight: 700; }
-    .opt-label.wrong-ans { background: #fee2e2; border-color: #ef4444; }
-    .exp-box {
-      display: none;
+    .qa-q { font-size: 15px; font-weight: 700; margin: 2px 0 6px; color: #0f172a; }
+    .qa-a { font-size: 14px; font-weight: 700; color: #15803d; margin-bottom: 6px; }
+    .qa-exp {
+      font-size: 13px; color: #334155; background: rgba(255,255,255,0.9);
+      padding: 8px 10px; border-radius: 8px; line-height: 1.6; white-space: pre-line;
+    }
+    .math-shortcut {
       margin-top: 8px;
+      background: #fef3c7;
+      border: 1px dashed #d97706;
       padding: 8px 10px;
-      background: #f8fafc;
-      border-left: 3px solid var(--primary);
-      font-size: 12px;
-      color: #334155;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #92400e;
     }
 
-    /* Progress Bar */
+    /* Special Uploaded Media Cards (PDF + Image + Text) */
+    .media-card {
+      border: 1.5px solid #93c5fd;
+      background: #eff6ff;
+      border-radius: 12px;
+      padding: 13px;
+      margin-bottom: 12px;
+    }
+    .media-thumb {
+      width: 100%;
+      max-height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      margin: 8px 0;
+      cursor: pointer;
+    }
+
     .prog-wrap { width: 100%; height: 10px; background: #e2e8f0; border-radius: 99px; overflow: hidden; margin: 8px 0; }
     .prog-fill { height: 100%; background: var(--success); width: 0%; transition: width 0.3s; }
 
-    /* Bottom Nav */
+    /* 5-Tab Bottom Nav */
     .bottom-nav {
       position: fixed; bottom: 0; left: 0; right: 0;
       background: #fff; border-top: 1px solid var(--border);
-      display: grid; grid-template-columns: repeat(4, 1fr);
-      padding: 6px 4px; z-index: 90;
+      display: grid; grid-template-columns: repeat(5, 1fr);
+      padding: 6px 2px; z-index: 90;
     }
     .nav-btn {
-      background: none; border: none; padding: 6px 2px;
+      background: none; border: none; padding: 6px 1px;
       display: flex; flex-direction: column; align-items: center; gap: 3px;
-      font-family: inherit; font-size: 11px; font-weight: 600; color: var(--muted);
+      font-family: inherit; font-size: 10px; font-weight: 600; color: var(--muted);
       cursor: pointer;
     }
     .nav-btn.active { color: var(--primary); font-weight: 700; }
-    .nav-icon { font-size: 18px; }
+    .nav-icon { font-size: 17px; }
 
     .pane { display: none; }
     .pane.active { display: block; }
 
-    /* Modals */
     .modal {
-      position: fixed; inset: 0; background: rgba(15,23,42,0.82);
+      position: fixed; inset: 0; background: rgba(15,23,42,0.85);
       display: none; align-items: center; justify-content: center;
       padding: 14px; z-index: 200;
     }
     .modal.open { display: flex; }
-    .modal-inner {
-      background: #fff; border-radius: 14px; width: 100%; max-width: 680px;
-      height: 86vh; display: flex; flex-direction: column; overflow: hidden;
-    }
     .modal-box-sm {
       background: #fff; border-radius: 16px; max-width: 420px; width: 100%;
       padding: 20px; text-align: center; box-shadow: 0 20px 35px rgba(0,0,0,0.25);
     }
-    .modal-head {
+    .modal-viewer {
+      background: #fff; border-radius: 14px; width: 100%; max-width: 680px;
+      height: 86vh; display: flex; flex-direction: column; overflow: hidden;
+    }
+    .modal-viewer-head {
       padding: 10px 14px; background: #1e293b; color: #fff;
       display: flex; justify-content: space-between; align-items: center; font-size: 14px; font-weight: 700;
-    }
-    .modal-frame { flex: 1; border: none; width: 100%; }
-    .sponsor-box {
-      background: linear-gradient(135deg, #eff6ff, #dbeafe);
-      border: 2px solid var(--primary);
-      border-radius: 12px;
-      padding: 12px;
-      margin: 12px 0;
     }
   </style>
 </head>
@@ -316,11 +249,11 @@
     <div class="brand">
       <div class="badge-icon">TET</div>
       <div>
-        <div class="brand-title">In-Service TET <span class="status-pill" id="proBadge">FREE</span></div>
-        <div class="brand-sub">WB Primary Teacher • নোটস ও মক টেস্ট</div>
+        <div class="brand-title">WB In-Service TET <span class="status-pill">100% FREE</span></div>
+        <div class="brand-sub">৯০ দিন প্রস্তুতি • PDF ও ছবিসহ সাজেশন</div>
       </div>
     </div>
-    <div style="display:flex;gap:6px;">
+    <div style="display:flex;gap:5px;">
       <button class="btn-top" id="btnShareApp">📤 Share</button>
       <button class="btn-top" id="btnInstall">📲 Install</button>
     </div>
@@ -328,155 +261,181 @@
 
   <main class="container">
 
-    <!-- SPONSORED / MONETIZATION TOP BANNER -->
+    <!-- TOP SPONSORED BANNER (MONETAG) -->
     <div class="ad-strip" id="topAdBanner">
       <div style="flex:1;">
-        <span class="ad-badge">SPONSORED / বিশেষ অফার</span>
-        <div style="font-size:13px;font-weight:700;color:#92400e;" id="topAdTitle">👑 TET Pro Pass — সব PDF নোটস ও মক টেস্ট আনলক করুন!</div>
-        <div style="font-size:11px;color:#475569;" id="topAdDesc">কোনো বিজ্ঞাপন ছাড়াই সম্পূর্ণ সিলেবাস ও ৪টি প্রিমিয়াম PDF নোটস পান মাত্র ₹৯৯ টাকায়।</div>
+        <span class="ad-badge">SPONSORED AD</span>
+        <div style="font-size:13px;font-weight:700;color:#92400e;" id="topAdTitle">🎁 ফ্রি স্টাডি মেটেরিয়াল ও স্পন্সর অফার দেখুন!</div>
+        <div style="font-size:11px;color:#475569;">অ্যাপটি সবার জন্য ১০০% ফ্রি রাখতে স্পন্সর বিজ্ঞাপনে ক্লিক করে সাপোর্ট করুন।</div>
       </div>
-      <a id="topAdBtn" href="#" target="_blank" class="btn btn-yellow" style="padding:7px 11px;font-size:12px;white-space:nowrap;">👉 দেখুন</a>
+      <a id="topAdBtn" href="#" target="_blank" class="btn btn-yellow" style="padding:7px 10px;font-size:12px;white-space:nowrap;">👉 দেখুন</a>
     </div>
 
-    <!-- TAB 1: SYLLABUS TRACKER -->
-    <section class="pane active" id="pane-syllabus">
+    <!-- TAB 1: 90-DAYS ACTIVITY PLAN -->
+    <section class="pane active" id="pane-90days">
       <div class="card">
         <div style="display:flex;justify-content:space-between;align-items:center;">
-          <h3 class="sec-title" style="margin:0;">📊 সিলেবাস প্রস্তুতির অগ্রগতি</h3>
-          <span style="font-weight:700;color:var(--success);font-size:14px;" id="progressText">0% সম্পন্ন</span>
+          <h3 class="sec-title" style="margin:0;">📅 ৯০ দিনের ডেইলি স্টাডি প্ল্যান</h3>
+          <span style="font-weight:700;color:var(--success);font-size:13px;" id="dayProgressText">0 / 90 দিন সম্পন্ন</span>
         </div>
-        <div class="prog-wrap"><div class="prog-fill" id="progressFill"></div></div>
-        <p class="sec-sub" style="margin:4px 0 0;">নিচের প্রতিটি বিষয়ের টপিক পড়া শেষ হলে পাশে টিক (✓) দিন</p>
+        <div class="prog-wrap"><div class="prog-fill" id="dayProgressFill"></div></div>
+        <p class="sec-sub" style="margin:4px 0 8px;">দিন ১–২ ফ্রি • পরের সব দিন (Day 3–90) ছোট বিজ্ঞাপন দেখে একদম ফ্রি আনলক করুন</p>
+
+        <div class="pills" id="monthPills">
+          <button class="pill active" data-m="1">Month 1 (1–30)</button>
+          <button class="pill" data-m="2">Month 2 (31–60)</button>
+          <button class="pill" data-m="3">Month 3 (61–90)</button>
+        </div>
+
+        <select id="daySelect"></select>
       </div>
 
-      <div id="syllabusContainer"></div>
+      <div id="dailyContentArea"></div>
+
+      <div style="display:flex;gap:8px;margin-bottom:14px;">
+        <button class="btn btn-outline" style="flex:1;" id="btnPrevDay">⬅️ আগের দিন</button>
+        <button class="btn btn-green" style="flex:2;" id="btnCompleteDay">✅ পাঠ সম্পন্ন করুন</button>
+        <button class="btn btn-outline" style="flex:1;" id="btnNextDay">পরের দিন ➡️</button>
+      </div>
+
+      <!-- WHATSAPP DEMAND / SUGGESTION BOX (8513876751) -->
+      <div class="req-card">
+        <h3 class="sec-title" style="color:#065f46;">💬 আপনার চাহিদা ও সাজেশন জানান (WhatsApp)</h3>
+        <p class="sec-sub" style="margin-bottom:8px;">কোনো নির্দিষ্ট অধ্যায়ের PDF, অঙ্কের শর্টকাট বা সাজেশন লাগলে নিচে লিখে পাঠান—সরাসরি WhatsApp-এ পৌঁছে যাবে এবং পরের আপডেটেই অ্যাপে যুক্ত হবে!</p>
+        <input type="text" id="userSuggestionInput" placeholder="যেমন: ভগ্নাংশের অঙ্ক বা বাংলা ব্যাকরণের সাজেশন PDF চাই..." />
+        <button class="btn btn-green" style="width:100%;" id="btnSendSuggestionWA">📲 WhatsApp-এ সাজেশন পাঠান (8513876751)</button>
+      </div>
     </section>
 
-    <!-- TAB 2: PDF NOTES LIBRARY (PRE-LOADED FROM YOUR 4 PDFs) -->
-    <section class="pane" id="pane-notes">
+    <!-- TAB 2: SUBJECT-WISE Q&A + MATH DETAILS & SHORTCUTS -->
+    <section class="pane" id="pane-subjects">
       <div class="card">
-        <h3 class="sec-title">📚 বিষয়ভিত্তিক PDF নোটস লাইব্রেরি</h3>
-        <p class="sec-sub">আপনার আপলোড করা ৪টি PDF-এর মূল নোটস সিলেবাস অনুযায়ী সাজানো রয়েছে</p>
+        <h3 class="sec-title">📚 বিষয়ভিত্তিক প্রশ্নোত্তর, ব্যাখ্যা ও Math Shortcut</h3>
+        <p class="sec-sub">WB Govt Primary TET সিলেবাস অনুযায়ী প্রতিটি বিষয়ের সহজ প্রশ্নোত্তর ও ব্যাখ্যা</p>
 
-        <div class="pills" id="noteSubjectPills">
-          <button class="pill active" data-sub="ALL">সব বিষয়</button>
-          <button class="pill" data-sub="CDP">শিশু মনস্তত্ত্ব (CDP)</button>
-          <button class="pill" data-sub="Bengali">বাংলা (Bengali)</button>
-          <button class="pill" data-sub="English">ইংরেজি (English)</button>
-          <button class="pill" data-sub="Math">গণিত (Math)</button>
-          <button class="pill" data-sub="EVS">পরিবেশ (EVS)</button>
+        <div class="pills" id="subFilterPills">
+          <button class="pill active" data-sub="MATH">🔢 গণিত (Details + Shortcut)</button>
+          <button class="pill" data-sub="CDP">🧠 শিশু মনস্তত্ত্ব</button>
+          <button class="pill" data-sub="BN">🇧🇩 বাংলা</button>
+          <button class="pill" data-sub="EN">🇬🇧 ইংরেজি</button>
+          <button class="pill" data-sub="EVS">🌿 পরিবেশ</button>
         </div>
 
-        <div id="notesList"></div>
+        <div id="subjectQaList"></div>
       </div>
     </section>
 
-    <!-- TAB 3: MOCK TEST (WITH QUESTIONS FROM YOUR PDFs + DUAL ADS) -->
+    <!-- TAB 3: SPECIAL PDF, IMAGE & SUGGESTION LIBRARY -->
+    <section class="pane" id="pane-uploads">
+      <div class="card">
+        <h3 class="sec-title">📂 স্পেশাল সাজেশন, PDF ও ছবি লাইব্রেরি</h3>
+        <p class="sec-sub">পরীক্ষার্থীদের চাহিদা অনুযায়ী আপলোড করা সব PDF, হাতে লেখা নোটসের ছবি এবং সাজেশন এখানে পাবেন</p>
+
+        <div class="pills" id="mediaFilterPills">
+          <button class="pill active" data-mcat="ALL">সবগুলো</button>
+          <button class="pill" data-mcat="PDF">📄 PDF নোটস</button>
+          <button class="pill" data-mcat="IMAGE">🖼️ নোটসের ছবি</button>
+          <button class="pill" data-mcat="TEXT">📝 সাজেশন</button>
+        </div>
+
+        <div id="specialMediaList"></div>
+      </div>
+
+      <!-- Ad Strip Inside Library -->
+      <div class="ad-strip blue-ad">
+        <div style="flex:1;">
+          <span class="ad-badge">SPONSORED</span>
+          <div style="font-size:13px;font-weight:700;color:#1e3a8a;">🔥 নতুন ফ্রি TET প্র্যাকটিস সেট ও অফার</div>
+        </div>
+        <a id="midLibAdBtn" href="#" target="_blank" class="btn btn-primary" style="width:auto;padding:6px 11px;font-size:12px;">👉 দেখুন</a>
+      </div>
+    </section>
+
+    <!-- TAB 4: MOCK TEST -->
     <section class="pane" id="pane-mock">
       <div class="card" id="mockSetupCard">
-        <h3 class="sec-title">📝 অনলাইন মক টেস্ট (CBT Practice)</h3>
-        <p class="sec-sub">আপনার PDF নোটস ও TET সিলেবাস থেকে বাছাই করা প্রশ্ন নিয়ে মক টেস্ট দিন</p>
-
-        <label style="font-size:13px;font-weight:700;">বিষয় নির্বাচন করুন:</label>
-        <select id="mockSubjectSelect">
-          <option value="ALL">ফুল মক টেস্ট (সব বিষয় মিলিয়ে - ২৫টি প্রশ্ন)</option>
-          <option value="CDP">শিশু মনস্তত্ত্ব ও পেডাগগি (CDP - রুশো, জোন্স, পিঁয়াজেঁ, ভাইগটস্কি)</option>
-          <option value="Bengali">বাংলা ও পেডাগগি (LSRW, সরব ও নীরব পাঠ, স্কিমিং-স্ক্যানিং)</option>
-          <option value="English">ইংরেজি ও পেডাগগি (CLT, LAD, Skimming, NEP 2020)</option>
-          <option value="Math">গণিত ও পেডাগগি (Mathematics)</option>
+        <h3 class="sec-title">⏱️ অনলাইন মক টেস্ট (CBT Practice)</h3>
+        <p class="sec-sub">প্রতিদিন অনুশীলন শেষে সময় ধরে মক টেস্ট দিয়ে নিজেকে যাচাই করুন</p>
+        <select id="mockSubSelect">
+          <option value="ALL">ফুল মক টেস্ট (সব ৫টি বিষয় মিলিয়ে)</option>
+          <option value="CDP">শিশু মনস্তত্ত্ব (CDP)</option>
+          <option value="BN">বাংলা (Bengali)</option>
+          <option value="EN">ইংরেজি (English)</option>
+          <option value="MATH">গণিত (Mathematics)</option>
           <option value="EVS">পরিবেশ বিদ্যা (EVS)</option>
         </select>
-
         <button class="btn btn-primary" id="btnStartMock">▶️ মক টেস্ট শুরু করুন</button>
       </div>
 
       <div id="mockActiveArea" style="display:none;">
-        <div class="timer-bar">
-          <span id="mockTitleLabel">মক টেস্ট চলছে</span>
-          <span>⏱️ সময়: <span id="mockTimer">15:00</span></span>
+        <div style="background:#fef3c7;border:1px solid #fcd34d;color:#92400e;padding:8px 12px;border-radius:10px;display:flex;justify-content:space-between;font-weight:700;margin-bottom:12px;">
+          <span id="mockTitleLbl">মক টেস্ট চলছে</span>
+          <span>⏱️ <span id="mockTimerLbl">10:00</span></span>
         </div>
-        <div id="questionsContainer"></div>
-        <button class="btn btn-green" style="width:100%;padding:13px;font-size:15px;" id="btnSubmitMock">✅ পরীক্ষা সাবমিট করুন ও স্কোর দেখুন</button>
+        <div id="mockQContainer"></div>
+        <button class="btn btn-green" style="width:100%;padding:13px;" id="btnSubmitMock">✅ সাবমিট করুন ও স্কোর দেখুন</button>
       </div>
 
       <div class="card" id="mockResultCard" style="display:none;text-align:center;">
-        <div style="font-size:36px;">🏆</div>
-        <h3 style="margin:6px 0;" id="resultScoreText">আপনার স্কোর: 0 / 0</h3>
-        <p style="font-size:13px;color:var(--muted);" id="resultAccuracyText">সঠিক উত্তর: 0% • নিচে প্রতিটি প্রশ্নের সঠিক উত্তর ও ব্যাখ্যা দেখুন</p>
+        <div style="font-size:34px;">🏆</div>
+        <h3 id="mockScoreText" style="margin:6px 0;">আপনার স্কোর: 0 / 0</h3>
         <button class="btn btn-yellow" id="btnRetakeMock">🔄 আবার মক টেস্ট দিন</button>
       </div>
     </section>
 
-    <!-- TAB 4: STUDIO (MONETIZATION + ADD NOTES/QUESTIONS) -->
-    <section class="pane" id="pane-add">
+    <!-- TAB 5: SHARE & ADMIN QUICK-UPDATE STUDIO (PDF + IMAGE + TEXT + 1-CLICK EXPORT) -->
+    <section class="pane" id="pane-admin">
       <div class="card">
-        <h3 class="sec-title">👑 TET Pro Membership (₹৯৯)</h3>
-        <p class="sec-sub">কোনো বিজ্ঞাপন ছাড়াই সব নোটস ও মক টেস্ট আনলক করতে শিক্ষকদের জন্য Pro মেম্বারশিপ।</p>
-        <button class="btn btn-orange" id="btnOpenProModal">🔓 ₹৯৯ দিয়ে TET Pro আনলক করুন</button>
+        <h3 class="sec-title">📤 শিক্ষকদের গ্রুপে অ্যাপটি শেয়ার করুন</h3>
+        <p class="sec-sub">যত বেশি পরীক্ষার্থী এই ফ্রি অ্যাপটি ব্যবহার করবেন, আপনার বিজ্ঞাপন থেকে আয় তত বেশি বাড়বে!</p>
+        <button class="btn btn-green" style="width:100%;" id="btnShareApp2">📲 WhatsApp-এ শেয়ার করুন</button>
       </div>
 
-      <div class="card">
-        <h3 class="sec-title">➕ নতুন PDF নোট যোগ করুন</h3>
-        <select id="addNoteSubject">
-          <option value="CDP">শিশু মনস্তত্ত্ব ও পেডাগগি (CDP)</option>
-          <option value="Bengali">বাংলা (Bengali)</option>
-          <option value="English">ইংরেজি (English)</option>
-          <option value="Math">গণিত (Mathematics)</option>
-          <option value="EVS">পরিবেশ বিদ্যা (EVS)</option>
-        </select>
-        <input type="text" id="addNoteTopic" placeholder="অধ্যায় / টপিকের নাম লিখুন" />
-        <textarea id="addNoteSummary" rows="3" placeholder="গুরুত্বপূর্ণ নোট বা সারসংক্ষেপ লিখুন..."></textarea>
-        <input type="text" id="addNoteLink" placeholder="Google Drive PDF লিংক দিন (ঐচ্ছিক)" />
-        <input type="file" id="addNoteFile" accept="application/pdf" />
-        <button class="btn btn-primary" id="btnSavePdfNote">💾 নোট সেভ করুন</button>
-      </div>
-
-      <div class="card">
-        <h3 class="sec-title">➕ মক টেস্টে নতুন প্রশ্ন (MCQ) যোগ করুন</h3>
-        <select id="addQSub">
-          <option value="CDP">শিশু মনস্তত্ত্ব (CDP)</option>
-          <option value="Bengali">বাংলা (Bengali)</option>
-          <option value="English">ইংরেজি (English)</option>
-          <option value="Math">গণিত (Mathematics)</option>
-          <option value="EVS">পরিবেশ বিদ্যা (EVS)</option>
-        </select>
-        <input type="text" id="addQText" placeholder="প্রশ্নটি লিখুন..." />
-        <input type="text" id="addOptA" placeholder="অপশন A" />
-        <input type="text" id="addOptB" placeholder="অপশন B" />
-        <input type="text" id="addOptC" placeholder="অপশন C" />
-        <input type="text" id="addOptD" placeholder="অপশন D" />
-        <select id="addCorrectOpt">
-          <option value="0">সঠিক উত্তর: অপশন A</option>
-          <option value="1">সঠিক উত্তর: অপশন B</option>
-          <option value="2">সঠিক উত্তর: অপশন C</option>
-          <option value="3">সঠিক উত্তর: অপশন D</option>
-        </select>
-        <input type="text" id="addQExp" placeholder="সঠিক উত্তরের সংক্ষিপ্ত ব্যাখ্যা" />
-        <button class="btn btn-yellow" style="width:100%;" id="btnSaveNewQ">+ প্রশ্ন যুক্ত করুন</button>
-      </div>
-
-      <!-- ADMIN MONETIZATION STUDIO -->
       <div class="card" style="background:#f1f5f9;">
-        <h3 class="sec-title">⚙️ Admin Income & Ad Settings (শিক্ষক প্যানেল)</h3>
-        <p class="sec-sub">আপনার Monetag লিংক, UPI পেমেন্ট লিংক ও স্পন্সর ব্যানার এখান থেকে নিয়ন্ত্রণ করুন।</p>
-        <button class="btn" style="background:#0f172a;color:#fff;width:100%;" id="btnOpenAdmin">🔐 Admin Studio খুলুন (PIN: 1234)</button>
+        <h3 class="sec-title">⚙️ Admin Quick-Update & Ad Studio (PIN: 1234)</h3>
+        <p class="sec-sub">ফোন থেকেই যেকোনো PDF, নোটসের ছবি (Image) বা সাজেশন আপলোড করুন এবং ১ ক্লিকে সবার জন্য আপডেট করুন।</p>
+        <button class="btn" style="background:#0f172a;color:#fff;width:100%;" id="btnOpenAdmin">🔐 Admin Studio খুলুন</button>
 
-        <div id="adminPanel" style="display:none;margin-top:14px;border-top:1px solid #cbd5e1;padding-top:14px;">
-          <label style="font-size:12px;font-weight:700;">₹৯৯ পেমেন্ট / UPI লিংক:</label>
-          <input type="text" id="adminPayLink" />
-          <label style="font-size:12px;font-weight:700;">Monetag Direct Ad Link (ডলার আয়ের জন্য):</label>
-          <input type="text" id="adminAdLink" />
-          <label style="font-size:12px;font-weight:700;">স্পন্সর ব্যানার শিরোনাম:</label>
-          <input type="text" id="adminBannerTitle" />
-          <label style="font-size:12px;font-weight:700;">স্পন্সর ব্যানার বিবরণ:</label>
-          <input type="text" id="adminBannerDesc" />
-          <label style="font-size:12px;font-weight:700;">স্পন্সর ব্যানার ক্লিক লিংক:</label>
-          <input type="text" id="adminBannerUrl" />
-          <button class="btn btn-primary" id="btnSaveAdminSettings" style="margin-bottom:10px;">Save Income & Ad Settings</button>
+        <div id="adminPanel" style="display:none;margin-top:12px;border-top:1px solid #cbd5e1;padding-top:12px;">
+          <!-- UPLOAD PDF / IMAGE / TEXT -->
+          <div style="background:#fff;border:1.5px solid #2563eb;border-radius:12px;padding:12px;margin-bottom:14px;">
+            <h4 style="margin:0 0 8px;color:#1e3a8a;">⚡ ১. নতুন PDF, ছবি (Image) বা সাজেশন আপলোড করুন</h4>
+            <select id="upSubject">
+              <option value="CDP">🧠 শিশু মনস্তত্ত্ব (CDP)</option>
+              <option value="MATH">🔢 গণিত (Math)</option>
+              <option value="BN">🇧🇩 বাংলা (Bengali)</option>
+              <option value="EN">🇬🇧 ইংরেজি (English)</option>
+              <option value="EVS">🌿 পরিবেশ বিদ্যা (EVS)</option>
+              <option value="SUGGESTION">⭐ স্পেশাল সাজেশন (All)</option>
+            </select>
+            <input type="text" id="upTitle" placeholder="নোট বা সাজেশনের শিরোনাম লিখুন" />
+            <textarea id="upText" rows="3" placeholder="সংক্ষিপ্ত সাজেশন বা বিবরণ লিখুন (ঐচ্ছিক)..."></textarea>
+            <input type="text" id="upDriveLink" placeholder="Google Drive PDF লিংক (বড় PDF হলে দিন)" />
+            <label style="font-size:11px;font-weight:700;display:block;margin-bottom:4px;">📄 ফোন থেকে সরাসরি PDF ফাইল বাছুন (সর্বোচ্চ ৩ MB):</label>
+            <input type="file" id="upPdfFile" accept="application/pdf" />
+            <label style="font-size:11px;font-weight:700;display:block;margin-bottom:4px;">🖼️ অথবা নোটসের ছবি (Photo/Image) আপলোড করুন:</label>
+            <input type="file" id="upImgFile" accept="image/*" />
+            <button class="btn btn-primary" id="btnAddMediaItem">+ অ্যাপে যুক্ত করুন</button>
+          </div>
 
-          <div style="display:flex;gap:8px;margin-top:8px;">
-            <input type="text" id="adminNewPin" placeholder="নতুন PIN লিখুন" maxlength="8" style="margin:0;" />
-            <button class="btn btn-yellow" id="btnChangePin" style="white-space:nowrap;">Change PIN</button>
+          <!-- AD SETTINGS -->
+          <div style="background:#fff;border:1px solid #cbd5e1;border-radius:12px;padding:12px;margin-bottom:14px;">
+            <h4 style="margin:0 0 8px;color:#0f172a;">💰 ২. Monetag অ্যাড ও WhatsApp নম্বর সেটিংস</h4>
+            <label style="font-size:12px;font-weight:700;">Monetag Direct Ad Link:</label>
+            <input type="text" id="adminAdLink" />
+            <label style="font-size:12px;font-weight:700;">টপ ব্যানার শিরোনাম:</label>
+            <input type="text" id="adminBannerTitle" />
+            <label style="font-size:12px;font-weight:700;">WhatsApp সাজেশন নম্বর (91 সহ):</label>
+            <input type="text" id="adminWaNum" />
+            <button class="btn btn-yellow" style="width:100%;" id="btnSaveAdmin">Save Ad Settings</button>
+          </div>
+
+          <!-- 1-CLICK SELF-BAKING EXPORT TO GITHUB -->
+          <div style="background:#fef3c7;border:1.5px solid #f59e0b;border-radius:12px;padding:12px;">
+            <h4 style="margin:0 0 6px;color:#92400e;">🚀 ৩. সব ইউজারের ফোনে একসাথে আপডেট পাঠান</h4>
+            <p style="font-size:12px;color:#78350f;margin:0 0 10px;">নতুন PDF বা ছবি যোগ করার পর নিচের বাটনে চাপলে আপডেট করা <strong>index.html</strong> ডাউনলোড হবে—সেটি GitHub-এ আপলোড করলেই সবার ফোনে চলে যাবে!</p>
+            <button class="btn btn-orange" id="btnExportUpdatedApp">⬇️ আপডেট করা index.html ডাউনলোড করুন</button>
+            <a href="https://github.com/kumareshdeybeng-create/INSERVICE-TET/upload/main" target="_blank" class="btn" style="background:#1e293b;color:#fff;width:100%;margin-top:8px;font-size:13px;">🌐 সরাসরি GitHub Upload পেজ খুলুন</a>
           </div>
         </div>
       </div>
@@ -484,834 +443,513 @@
 
   </main>
 
-  <!-- Bottom Navigation -->
+  <!-- 5-Tab Bottom Navigation -->
   <nav class="bottom-nav">
-    <button class="nav-btn active" data-target="pane-syllabus"><span class="nav-icon">📋</span>সিলেবাস</button>
-    <button class="nav-btn" data-target="pane-notes"><span class="nav-icon">📄</span>PDF নোটস</button>
+    <button class="nav-btn active" data-target="pane-90days"><span class="nav-icon">📅</span>৯০ দিন</button>
+    <button class="nav-btn" data-target="pane-subjects"><span class="nav-icon">📚</span>বিষয় ও Math</button>
+    <button class="nav-btn" data-target="pane-uploads"><span class="nav-icon">📂</span>PDF ও ছবি</button>
     <button class="nav-btn" data-target="pane-mock"><span class="nav-icon">⏱️</span>মক টেস্ট</button>
-    <button class="nav-btn" data-target="pane-add"><span class="nav-icon">👑</span>প্রো ও অ্যাড</button>
+    <button class="nav-btn" data-target="pane-admin"><span class="nav-icon">⚙️</span>অ্যাডমিন</button>
   </nav>
 
-  <!-- Rewarded Ad Unlock Modal (For Premium Notes) -->
-  <div class="modal" id="unlockNoteModal">
+  <!-- Monetag Ad Unlock Modal -->
+  <div class="modal" id="adModal">
     <div class="modal-box-sm">
-      <div style="font-size:34px;">🔒</div>
-      <h3 style="margin:6px 0;" id="unlockNoteTitle">প্রিমিয়াম PDF নোট আনলক করুন</h3>
-      <p style="font-size:13px;color:var(--muted);margin-bottom:12px;">একটি ছোট ১০ সেকেন্ডের বিজ্ঞাপন দেখে এই সম্পূর্ণ নোটটি ফ্রি আনলক করুন, অথবা একসাথে সব নোটস আনলক করুন।</p>
-
-      <div id="adTimerBox" style="display:none;background:#f1f5f9;padding:10px;border-radius:10px;margin-bottom:10px;">
-        <div style="font-weight:700;color:var(--primary);font-size:13px;" id="adTimerText">বিজ্ঞাপন চলছে... ১০ সেকেন্ড অপেক্ষা করুন</div>
-        <div class="prog-wrap"><div class="prog-fill" id="adProgFill"></div></div>
-      </div>
-
-      <button class="btn btn-yellow" style="width:100%;margin-bottom:8px;" id="btnWatchNoteAd">🎬 ১০ সেকেন্ড বিজ্ঞাপন দেখে ফ্রি পড়ুন</button>
-      <button class="btn btn-orange" style="margin-bottom:8px;" id="btnModalProFromNote">👑 সব নোটস ও মক টেস্ট আনলক (₹৯৯)</button>
-      <button class="btn btn-outline" style="width:100%;" id="btnCloseUnlockNote">বন্ধ করুন</button>
+      <div style="font-size:34px;" id="adModalIcon">🎉</div>
+      <h3 style="margin:6px 0;" id="adModalTitle">অ্যাক্টিভিটি সম্পন্ন হয়েছে!</h3>
+      <p style="font-size:13px;color:var(--muted);margin-bottom:14px;" id="adModalDesc">পরবর্তী ধাপে যেতে নিচের বাটনে চাপুন (একটি ছোট স্পন্সর বিজ্ঞাপন খুলবে)।</p>
+      <button class="btn btn-yellow" style="width:100%;margin-bottom:10px;padding:13px;font-size:15px;" id="btnAdContinue">🎬 বিজ্ঞাপন দেখে এগিয়ে যান (Free)</button>
+      <button class="btn btn-outline" style="width:100%;" id="btnCloseAdModal">বন্ধ করুন</button>
     </div>
   </div>
 
-  <!-- Post-Mock Test Income Modal (Custom Sponsor + Monetag) -->
-  <div class="modal" id="postTestAdModal">
-    <div class="modal-box-sm">
-      <div style="font-size:32px;">🎉</div>
-      <h3 style="margin:4px 0;">মক টেস্ট সম্পন্ন হয়েছে!</h3>
-      <p style="font-size:12px;color:var(--muted);margin:0 0 8px;">শিক্ষকদের জন্য বিশেষ স্টাডি মেটেরিয়াল ও অফার:</p>
-
-      <div class="sponsor-box">
-        <span class="ad-badge">SPONSORED</span>
-        <h4 style="margin:4px 0;color:var(--primary);font-size:15px;" id="modalAdTitle">👑 TET Pro Pass — সব PDF নোটস আনলক করুন!</h4>
-        <p style="font-size:12px;color:#1e293b;margin:4px 0 10px;" id="modalAdDesc">কোনো বিজ্ঞাপন ছাড়াই সম্পূর্ণ সিলেবাস ও প্রিমিয়াম নোটস পান মাত্র ₹৯৯ টাকায়।</p>
-        <a id="modalAdLinkBtn" href="#" target="_blank" class="btn btn-primary" style="font-size:13px;">👉 বিস্তারিত দেখুন</a>
+  <!-- In-App PDF / Image Viewer Modal -->
+  <div class="modal" id="viewerModal">
+    <div class="modal-viewer">
+      <div class="modal-viewer-head">
+        <span id="viewerTitle">নোট ভিউয়ার</span>
+        <button class="btn btn-red" style="padding:4px 10px;font-size:12px;" id="btnCloseViewer">✕ বন্ধ করুন</button>
       </div>
-
-      <button class="btn btn-yellow" style="width:100%;margin-bottom:8px;" id="btnMockResultContinue">📊 আমার স্কোর ও ব্যাখ্যা দেখুন (Continue)</button>
-    </div>
-  </div>
-
-  <!-- Pro Payment Modal -->
-  <div class="modal" id="proModal">
-    <div class="modal-box-sm">
-      <div style="font-size:34px;">👑</div>
-      <h3 style="margin:6px 0;">In-Service TET Pro (Lifetime)</h3>
-      <p style="font-size:13px;color:var(--muted);">মাত্র ₹৯৯ টাকা পেমেন্ট করে সব প্রিমিয়াম PDF নোটস ও বিজ্ঞাপনমুক্ত মক টেস্ট আনলক করুন।</p>
-      <a id="payExternalLink" href="upi://pay?pa=8250912381@ikwik&pn=TETPrep&am=99&cu=INR" target="_blank" class="btn btn-orange" style="margin-bottom:12px;">💳 ₹৯৯ পেমেন্ট করুন (UPI)</a>
-      <div style="border-top:1px solid #e2e8f0;padding-top:10px;">
-        <label style="font-size:12px;font-weight:700;display:block;margin-bottom:6px;">অ্যাক্টিভেশন কোড দিন (Demo কোড: TET99):</label>
-        <div style="display:flex;gap:8px;">
-          <input type="text" id="proCodeInput" placeholder="TET99" style="margin:0;" />
-          <button class="btn btn-primary" style="width:auto;" id="btnActivatePro">Unlock</button>
-        </div>
-      </div>
-      <button class="btn btn-outline" style="width:100%;margin-top:10px;" id="btnClosePro">বন্ধ করুন</button>
-    </div>
-  </div>
-
-  <!-- In-App PDF Reader Modal -->
-  <div class="modal" id="pdfModal">
-    <div class="modal-inner">
-      <div class="modal-head">
-        <span id="pdfModalTitle">PDF নোট রিডার</span>
-        <button class="btn btn-red" style="padding:4px 10px;font-size:12px;" id="btnClosePdf">✕ বন্ধ করুন</button>
-      </div>
-      <iframe class="modal-frame" id="pdfViewerFrame"></iframe>
+      <div id="viewerBody" style="flex:1;overflow:auto;background:#0f172a;display:flex;align-items:center;justify-content:center;"></div>
     </div>
   </div>
 
   <script>
-    // ==========================================
-    // 1. MONETIZATION & ADMIN CONFIG
-    // ==========================================
-    const DEFAULT_PAY_LINK = "upi://pay?pa=8250912381@ikwik&pn=TETPrep&am=99&cu=INR";
-    const DEFAULT_AD_LINK = "https://uplcm.com/4/12355529";
-    const DEFAULT_ADMIN_PIN = "1234";
+    /*__BAKED_TET_DATA_START__*/
+    const BAKED_MEDIA_ITEMS = [];
+    const BAKED_SETTINGS = {
+      adLink: "https://uplcm.com/4/12355529",
+      bannerTitle: "🎁 ফ্রি স্টাডি মেটেরিয়াল ও স্পন্সর অফার দেখুন!",
+      waNum: "918513876751"
+    };
+    /*__BAKED_TET_DATA_END__*/
+
+        const CDP_DATA = [{"topic": "Growth & Development", "q": "বৃদ্ধি (Growth) ও বিকাশ (Development)-এর মূল পার্থক্য কী?", "a": "বৃদ্ধি হলো পরিমাণগত (Quantitative) পরিবর্তন (উচ্চতা, ওজন), আর বিকাশ হলো পরিমাণগত ও গুণগত (Qualitative) সামগ্রিক পরিবর্তন।", "exp": "বৃদ্ধি একটি নির্দিষ্ট বয়সে থেমে যায়, কিন্তু বিকাশ জন্ম থেকে মৃত্যু পর্যন্ত জীবনব্যাপী চলে।"}, {"topic": "Cephalocaudal Principle", "q": "মাথা থেকে পায়ের দিকে শিশুর বিকাশকে কোন নীতি বলে?", "a": "Cephalocaudal Principle (মস্তিষ্ক-পাদমুখী নীতি)।", "exp": "শিশু প্রথমে মাথা ও ঘাড়ের নিয়ন্ত্রণ শেখে, তারপর বসা ও শেষে পা দিয়ে হাঁটা শেখে।"}, {"topic": "Piaget's Theory", "q": "Jean Piaget-এর মতে কোন স্তরে শিশুর মধ্যে Conservation (সংরক্ষণ) ও Reversibility আসে?", "a": "Concrete Operational Stage (৭–১১ বছর)।", "exp": "Preoperational stage (২–৭ বছর)-এ শিশু আকৃতি বদলালে পরিমাণ বদলে গেছে মনে করে, কিন্তু ৭–১১ বছরে যুক্তি দিয়ে বুঝতে পারে পরিমাণ একই আছে।"}, {"topic": "Vygotsky's ZPD", "q": "Lev Vygotsky-এর মতে ZPD (Zone of Proximal Development) কী?", "a": "শিশু একা যা করতে পারে এবং দক্ষ ব্যক্তির সাহায্যে যা করতে পারে—এই দুইয়ের মধ্যবর্তী ক্ষেত্র।", "exp": "এই ক্ষেত্রটিতে শিক্ষক বা সহপাঠী (MKO) যে সাময়িক সহায়তা দেন তাকে Scaffolding বলে।"}, {"topic": "Kohlberg's Moral Development", "q": "Kohlberg-এর নৈতিক বিকাশের তত্ত্বে মোট কয়টি স্তর (Level) ও পর্যায় (Stage) আছে?", "a": "৩টি স্তর (Pre-conventional, Conventional, Post-conventional) এবং ৬টি পর্যায়।", "exp": "Kohlberg-এর Heinz Dilemma-তে উত্তরের চেয়ে নৈতিক যুক্তির ধরন (Moral Reasoning) বেশি গুরুত্বপূর্ণ।"}, {"topic": "Thorndike's Laws", "q": "Thorndike-এর শিখনের প্রধান ৩টি সূত্র কী কী?", "a": "Law of Readiness (প্রস্তুতি), Law of Exercise (অনুশীলন) এবং Law of Effect (ফললাভ)।", "exp": "কোনো কাজের ফল সন্তোষজনক হলে সেই কাজটি আবার করার প্রবণতা বাড়ে—এটিই Law of Effect।"}, {"topic": "Skinner's Operant Conditioning", "q": "Negative Reinforcement ও Punishment-এর মধ্যে পার্থক্য কী?", "a": "Negative Reinforcement ভালো আচরণ বাড়ায় (অপ্রীতিকর কিছু সরিয়ে), আর Punishment খারাপ আচরণ কমায়।", "exp": "TET পরীক্ষায় মনে রাখবেন: Negative Reinforcement কখনোই শাস্তি (Punishment) নয়।"}, {"topic": "Gardner's Multiple Intelligence", "q": "Howard Gardner-এর বহুমুখী বুদ্ধির তত্ত্বে কয় ধরনের বুদ্ধির কথা বলা হয়েছে?", "a": "প্রধান ৮ ধরনের বুদ্ধি (Linguistic, Logical-Math, Spatial, Musical, Bodily-Kinesthetic, Interpersonal, Intrapersonal, Naturalistic)।", "exp": "প্রত্যেক শিশুর বুদ্ধির ধরন আলাদা, তাই এক পদ্ধতিতে সবার বিচার করা উচিত নয়।"}, {"topic": "Inclusive Education & SLD", "q": "Dyslexia, Dysgraphia এবং Dyscalculia কোন কোন বিষয়ের শিখন অক্ষমতা?", "a": "Dyslexia = পড়া, Dysgraphia = লেখা, এবং Dyscalculia = গণিত/সংখ্যা।", "exp": "এটি কম বুদ্ধিমত্তার লক্ষণ নয়; উপযুক্ত Multisensory ও সহায়ক পদ্ধতিতে এঁরা ভালো শিখতে পারেন।"}, {"topic": "Bloom's Taxonomy", "q": "Revised Bloom's Taxonomy (2001) অনুযায়ী Cognitive Domain-এর সর্বোচ্চ স্তর কোনটি?", "a": "Create (সৃষ্টি করা)।", "exp": "সঠিক ক্রম: Remember → Understand → Apply → Analyze → Evaluate → Create।"}, {"topic": "CCE & Assessment", "q": "Assessment for Learning এবং Assessment of Learning-এর পার্থক্য কী?", "a": "Assessment for Learning হলো শিখন চলাকালীন উন্নতির জন্য (Formative), আর Assessment of Learning হলো পাঠ শেষে অর্জনের মূল্যায়ন (Summative)।", "exp": "Diagnostic Test দিয়ে শিশুর দুর্বলতা খুঁজে বের করে Remedial Teaching দেওয়া হয়।"}, {"topic": "Microteaching", "q": "Microteaching-এর সঠিক চক্র (Cycle) কোনটি?", "a": "Plan → Teach → Feedback → Re-plan → Re-teach → Re-feedback।", "exp": "এটি ৫–১০ জন শিক্ষার্থী ও ৫–১০ মিনিট সময়ের মধ্যে একটি নির্দিষ্ট Teaching Skill উন্নতির কৌশল।"}, {"topic": "Progressive Education", "q": "John Dewey-এর প্রগতিশীল শিক্ষার মূল মন্ত্র কী?", "a": "Learning by Doing (হাতে-কলমে কাজের মাধ্যমে শেখা)।", "exp": "এখানে শিশু সক্রিয় শিক্ষার্থী এবং শিক্ষক হলেন Facilitator বা সহায়ক।"}, {"topic": "Chomsky's LAD", "q": "Noam Chomsky-এর মতে শিশুর ভাষা অর্জনের জন্মগত ক্ষমতাকে কী বলে?", "a": "LAD (Language Acquisition Device) এবং Universal Grammar।", "exp": "চমস্কির মতে শিশু শুধু অনুকরণ করে নয়, জন্মগত ক্ষমতার সাহায্যে অসংখ্য নতুন বাক্য তৈরি করতে পারে।"}, {"topic": "Maslow's Motivation", "q": "Maslow-এর চাহিদার শ্রেণিবিন্যাস তত্ত্বে সর্বনিম্ন ও সর্বোচ্চ স্তর কোনটি?", "a": "সর্বনিম্ন: Physiological Needs (খাদ্য, ঘুম), সর্বোচ্চ: Self-Actualization (আত্ম-উপলব্ধি)।", "exp": "ক্ষুধার্ত বা ভীত শিক্ষার্থী পড়াশোনায় মনোযোগ দিতে পারে না, তাই নিরাপদ ও আনন্দদায়ক পরিবেশ জরুরি।"}];
+        const BN_DATA = [{"topic": "ভাষার ৪টি দক্ষতা (LSRW)", "q": "ভাষার চারটি মৌলিক দক্ষতা কী কী এবং কোন দুটি গ্রহণমূলক (Receptive)?", "a": "শ্রবণ, কথন, পঠন ও লিখন (LSRW)। এর মধ্যে শ্রবণ ও পঠন হলো গ্রহণমূলক (Receptive) দক্ষতা।", "exp": "কথন ও লিখন হলো উৎপাদনমূলক (Productive/Active) দক্ষতা, কারণ এর মাধ্যমে ভাব প্রকাশ করা হয়।"}, {"topic": "পঠন কৌশল (Skimming & Scanning)", "q": "Skimming ও Scanning-এর মধ্যে পার্থক্য কী?", "a": "Skimming হলো ওপর ওপর চোখ বুলিয়ে মূল ভাব নেওয়া, আর Scanning হলো নির্দিষ্ট কোনো তথ্য (যেমন তারিখ বা নম্বর) খুঁজে বের করা।", "exp": "খবরের কাগজের হেডলাইন দেখা Skimming, আর রুটিনে নিজের পরীক্ষার তারিখ খোঁজা Scanning।"}, {"topic": "সরব ও নীরব পাঠ", "q": "প্রাথমিক স্তরে সরব পাঠ (Loud Reading) কেন বেশি জরুরি?", "a": "বর্ণ ও শব্দের সঠিক উচ্চারণ শেখা, জড়তা কাটানো এবং ছন্দ-যতিচিহ্ন বোঝার জন্য।", "exp": "উচ্চতর শ্রেণিতে গভীর অধ্যয়ন ও দ্রুত পড়ার জন্য নীরব পাঠ (Silent Reading) বেশি কার্যকর।"}, {"topic": "পাঠের প্রকারভেদ", "q": "কবিতার রস আস্বাদন ও কবির অনুভূতি উপলব্ধির পাঠকে কী বলে?", "a": "স্বাদনা পাঠ (Appreciation Study)।", "exp": "সাধারণ ধারণার জন্য ধারণা পাঠ, আর গভীর বিচার-বিশ্লেষণের জন্য চর্বণা পাঠ (Critical Study) করা হয়।"}, {"topic": "লিখন দক্ষতা", "q": "শ্রুতিলিখন (Dictation)-এর মূল উপকারিতা কী?", "a": "এটি একসাথে শিক্ষার্থীর শ্রবণ দক্ষতা (Listening) এবং সঠিক বানান লেখার ক্ষমতা যাচাই করে।", "exp": "দেখে লেখাকে অনুলিপি (Copying) এবং নিজের ভাষায় লেখাকে মুক্ত লিখন (Free Writing) বলে।"}, {"topic": "সন্ধি বিচ্ছেদ", "q": "'বিদ্যালয়' ও 'নাবিক' শব্দ দুটির সঠিক সন্ধিবিচ্ছেদ কী?", "a": "বিদ্যা + আলয় = বিদ্যালয়; নৌ + ইক = নাবিক।", "exp": "স্বরধ্বনির সাথে স্বরধ্বনির মিলনে স্বরসন্ধি হয় (আ+আ=আ; ঔ+ই=আবি)।"}, {"topic": "সমাস", "q": "'সিংহাসন' ও 'দম্পতি' কোন সমাসের উদাহরণ?", "a": "সিংহাসন = মধ্যপদলোপী কর্মধারয় (সিংহ চিহ্নিত আসন); দম্পতি = দ্বন্দ্ব সমাস (জায়া ও পতি)।", "exp": "যে সমাসে উভয় পদের অর্থই প্রাধান্য পায় তাকে দ্বন্দ্ব সমাস বলে।"}, {"topic": "কারক ও বিভক্তি", "q": "'তিলে তৈল আছে' — এখানে 'তিলে' কোন কারক?", "a": "অধিকরণ কারকে 'এ' বিভক্তি।", "exp": "ক্রিয়ার আধার বা স্থান/সময় বোঝালে অধিকরণ কারক হয় (তিলের মধ্যে তৈল আছে)।"}, {"topic": "ধ্বনি ও বর্ণ", "q": "বাংলা ভাষায় মৌলিক স্বরধ্বনি কয়টি?", "a": "৭টি (অ, আ, ই, উ, এ, ও, অ্যা)।", "exp": "বাংলা বর্ণমালায় স্বরবর্ণ ১১টি হলেও মৌলিক স্বরধ্বনি ৭টি।"}, {"topic": "সংশোধনমূলক শিক্ষণ", "q": "সংশোধনমূলক শিক্ষণ (Remedial Teaching) কখন দেওয়া হয়?", "a": "নির্ণায়ক অভীক্ষা (Diagnostic Test)-এর মাধ্যমে শিক্ষার্থীর শিখন-ঘাটতি শনাক্ত করার পর।", "exp": "পিছিয়ে পড়া শিক্ষার্থীদের মূল স্রোতে ফিরিয়ে আনাই এর লক্ষ্য।"}];
+        const EN_DATA = [{"topic": "Acquisition vs Learning", "q": "What is the main difference between Language Acquisition and Language Learning?", "a": "Acquisition is natural and subconscious (like mother tongue); Learning is formal and conscious (in a classroom).", "exp": "Stephen Krashen emphasized that real fluency comes more from acquisition through comprehensible input (i+1)."}, {"topic": "CLT Approach", "q": "What is the primary focus of Communicative Language Teaching (CLT)?", "a": "Meaningful real-life communication and fluency rather than rote grammar rules.", "exp": "In CLT, the teacher acts as a Facilitator and encourages pair work, group discussion, and role play."}, {"topic": "Receptive vs Productive", "q": "Which two skills are Productive (Active) Skills in English?", "a": "Speaking and Writing.", "exp": "Listening and Reading are Receptive (Passive) Skills because learners receive information through them."}, {"topic": "Error Analysis", "q": "Writing 'He goed to school' instead of 'He went to school' is which type of error?", "a": "Misformation (Overgeneralization) Error.", "exp": "The learner over-applied the regular '-ed' past tense rule. Errors are windows into a learner's thinking."}, {"topic": "Process Writing", "q": "What is the correct order of steps in Process Approach to Writing?", "a": "Pre-writing → Drafting → Revising → Editing → Publishing.", "exp": "Brainstorming happens in Pre-writing, and grammar/spelling correction happens in Editing."}, {"topic": "Realia & TLM", "q": "What is 'Realia' in an English classroom?", "a": "Using real-life objects (fruits, tickets, toys, menus) as teaching aids.", "exp": "Realia makes vocabulary learning concrete, joyful, and connected to real life."}, {"topic": "Grammar Teaching", "q": "Which method is best for teaching grammar at the primary level: Inductive or Deductive?", "a": "Inductive Method (Examples first, then rules in context).", "exp": "Deductive gives rules first; Inductive helps children discover patterns naturally from familiar examples."}, {"topic": "Communicative Competence", "q": "Who introduced the concept of 'Communicative Competence'?", "a": "Dell Hymes.", "exp": "It has 4 components: Linguistic, Sociolinguistic, Discourse, and Strategic competence."}, {"topic": "Preposition Rule", "q": "Fill in the blank: 'He is fond ___ reading story books.'", "a": "of ('fond of').", "exp": "Appropriate prepositions: fond of, good at, afraid of, proud of, listen to."}, {"topic": "NEP 2020 Language", "q": "What does NEP 2020 recommend as the medium of instruction up to Grade 5?", "a": "Mother tongue / Home language / Local language.", "exp": "NEP 2020 promotes Multilingualism and Foundational Literacy & Numeracy (FLN)."}];
+        const MATH_DATA = [{"topic": "সংখ্যা তত্ত্ব (Number System)", "q": "প্রথম ৫০টি স্বাভাবিক সংখ্যার (1 + 2 + 3 + ... + 50) যোগফল কত?", "a": "1275", "process": "১. এখানে প্রথম পদ $a = 1$, শেষ পদ $l = 50$ এবং মোট পদ সংখ্যা $n = 50$।\n২. সমান্তর প্রগতির সূত্র: $\\text{যোগফল} = \\frac{n(n+1)}{2}$\n৩. মান বসিয়ে পাই: $\\frac{50 \\times (50+1)}{2} = \\frac{50 \\times 51}{2} = 25 \\times 51 = 1275$।", "shortcut": "⚡ Shortcut Rule: শেষ সংখ্যাটিকে তার পরের সংখ্যা দিয়ে গুণ করে ২ দিয়ে ভাগ করুন। এখানে $(50 \\times 51) \\div 2 = 25 \\times 51 = 1275$।"}, {"topic": "ল.সা.গু ও গ.সা.গু (LCM & HCF)", "q": "দুটি সংখ্যার ল.সা.গু 60 এবং গ.সা.গু 5। একটি সংখ্যা 15 হলে অপর সংখ্যাটি কত?", "a": "20", "process": "১. আমরা জানি: $\\text{প্রথম সংখ্যা} \\times \\text{দ্বিতীয় সংখ্যা} = \\text{ল.সা.গু} \\times \\text{গ.সা.গু}$\n২. ধরি, অপর সংখ্যাটি $x$।\n৩. $15 \\times x = 60 \\times 5 \\Rightarrow 15x = 300$\n৪. $x = \\frac{300}{15} = 20$।", "shortcut": "⚡ Shortcut Rule: $\\text{অপর সংখ্যা} = \\frac{\\text{LCM} \\times \\text{HCF}}{\\text{দেওয়া সংখ্যা}} = \\frac{60 \\times 5}{15} = 4 \\times 5 = 20$।"}, {"topic": "শতকরা (Percentage)", "q": "চিনির দাম 25% বেড়ে গেলে, খরচ একই রাখতে চিনির ব্যবহার শতকরা কত কমাতে হবে?", "a": "20%", "process": "১. ধরি, আগে 100 টাকার চিনি লাগতো। 25% দাম বাড়ায় এখন সেই চিনির দাম = $100 + 25 = 125$ টাকা।\n২. খরচ 100 টাকাই রাখতে হলে 125 টাকার মধ্যে কমাতে হবে 25 টাকা।\n৩. শতকরা কমাতে হবে = $\\frac{25}{125} \\times 100 = \\frac{1}{5} \\times 100 = 20\\%$।", "shortcut": "⚡ Shortcut Rule: দাম $R\\%$ বাড়লে ব্যবহার কমাতে হবে = $\\frac{R}{100+R} \\times 100\\% = \\frac{25}{125} \\times 100 = 20\\%$।"}, {"topic": "লাভ ও ক্ষতি (Profit & Loss)", "q": "একটি বই 240 টাকায় বিক্রি করলে 20% লাভ হয়। বইটির ক্রয়মূল্য কত?", "a": "200 টাকা", "process": "১. 20% লাভ মানে ক্রয়মূল্য 100 টাকা হলে বিক্রয়মূল্য $100 + 20 = 120$ টাকা।\n২. বিক্রয়মূল্য 120 টাকা হলে ক্রয়মূল্য = 100 টাকা।\n৩. বিক্রয়মূল্য 240 টাকা হলে ক্রয়মূল্য = $\\frac{100}{120} \\times 240 = 100 \\times 2 = 200$ টাকা।", "shortcut": "⚡ Shortcut Rule: $\\text{ক্রয়মূল্য} = \\text{বিক্রয়মূল্য} \\times \\frac{100}{100 + \\text{লাভ}\\%} = 240 \\times \\frac{100}{120} = 200$ টাকা।"}, {"topic": "গড় (Average)", "q": "৫টি সংখ্যার গড় 20। এদের মধ্যে ৪টি সংখ্যার গড় 18 হলে ৫ম সংখ্যাটি কত?", "a": "28", "process": "১. ৫টি সংখ্যার মোট সমষ্টি = $5 \\times 20 = 100$।\n২. ৪টি সংখ্যার মোট সমষ্টি = $4 \\times 18 = 72$।\n৩. অতএব, ৫ম সংখ্যাটি = $100 - 72 = 28$।", "shortcut": "⚡ Shortcut Rule: $20 + (20 - 18) \\times 4 = 20 + 8 = 28$ (গড় ২ কমেছে ৪টি সংখ্যায়, তাই ৫ম সংখ্যায় $2 \\times 4 = 8$ বেশি থাকবে)।"}, {"topic": "ভগ্নাংশের তুলনা (Fractions)", "q": "$\\frac{3}{4}$ এবং $\\frac{5}{6}$-এর মধ্যে কোন ভগ্নাংশটি বড়?", "a": "$\\frac{5}{6}$ বড়", "process": "১. হর 4 ও 6-এর ল.সা.গু = 12।\n২. $\\frac{3}{4} = \\frac{3 \\times 3}{4 \\times 3} = \\frac{9}{12}$ এবং $\\frac{5}{6} = \\frac{5 \\times 2}{6 \\times 2} = \\frac{10}{12}$।\n৩. যেহেতু $10 > 9$, তাই $\\frac{5}{6}$ বড়।", "shortcut": "⚡ Shortcut Rule (কোনা-কুনি গুণ): $3 \\times 6 = 18$ এবং $5 \\times 4 = 20$। যেহেতু $20 > 18$, তাই ডানদিকের $\\frac{5}{6}$ বড়!"}, {"topic": "সময় ও কার্য (Time & Work)", "q": "A একটি কাজ 10 দিনে এবং B ওই কাজ 15 দিনে করতে পারে। দুজনে একসাথে কাজটি কত দিনে শেষ করবে?", "a": "6 দিনে", "process": "১. A ১ দিনে করে $\\frac{1}{10}$ অংশ এবং B ১ দিনে করে $\\frac{1}{15}$ অংশ।\n২. দুজনে ১ দিনে করে = $\\frac{1}{10} + \\frac{1}{15} = \\frac{3+2}{30} = \\frac{5}{30} = \\frac{1}{6}$ অংশ।\n৩. সম্পূর্ণ কাজ করতে সময় লাগবে = 6 দিন।", "shortcut": "⚡ Shortcut Rule: $\\frac{x \\times y}{x + y} = \\frac{10 \\times 15}{10 + 15} = \\frac{150}{25} = 6$ দিন।"}, {"topic": "জ্যামিতি (Geometry)", "q": "একটি ত্রিভুজের দুটি কোণ $50^\\circ$ ও $60^\\circ$ হলে তৃতীয় কোণটির মান কত?", "a": "$70^\\circ$", "process": "১. আমরা জানি, ত্রিভুজের তিনটি কোণের সমষ্টি সর্বদা $180^\\circ$।\n২. দুটি কোণের যোগফল = $50^\\circ + 60^\\circ = 110^\\circ$।\n৩. তৃতীয় কোণ = $180^\\circ - 110^\\circ = 70^\\circ$।", "shortcut": "⚡ Shortcut Rule: সরাসরি $180 - (50 + 60) = 70^\\circ$। (মনে রাখবেন: চতুর্ভুজের ৪ কোণের সমষ্টি $360^\\circ$)।"}, {"topic": "সরল সুদ (Simple Interest)", "q": "500 টাকার বার্ষিক 6% সরল সুদের হারে 4 বছরের সুদ কত হবে?", "a": "120 টাকা", "process": "১. এখানে আসল $P = 500$, সুদের হার $R = 6\\%$, সময় $T = 4$ বছর।\n২. সূত্র: $I = \\frac{P \\times R \\times T}{100}$\n৩. $I = \\frac{500 \\times 6 \\times 4}{100} = 5 \\times 24 = 120$ টাকা।", "shortcut": "⚡ Shortcut Rule: ৪ বছরে মোট সুদের হার = $6\\% \\times 4 = 24\\%$। 500-এর $24\\% = 5 \\times 24 = 120$ টাকা।"}, {"topic": "বিভাজ্যতা (Divisibility)", "q": "4572 সংখ্যাটি কি 9 দিয়ে সম্পূর্ণ বিভাজ্য?", "a": "হ্যাঁ, বিভাজ্য", "process": "১. 4572-কে 9 দিয়ে ভাগ করলে: $9 \\times 508 = 4572$, ভাগশেষ 0।\n২. তাই সংখ্যাটি 9 দ্বারা বিভাজ্য।", "shortcut": "⚡ Shortcut Rule (3 ও 9-এর নিয়ম): অঙ্কগুলোর যোগফল করুন: $4 + 5 + 7 + 2 = 18$। যেহেতু 18 সংখ্যাটি 9 দিয়ে ভাগ যায়, তাই পুরো সংখ্যাটিও 9 দিয়ে বিভাজ্য!"}, {"topic": "গণিত পেডাগগি (Math Pedagogy)", "q": "কয়েকটি নির্দিষ্ট উদাহরণ থেকে সাধারণ সূত্রে পৌঁছানোকে কোন পদ্ধতি বলে?", "a": "আরোহী পদ্ধতি (Inductive Method)।", "process": "১. শিক্ষার্থী প্রথমে দেখে $2+3=5$, $3+2=5$।\n২. এভাবে একাধিক উদাহরণ দেখে সে সাধারণ নিয়ম $a+b=b+a$ আবিষ্কার করে।\n৩. প্রাথমিক স্তরে এটি সবচেয়ে বিজ্ঞানসম্মত।", "shortcut": "⚡ Shortcut Rule: Inductive = Example → Rule (বিশেষ থেকে সাধারণ); Deductive = Rule → Example (সাধারণ থেকে বিশেষ)।"}, {"topic": "আয়তক্ষেত্রের পরিসীমা ও ক্ষেত্রফল", "q": "একটি আয়তক্ষেত্রের দৈর্ঘ্য 12 মিটার ও প্রস্থ 8 মিটার হলে পরিসীমা ও ক্ষেত্রফল কত?", "a": "পরিসীমা 40 মিটার, ক্ষেত্রফল 96 বর্গমিটার", "process": "১. পরিসীমা = $2 \\times (\\text{দৈর্ঘ্য} + \\text{প্রস্থ}) = 2 \\times (12 + 8) = 2 \\times 20 = 40$ মিটার।\n২. ক্ষেত্রফল = $\\text{দৈর্ঘ্য} \\times \\text{প্রস্থ} = 12 \\times 8 = 96$ বর্গমিটার।", "shortcut": "⚡ Shortcut Rule: পরিসীমা = (দৈর্ঘ্য+প্রস্থ)-এর দ্বিগুণ; ক্ষেত্রফল = দৈর্ঘ্য ও প্রস্থের গুণফল।"}];
+        const EVS_DATA = [{"topic": "পশ্চিমবঙ্গের ভূগোল", "q": "পশ্চিমবঙ্গের রাজ্য প্রাণী, রাজ্য পাখি ও রাজ্য ফুল কী কী?", "a": "রাজ্য প্রাণী: মেছো বিড়াল (Fishing Cat), রাজ্য পাখি: সাদা বুক মাছরাঙা, রাজ্য ফুল: শিউলি।", "exp": "পশ্চিমবঙ্গের রাজ্য বৃক্ষ হলো ছাতিম (Chatim)।"}, {"topic": "খাদ্য ও পুষ্টি", "q": "ভিটামিন A, C এবং D-এর অভাবে কোন কোন রোগ হয়?", "a": "ভিটামিন A = রাতকানা, ভিটামিন C = স্কার্ভি, ভিটামিন D = রিকেট।", "exp": "ভিটামিন B1-এর অভাবে বেরিবেরি এবং আয়োডিনের অভাবে গলগণ্ড (Goitre) হয়।"}, {"topic": "পরিবেশ দূষণ", "q": "মিনামাটা (Minamata) ও ইতাই-ইতাই (Itai-Itai) রোগ কোন ধাতুর দূষণে হয়?", "a": "মিনামাটা = পারদ (Mercury), ইতাই-ইতাই = ক্যাডমিয়াম (Cadmium)।", "exp": "আর্সেনিক দূষণে ব্ল্যাকফুট (Blackfoot) রোগ হয়।"}, {"topic": "বাস্তুতন্ত্র (Ecosystem)", "q": "খাদ্যশৃঙ্খলে শক্তির প্রবাহ কেমন এবং ১০% সূত্র কে দিয়েছেন?", "a": "শক্তির প্রবাহ সর্বদা একমুখী (Unidirectional) এবং ১০% সূত্র দিয়েছেন লিন্ডেম্যান (Lindeman)।", "exp": "এক পুষ্টিস্তর থেকে পরের স্তরে মাত্র ১০% শক্তি স্থানান্তরিত হয়।"}, {"topic": "পরিবেশ আন্দোলন", "q": "চিপকো (Chipko) আন্দোলনের নেতৃত্ব কে দিয়েছিলেন?", "a": "সুন্দরলাল বহুগুণা (১৯৭৩, উত্তরাখণ্ড)।", "exp": "গাছ কাটা রুখতে স্থানীয় মহিলারা গাছ জড়িয়ে ধরেছিলেন—একে চিপকো আন্দোলন বলে।"}, {"topic": "বায়ুমণ্ডল ও ওজোন স্তর", "q": "ওজোন স্তর বায়ুমণ্ডলের কোন স্তরে থাকে এবং এর ক্ষয়ের প্রধান কারণ কী?", "a": "স্ট্র্যাটোস্ফিয়ার (Stratosphere)-এ থাকে; প্রধান ক্ষয়কারী গ্যাস CFC (ক্লোরোফ্লুরোকার্বন)।", "exp": "ওজোন স্তর সূর্যের ক্ষতিকর অতিবেগুনি রশ্মি (UV Ray) থেকে পৃথিবীকে রক্ষা করে।"}, {"topic": "পশ্চিমবঙ্গের অভয়ারণ্য", "q": "জলদাপাড়া জাতীয় উদ্যান কোন প্রাণীর জন্য বিখ্যাত?", "a": "একশৃঙ্গ গণ্ডার (One-horned Rhinoceros)।", "exp": "জলদাপাড়া আলিপুরদুয়ার জেলায় অবস্থিত, আর সুন্দরবন রয়্যাল বেঙ্গল টাইগারের জন্য বিখ্যাত।"}, {"topic": "EVS পেডাগগি", "q": "প্রাথমিক স্তরে পরিবেশ বিদ্যা (EVS) শেখানোর সেরা পদ্ধতি কোনটি?", "a": "ক্ষেত্র সমীক্ষা (Field Trip), পর্যবেক্ষণ ও হাতে-কলমে প্রকল্প পদ্ধতি (Project Method)।", "exp": "NCF 2005 অনুযায়ী EVS-কে বিজ্ঞান ও সমাজবিজ্ঞানের সমন্বিত (Integrated) রূপে পড়াতে হয়।"}, {"topic": "জলচক্র ও সংরক্ষণ", "q": "বিশ্ব পরিবেশ দিবস ও বিশ্ব জল দিবস কবে পালিত হয়?", "a": "বিশ্ব পরিবেশ দিবস: ৫ই জুন; বিশ্ব জল দিবস: ২২শে মার্চ।", "exp": "২২শে এপ্রিল বসুন্ধরা দিবস (Earth Day) পালিত হয়।"}, {"topic": "রোগ ও জীবাণু", "q": "ম্যালেরিয়া ও ডেঙ্গু রোগ কোন কোন মশার কামড়ে হয়?", "a": "ম্যালেরিয়া = স্ত্রী অ্যানোফিলিস মশা; ডেঙ্গু = এডিস ইজিপ্টাই মশা।", "exp": "ম্যালেরিয়ার জীবাণু হলো প্লাজমোডিয়াম (প্রোটোজোয়া), আর ডেঙ্গু ভাইরাসঘটিত রোগ।"}];
+        const DAYS_90 = [{"day": 1, "month": 1, "cdp": 0, "bn": 0, "en": 0, "math": 0, "evs": 0}, {"day": 2, "month": 1, "cdp": 1, "bn": 1, "en": 1, "math": 1, "evs": 1}, {"day": 3, "month": 1, "cdp": 2, "bn": 2, "en": 2, "math": 2, "evs": 2}, {"day": 4, "month": 1, "cdp": 3, "bn": 3, "en": 3, "math": 3, "evs": 3}, {"day": 5, "month": 1, "cdp": 4, "bn": 4, "en": 4, "math": 4, "evs": 4}, {"day": 6, "month": 1, "cdp": 5, "bn": 5, "en": 5, "math": 5, "evs": 5}, {"day": 7, "month": 1, "cdp": 6, "bn": 6, "en": 6, "math": 6, "evs": 6}, {"day": 8, "month": 1, "cdp": 7, "bn": 7, "en": 7, "math": 7, "evs": 7}, {"day": 9, "month": 1, "cdp": 8, "bn": 8, "en": 8, "math": 8, "evs": 8}, {"day": 10, "month": 1, "cdp": 9, "bn": 9, "en": 9, "math": 9, "evs": 9}, {"day": 11, "month": 1, "cdp": 10, "bn": 0, "en": 0, "math": 10, "evs": 0}, {"day": 12, "month": 1, "cdp": 11, "bn": 1, "en": 1, "math": 11, "evs": 1}, {"day": 13, "month": 1, "cdp": 12, "bn": 2, "en": 2, "math": 0, "evs": 2}, {"day": 14, "month": 1, "cdp": 13, "bn": 3, "en": 3, "math": 1, "evs": 3}, {"day": 15, "month": 1, "cdp": 14, "bn": 4, "en": 4, "math": 2, "evs": 4}, {"day": 16, "month": 1, "cdp": 0, "bn": 5, "en": 5, "math": 3, "evs": 5}, {"day": 17, "month": 1, "cdp": 1, "bn": 6, "en": 6, "math": 4, "evs": 6}, {"day": 18, "month": 1, "cdp": 2, "bn": 7, "en": 7, "math": 5, "evs": 7}, {"day": 19, "month": 1, "cdp": 3, "bn": 8, "en": 8, "math": 6, "evs": 8}, {"day": 20, "month": 1, "cdp": 4, "bn": 9, "en": 9, "math": 7, "evs": 9}, {"day": 21, "month": 1, "cdp": 5, "bn": 0, "en": 0, "math": 8, "evs": 0}, {"day": 22, "month": 1, "cdp": 6, "bn": 1, "en": 1, "math": 9, "evs": 1}, {"day": 23, "month": 1, "cdp": 7, "bn": 2, "en": 2, "math": 10, "evs": 2}, {"day": 24, "month": 1, "cdp": 8, "bn": 3, "en": 3, "math": 11, "evs": 3}, {"day": 25, "month": 1, "cdp": 9, "bn": 4, "en": 4, "math": 0, "evs": 4}, {"day": 26, "month": 1, "cdp": 10, "bn": 5, "en": 5, "math": 1, "evs": 5}, {"day": 27, "month": 1, "cdp": 11, "bn": 6, "en": 6, "math": 2, "evs": 6}, {"day": 28, "month": 1, "cdp": 12, "bn": 7, "en": 7, "math": 3, "evs": 7}, {"day": 29, "month": 1, "cdp": 13, "bn": 8, "en": 8, "math": 4, "evs": 8}, {"day": 30, "month": 1, "cdp": 14, "bn": 9, "en": 9, "math": 5, "evs": 9}, {"day": 31, "month": 2, "cdp": 0, "bn": 0, "en": 0, "math": 6, "evs": 0}, {"day": 32, "month": 2, "cdp": 1, "bn": 1, "en": 1, "math": 7, "evs": 1}, {"day": 33, "month": 2, "cdp": 2, "bn": 2, "en": 2, "math": 8, "evs": 2}, {"day": 34, "month": 2, "cdp": 3, "bn": 3, "en": 3, "math": 9, "evs": 3}, {"day": 35, "month": 2, "cdp": 4, "bn": 4, "en": 4, "math": 10, "evs": 4}, {"day": 36, "month": 2, "cdp": 5, "bn": 5, "en": 5, "math": 11, "evs": 5}, {"day": 37, "month": 2, "cdp": 6, "bn": 6, "en": 6, "math": 0, "evs": 6}, {"day": 38, "month": 2, "cdp": 7, "bn": 7, "en": 7, "math": 1, "evs": 7}, {"day": 39, "month": 2, "cdp": 8, "bn": 8, "en": 8, "math": 2, "evs": 8}, {"day": 40, "month": 2, "cdp": 9, "bn": 9, "en": 9, "math": 3, "evs": 9}, {"day": 41, "month": 2, "cdp": 10, "bn": 0, "en": 0, "math": 4, "evs": 0}, {"day": 42, "month": 2, "cdp": 11, "bn": 1, "en": 1, "math": 5, "evs": 1}, {"day": 43, "month": 2, "cdp": 12, "bn": 2, "en": 2, "math": 6, "evs": 2}, {"day": 44, "month": 2, "cdp": 13, "bn": 3, "en": 3, "math": 7, "evs": 3}, {"day": 45, "month": 2, "cdp": 14, "bn": 4, "en": 4, "math": 8, "evs": 4}, {"day": 46, "month": 2, "cdp": 0, "bn": 5, "en": 5, "math": 9, "evs": 5}, {"day": 47, "month": 2, "cdp": 1, "bn": 6, "en": 6, "math": 10, "evs": 6}, {"day": 48, "month": 2, "cdp": 2, "bn": 7, "en": 7, "math": 11, "evs": 7}, {"day": 49, "month": 2, "cdp": 3, "bn": 8, "en": 8, "math": 0, "evs": 8}, {"day": 50, "month": 2, "cdp": 4, "bn": 9, "en": 9, "math": 1, "evs": 9}, {"day": 51, "month": 2, "cdp": 5, "bn": 0, "en": 0, "math": 2, "evs": 0}, {"day": 52, "month": 2, "cdp": 6, "bn": 1, "en": 1, "math": 3, "evs": 1}, {"day": 53, "month": 2, "cdp": 7, "bn": 2, "en": 2, "math": 4, "evs": 2}, {"day": 54, "month": 2, "cdp": 8, "bn": 3, "en": 3, "math": 5, "evs": 3}, {"day": 55, "month": 2, "cdp": 9, "bn": 4, "en": 4, "math": 6, "evs": 4}, {"day": 56, "month": 2, "cdp": 10, "bn": 5, "en": 5, "math": 7, "evs": 5}, {"day": 57, "month": 2, "cdp": 11, "bn": 6, "en": 6, "math": 8, "evs": 6}, {"day": 58, "month": 2, "cdp": 12, "bn": 7, "en": 7, "math": 9, "evs": 7}, {"day": 59, "month": 2, "cdp": 13, "bn": 8, "en": 8, "math": 10, "evs": 8}, {"day": 60, "month": 2, "cdp": 14, "bn": 9, "en": 9, "math": 11, "evs": 9}, {"day": 61, "month": 3, "cdp": 0, "bn": 0, "en": 0, "math": 0, "evs": 0}, {"day": 62, "month": 3, "cdp": 1, "bn": 1, "en": 1, "math": 1, "evs": 1}, {"day": 63, "month": 3, "cdp": 2, "bn": 2, "en": 2, "math": 2, "evs": 2}, {"day": 64, "month": 3, "cdp": 3, "bn": 3, "en": 3, "math": 3, "evs": 3}, {"day": 65, "month": 3, "cdp": 4, "bn": 4, "en": 4, "math": 4, "evs": 4}, {"day": 66, "month": 3, "cdp": 5, "bn": 5, "en": 5, "math": 5, "evs": 5}, {"day": 67, "month": 3, "cdp": 6, "bn": 6, "en": 6, "math": 6, "evs": 6}, {"day": 68, "month": 3, "cdp": 7, "bn": 7, "en": 7, "math": 7, "evs": 7}, {"day": 69, "month": 3, "cdp": 8, "bn": 8, "en": 8, "math": 8, "evs": 8}, {"day": 70, "month": 3, "cdp": 9, "bn": 9, "en": 9, "math": 9, "evs": 9}, {"day": 71, "month": 3, "cdp": 10, "bn": 0, "en": 0, "math": 10, "evs": 0}, {"day": 72, "month": 3, "cdp": 11, "bn": 1, "en": 1, "math": 11, "evs": 1}, {"day": 73, "month": 3, "cdp": 12, "bn": 2, "en": 2, "math": 0, "evs": 2}, {"day": 74, "month": 3, "cdp": 13, "bn": 3, "en": 3, "math": 1, "evs": 3}, {"day": 75, "month": 3, "cdp": 14, "bn": 4, "en": 4, "math": 2, "evs": 4}, {"day": 76, "month": 3, "cdp": 0, "bn": 5, "en": 5, "math": 3, "evs": 5}, {"day": 77, "month": 3, "cdp": 1, "bn": 6, "en": 6, "math": 4, "evs": 6}, {"day": 78, "month": 3, "cdp": 2, "bn": 7, "en": 7, "math": 5, "evs": 7}, {"day": 79, "month": 3, "cdp": 3, "bn": 8, "en": 8, "math": 6, "evs": 8}, {"day": 80, "month": 3, "cdp": 4, "bn": 9, "en": 9, "math": 7, "evs": 9}, {"day": 81, "month": 3, "cdp": 5, "bn": 0, "en": 0, "math": 8, "evs": 0}, {"day": 82, "month": 3, "cdp": 6, "bn": 1, "en": 1, "math": 9, "evs": 1}, {"day": 83, "month": 3, "cdp": 7, "bn": 2, "en": 2, "math": 10, "evs": 2}, {"day": 84, "month": 3, "cdp": 8, "bn": 3, "en": 3, "math": 11, "evs": 3}, {"day": 85, "month": 3, "cdp": 9, "bn": 4, "en": 4, "math": 0, "evs": 4}, {"day": 86, "month": 3, "cdp": 10, "bn": 5, "en": 5, "math": 1, "evs": 5}, {"day": 87, "month": 3, "cdp": 11, "bn": 6, "en": 6, "math": 2, "evs": 6}, {"day": 88, "month": 3, "cdp": 12, "bn": 7, "en": 7, "math": 3, "evs": 7}, {"day": 89, "month": 3, "cdp": 13, "bn": 8, "en": 8, "math": 4, "evs": 8}, {"day": 90, "month": 3, "cdp": 14, "bn": 9, "en": 9, "math": 5, "evs": 9}];
 
     let state = {};
-    try {
-      state = JSON.parse(localStorage.getItem("inservice_tet_v2") || "{}");
-    } catch (e) {
-      state = {};
-    }
-    state.isPro = state.isPro || false;
-    state.unlockedNoteIds = state.unlockedNoteIds || [1, 2, 3];
-    state.completedTopics = state.completedTopics || [];
-    state.customNotes = state.customNotes || [];
-    state.customQuestions = state.customQuestions || [];
-    state.payLink = state.payLink || DEFAULT_PAY_LINK;
-    state.adLink = state.adLink || DEFAULT_AD_LINK;
-    state.adminPin = state.adminPin || DEFAULT_ADMIN_PIN;
-    state.bannerTitle = state.bannerTitle || "👑 TET Pro Pass — সব PDF নোটস ও মক টেস্ট আনলক করুন!";
-    state.bannerDesc = state.bannerDesc || "কোনো বিজ্ঞাপন ছাড়াই সম্পূর্ণ সিলেবাস ও প্রিমিয়াম নোটস পান মাত্র ₹৯৯ টাকায়।";
-    state.bannerUrl = state.bannerUrl || DEFAULT_PAY_LINK;
+    try { state = JSON.parse(localStorage.getItem("wb_tet_max_v1") || "{}"); } catch(e) { state = {}; }
+    state.unlockedDays = state.unlockedDays || [1, 2];
+    state.unlockedMedia = state.unlockedMedia || [];
+    state.completedDays = state.completedDays || [];
+    state.customMedia = state.customMedia || [];
+    state.adLink = state.adLink || BAKED_SETTINGS.adLink;
+    state.bannerTitle = state.bannerTitle || BAKED_SETTINGS.bannerTitle;
+    state.waNum = state.waNum || BAKED_SETTINGS.waNum;
+
+    let currentDay = 1;
+    let currentMonth = 1;
+    let activeSubFilter = "MATH";
+    let activeMediaFilter = "ALL";
+    let pendingAdAction = null;
 
     function saveState() {
-      try {
-        localStorage.setItem("inservice_tet_v2", JSON.stringify(state));
-      } catch (e) {}
-      updateMonetizationUI();
+      try { localStorage.setItem("wb_tet_max_v1", JSON.stringify(state)); } catch(e) {
+        alert("⚠️ ফোনের স্টোরেজ পূর্ণ! বড় PDF হলে Google Drive লিংক দিন।");
+      }
+      updateUI();
     }
 
-    function updateMonetizationUI() {
-      const badge = document.getElementById("proBadge");
-      if (state.isPro) {
-        badge.textContent = "PRO 👑";
-        badge.classList.add("pro");
-        document.getElementById("topAdBanner").style.display = "none";
-      } else {
-        badge.textContent = "FREE";
-        badge.classList.remove("pro");
-        document.getElementById("topAdBanner").style.display = "flex";
-      }
+    function getAllMedia() {
+      return [...BAKED_MEDIA_ITEMS, ...state.customMedia];
+    }
+
+    function updateUI() {
       document.getElementById("topAdTitle").textContent = state.bannerTitle;
-      document.getElementById("topAdDesc").textContent = state.bannerDesc;
-      document.getElementById("topAdBtn").href = state.bannerUrl || state.payLink;
-      document.getElementById("payExternalLink").href = state.payLink;
+      document.getElementById("topAdBtn").href = state.adLink;
+      document.getElementById("midLibAdBtn").href = state.adLink;
+
+      const done = state.completedDays.length;
+      document.getElementById("dayProgressText").textContent = `${done} / 90 দিন সম্পন্ন`;
+      document.getElementById("dayProgressFill").style.width = `${Math.round((done / 90) * 100)}%`;
     }
 
-    // ==========================================
-    // 2. SYLLABUS DATA (WB PRIMARY IN-SERVICE TET)
-    // ==========================================
-    const syllabusData = [
-      {
-        code: "CDP",
-        name: "১. শিশু মনস্তত্ত্ব ও পেডাগগি (Child Development & Pedagogy)",
-        topics: [
-          "Growth, Development & Maturation (বৃদ্ধি, বিকাশ ও পরিপক্বতা)",
-          "রুশো (Rousseau) ও আর্নেস্ট জোন্স (Ernest Jones)-এর জীবনকাল বিকাশের পর্যায়",
-          "Jean Piaget-এর জ্ঞানীয় বিকাশের তত্ত্ব (Schema, Assimilation, Accommodation)",
-          "Lev Vygotsky (ZPD, Scaffolding, MKO) ও Kohlberg-এর নৈতিক বিকাশ",
-          "Thorndike, Pavlov, Skinner, Bandura ও Bruner-এর শিখন তত্ত্ব",
-          "বুদ্ধিমত্তা (Spearman, Gardner Multiple Intelligence, Sternberg) ও ব্যক্তিত্ব (Freud, Erikson)",
-          "Child-Centred & Progressive Education (John Dewey) এবং Constructivism (5E Model)",
-          "Inclusive Education, CWSN (Dyslexia, Dysgraphia, Dyscalculia) ও Gender Bias",
-          "Bloom's Taxonomy, Microteaching ও CCE মূল্যায়ন"
-        ]
-      },
-      {
-        code: "Bengali",
-        name: "২. বাংলা ভাষা ও পেডাগগি (Bengali Language & Pedagogy)",
-        topics: [
-          "ভাষার চারটি মৌলিক দক্ষতা (LSRW: শ্রবণ, কথন, পঠন ও লিখন)",
-          "গ্রহণমূলক (Receptive) ও উৎপাদনমূলক (Productive) দক্ষতার পার্থক্য",
-          "সমন্বিত ভাষা শিখন পদ্ধতি (Integrated Language Learning Approach)",
-          "সরব পাঠ (Loud Reading) ও নীরব পাঠ (Silent Reading)-এর সুবিধা ও অসুবিধা",
-          "পঠনের কৌশল: Skimming, Scanning, Intensive ও Extensive Reading",
-          "ধারণা পাঠ, চর্বণা পাঠ, স্বাদনা পাঠ ও সমধর্মী পাঠ",
-          "লিখন দক্ষতার স্তর, অনুলিপি, শ্রুতিলিখন, মুক্ত লিখন ও আদর্শ হস্তাক্ষর",
-          "ব্যাকরণ: ধ্বনি, বর্ণ, সন্ধি, সমাস, কারক, পদ পরিবর্তন ও বোধপরীক্ষণ"
-        ]
-      },
-      {
-        code: "English",
-        name: "৩. ইংরেজি ভাষা ও পেডাগগি (English Language & Pedagogy)",
-        topics: [
-          "Nature & Importance of English Language, LSRW & Integrated Approach",
-          "Language Acquisition vs Language Learning (Chomsky LAD, Krashen Input Hypothesis)",
-          "Methods & Approaches: GTM, Direct Method, Audio-Lingual, CLT & TBLT",
-          "Communicative Competence (Dell Hymes) & Fluency vs Accuracy",
-          "NEP 2020 & NCF 2005 Principles for Language Teaching & Multilingualism",
-          "Error Analysis (Omission, Addition, Misformation, Misordering) & Role of L1",
-          "Teaching Vocabulary, Grammar (Inductive/Deductive, PPP), Reading & Writing",
-          "Assessment (Formative, Summative, Diagnostic, Portfolio) & TLM/Realia"
-        ]
-      },
-      {
-        code: "Math",
-        name: "৪. গণিত ও পেডাগগি (Mathematics & Pedagogy)",
-        topics: [
-          "সংখ্যা তত্ত্ব, বিভাজ্যতা, ল.সা.গু ও গ.সা.গু",
-          "ভগ্নাংশ, দশমিক, শতকরা, লাভ-ক্ষতি ও গড়",
-          "জ্যামিতি (কোণ, ত্রিভুজ, চতুর্ভুজ, বৃত্ত ও পরিমিতি)",
-          "গণিতের প্রকৃতি, পাঠ্যক্রমে স্থান ও নির্ণায়ক অভীক্ষা (Diagnostic Test)"
-        ]
-      },
-      {
-        code: "EVS",
-        name: "৫. পরিবেশ বিদ্যা ও পেডাগগি (Environmental Studies)",
-        topics: [
-          "পরিবার ও বন্ধু, উদ্ভিদ, প্রাণী জগৎ, খাদ্য ও পুষ্টি",
-          "জল, বায়ু, মাটি, পরিবেশ দূষণ ও পশ্চিমবঙ্গের ভূগোল",
-          "পরিবেশ শিক্ষার লক্ষ্য, হাতে-কলমে কাজ ও ক্ষেত্র সমীক্ষা (Field Trip)"
-        ]
-      }
-    ];
+    function triggerAdModal(icon, title, desc, onAfter) {
+      pendingAdAction = onAfter;
+      document.getElementById("adModalIcon").textContent = icon;
+      document.getElementById("adModalTitle").textContent = title;
+      document.getElementById("adModalDesc").textContent = desc;
+      document.getElementById("adModal").classList.add("open");
+    }
 
-    // ==========================================
-    // 3. PRE-LOADED NOTES FROM YOUR 4 UPLOADED PDFs
-    // ==========================================
-    const builtInNotes = [
-      {
-        id: 1,
-        locked: false,
-        sub: "Bengali",
-        topic: "বাংলা পেডাগোজি: ভাষার দক্ষতা (LSRW), পাঠের প্রকারভেদ ও লিখন কৌশল",
-        summary: "• ৪টি মৌলিক দক্ষতা: শ্রবণ (Listening), কথন (Speaking), পঠন (Reading), লিখন (Writing)।\n• Receptive/Passive Skills: শ্রবণ ও পঠন (তথ্য গ্রহণ)। Productive/Active Skills: কথন ও লিখন (ভাব প্রকাশ)।\n• ড. মাইকেল ওয়েস্টের পঠনের ৫টি ধাপ: শব্দ পরিচিতি → শব্দের ব্যাখ্যা → সংশ্লেষণ → বিভাজন → সারবস্তু (Skimming)।\n• পঠন কৌশল: Skimming (মূল ভাব), Scanning (নির্দিষ্ট তথ্য), Intensive (গভীর পাঠ), Extensive (আনন্দের জন্য ব্যাপক পাঠ)।\n• বিশেষ পাঠ: ধারণা পাঠ (সাধারণ ধারণা), চর্বণা পাঠ (বিশ্লেষণমূলক), স্বাদনা পাঠ (কবিতার রসাস্বাদন), সমধর্মী পাঠ।"
-      },
-      {
-        id: 2,
-        locked: false,
-        sub: "CDP",
-        topic: "জীবনকালের গুরুত্বপূর্ণ পর্যায়: রুশো (Rousseau) ও আর্নেস্ট জোন্স (Ernest Jones)",
-        summary: "• রুশোর (Émile গ্রন্থ) বিকাশের ৪টি পর্যায়: ১. শৈশব (০–৫ বছর: ইন্দ্রিয় ও দেহের বিকাশ), ২. বাল্যকাল (৫–১২ বছর: সক্রিয় অভিজ্ঞতা), ৩. কৈশোরের সূচনা (১২–১৫ বছর: যুক্তি ও বুদ্ধি), ৪. কৈশোর (১৫–২০ বছর: আবেগ ও সামাজিকতা)।\n• আর্নেস্ট জোন্সের ৮টি পর্যায়: ১. গর্ভকাল, ২. শৈশব (০–২ বছর: বস্তু স্থায়িত্ব), ৩. প্রারম্ভিক বাল্যকাল (২–৬ বছর: প্রতীকী চিন্তা), ৪. পরবর্তী বাল্যকাল (৬–১২ বছর: শ্রেণিবিন্যাস ও সংরক্ষণ), ৫. কৈশোর (১২–১৮ বছর: বিমূর্ত চিন্তা), ৬. প্রারম্ভিক প্রাপ্তবয়স্কত্ব (১৮–৪০), ৭. মধ্য প্রাপ্তবয়স্কত্ব (৪০–৬৫), ৮. বার্ধক্য (৬৫+)।"
-      },
-      {
-        id: 3,
-        locked: false,
-        sub: "English",
-        topic: "CTET/TET English Pedagogy: LSRW, Methods (CLT, GTM, Direct) & Theories",
-        summary: "• Integrated Approach: Listening, Speaking, Reading & Writing are interrelated.\n• Acquisition vs Learning: Acquisition is natural & subconscious (mother tongue); Learning is formal & conscious.\n• Chomsky: Language Acquisition Device (LAD) & Universal Grammar.\n• Krashen: Comprehensible Input (i+1) & Monitor Hypothesis.\n• Methods: GTM (rules & translation), Direct Method (no mother tongue), Audio-Lingual (drills), CLT (fluency & real-life communication), TBLT (meaningful tasks).\n• Reading: Skimming (main idea), Scanning (specific info). Writing Process: Pre-writing → Drafting → Revising → Editing → Publishing."
-      },
-      {
-        id: 4,
-        locked: true,
-        sub: "CDP",
-        topic: "শিশু মনস্তত্ত্ব মাস্টার নোটস (Piaget, Vygotsky, Kohlberg, Bloom, CCE ও CWSN)",
-        summary: "• Growth (পরিমাণগত) vs Development (পরিমাণগত + গুণগত)। নীতি: Cephalocaudal (মাথা থেকে পা) ও Proximodistal (কেন্দ্র থেকে প্রান্ত)।\n• Piaget-এর ৪ স্তর: Sensorimotor (০-২: Object Permanence), Preoperational (২-৭: Egocentrism, Animism), Concrete Operational (৭-১১: Conservation, Reversibility), Formal Operational (১১+: Abstract thinking)।\n• Vygotsky: ZPD (একা ও সাহায্যে করার মধ্যবর্তী ক্ষেত্র), MKO, Scaffolding (সাময়িক সহায়তা), Private Speech।\n• Kohlberg: ৩টি Level ও ৬টি Stage (Heinz Dilemma—যুক্তির ধরন গুরুত্বপূর্ণ)।\n• Bloom's Revised Taxonomy: Remember → Understand → Apply → Analyze → Evaluate → Create.\n• SLD: Dyslexia (পড়া), Dysgraphia (লেখা), Dyscalculia (গণিত)। Microteaching Cycle: Plan → Teach → Feedback → Re-plan → Re-teach → Re-feedback."
-      },
-      {
-        id: 5,
-        locked: true,
-        sub: "English",
-        topic: "English Pedagogy 440+ One-Liners & PYQ Key Points (NEP 2020, Error Analysis, Assessment)",
-        summary: "• Dell Hymes: Communicative Competence (Linguistic, Sociolinguistic, Discourse, Strategic).\n• NEP 2020: Mother tongue/home language as medium of instruction in early years; Foundational Literacy & Numeracy (FLN).\n• Error Analysis Types: Omission, Addition, Misformation, Misordering. Errors are windows into learners' thinking.\n• Realia: Using real-life objects in class for concrete understanding.\n• Assessment: Formative (during learning/AfL), Summative (end of term/AoL), Diagnostic (learning gaps), Portfolio (holistic growth)."
-      }
-    ];
+    document.getElementById("btnAdContinue").addEventListener("click", () => {
+      if (state.adLink) window.open(state.adLink, "_blank");
+      document.getElementById("adModal").classList.remove("open");
+      if (pendingAdAction) { const fn = pendingAdAction; pendingAdAction = null; fn(); }
+    });
+    document.getElementById("btnCloseAdModal").addEventListener("click", () => {
+      document.getElementById("adModal").classList.remove("open");
+      pendingAdAction = null;
+    });
 
-    // ==========================================
-    // 4. RICH QUESTION BANK EXTRACTED FROM YOUR 4 PDFs
-    // ==========================================
-    const defaultQuestions = [
-      // Bengali Pedagogy PDF Questions
-      {
-        sub: "Bengali",
-        q: "ভাষার চারটি মৌলিক দক্ষতার মধ্যে কোন দুটি গ্রহণমূলক দক্ষতা (Receptive / Passive Skills)?",
-        opts: ["কথন ও লিখন", "শ্রবণ ও পঠন", "শ্রবণ ও কথন", "পঠন ও লিখন"],
-        ans: 1,
-        exp: "শ্রবণ (Listening) ও পঠন (Reading)-এর মাধ্যমে শিক্ষার্থী তথ্য গ্রহণ করে বলে এদের গ্রহণমূলক দক্ষতা বলে।"
-      },
-      {
-        sub: "Bengali",
-        q: "খবরের কাগজ হাতে পাওয়ার পর পুরো পাতা না পড়ে শুধু প্রধান হেডলাইনগুলোতে দ্রুত চোখ বুলিয়ে মূল ভাব বুঝে নেওয়াকে কী বলে?",
-        opts: ["স্ক্যানিং (Scanning)", "স্কিমিং (Skimming)", "চর্বণা পাঠ", "ইনটেনসিভ রিডিং"],
-        ans: 1,
-        exp: "আদ্যোপান্ত না পড়ে দ্রুত ওপর ওপর চোখ বুলিয়ে মূল ভাব বুঝে নেওয়াকে স্কিমিং (Skimming) বলে।"
-      },
-      {
-        sub: "Bengali",
-        q: "ড. মাইকেল ওয়েস্ট (Dr. Michael West) পঠন প্রক্রিয়াকে কয়টি ধাপে ভাগ করেছেন?",
-        opts: ["৩টি", "৪টি", "৫টি", "৬টি"],
-        ans: 2,
-        exp: "ড. মাইকেল ওয়েস্ট পঠনকে ৫টি ধাপে ভাগ করেছেন: শব্দ পরিচিতি, শব্দের ব্যাখ্যা, সংশ্লেষণ, বিভাজন এবং সারবস্তু।"
-      },
-      {
-        sub: "Bengali",
-        q: "কবিতার রস আস্বাদন, কবির গভীর অনুভূতি ও ছন্দসৌন্দর্য উপলব্ধি করার পাঠকে কী বলা হয়?",
-        opts: ["ধারণা পাঠ", "চর্বণা পাঠ", "স্বাদনা পাঠ (Appreciation Study)", "সমধর্মী পাঠ"],
-        ans: 2,
-        exp: "কাব্য-কবিতার নান্দনিক সৌন্দর্য ও রস আস্বাদনের পাঠ হলো স্বাদনা পাঠ।"
-      },
-      {
-        sub: "Bengali",
-        q: "শিক্ষক মুখে বলবেন এবং শিক্ষার্থীরা শুনে শুনে খাতায় লিখবে—এই কৌশলকে কী বলে?",
-        opts: ["অনুলিপি (Copying)", "শ্রুতিলিখন (Dictation)", "মুক্ত লিখন", "সমবেত পাঠ"],
-        ans: 1,
-        exp: "শ্রুতিলিখন (Dictation) শিক্ষার্থীদের বানান ও শ্রবণ দক্ষতা একসাথে যাচাই করে।"
-      },
+    // WhatsApp User Demand / Suggestion to 8513876751
+    document.getElementById("btnSendSuggestionWA").addEventListener("click", () => {
+      const txt = document.getElementById("userSuggestionInput").value.trim();
+      if (!txt) return alert("আপনার চাহিদা বা সাজেশনটি লিখুন!");
+      const msg = `নমস্কার, WB In-Service TET অ্যাপের জন্য আমার চাহিদা/সাজেশন:\n\n📌 ${txt}`;
+      window.open(`https://wa.me/${state.waNum}?text=${encodeURIComponent(msg)}`, "_blank");
+      document.getElementById("userSuggestionInput").value = "";
+    });
 
-      // Rousseau & Ernest Jones PDF Questions
-      {
-        sub: "CDP",
-        q: "ফরাসি দার্শনিক রুশোর (Rousseau) মতে 'বাল্যকাল' (Childhood)-এর বয়সসীমা কত?",
-        opts: ["জন্ম থেকে ৫ বছর", "৫ থেকে ১২ বছর", "১২ থেকে ১৫ বছর", "১৫ থেকে ২০ বছর"],
-        ans: 1,
-        exp: "রুশো তাঁর 'Émile' গ্রন্থে বিকাশের ৪টি পর্যায় বলেছেন: শৈশব (০-৫), বাল্যকাল (৫-১২), কৈশোরের সূচনা (১২-১৫) ও কৈশোর (১৫-২০)।"
-      },
-      {
-        sub: "CDP",
-        q: "ব্রিটিশ মনোবিশ্লেষক আর্নেস্ট জোন্স (Ernest Jones) জীবনকাল বিকাশকে কয়টি পর্যায়ে ভাগ করেছেন?",
-        opts: ["৪টি", "৬টি", "৮টি", "১০টি"],
-        ans: 2,
-        exp: "আর্নেস্ট জোন্স গর্ভকাল (Prenatal) থেকে বার্ধক্য পর্যন্ত মোট ৮টি পর্যায়ের কথা বলেছেন।"
-      },
-      {
-        sub: "CDP",
-        q: "শিশুর বিকাশের ক্ষেত্রে মাথা ও উপরের অংশের নিয়ন্ত্রণ আগে এবং নিচের অংশের নিয়ন্ত্রণ পরে আসাকে কোন নীতি বলে?",
-        opts: ["Proximodistal Principle", "Cephalocaudal Principle", "Spiral Principle", "Continuity Principle"],
-        ans: 1,
-        exp: "মাথা থেকে পায়ের দিকে বিকাশকে Cephalocaudal এবং কেন্দ্র থেকে প্রান্তের দিকে বিকাশকে Proximodistal বলে।"
-      },
-      {
-        sub: "CDP",
-        q: "একই পরিমাণ জল একটি চওড়া পাত্র থেকে লম্বা সরু গ্লাসে ঢাললে শিশু বলে 'লম্বা গ্লাসে জল বেশি'। Piaget-এর মতে শিশুটির কোন ধারণার অভাব রয়েছে?",
-        opts: ["Object Permanence", "Conservation (সংরক্ষণ)", "Animism", "Seriation"],
-        ans: 1,
-        exp: "Preoperational stage (২-৭ বছর)-এ শিশুর Conservation-এর ধারণা বিকশিত হয় না।"
-      },
-      {
-        sub: "CDP",
-        q: "শিশু একা যা করতে পারে এবং দক্ষ ব্যক্তির সাহায্যে যা করতে পারে—এই দুইয়ের মধ্যবর্তী ক্ষেত্রকে Vygotsky কী বলেছেন?",
-        opts: ["Schema", "Scaffolding", "Zone of Proximal Development (ZPD)", "Equilibration"],
-        ans: 2,
-        exp: "Actual Development এবং Potential Development-এর মধ্যবর্তী ক্ষেত্রই হলো ZPD।"
-      },
-      {
-        sub: "CDP",
-        q: "Revised Bloom's Taxonomy অনুযায়ী জ্ঞানমূলক ক্ষেত্রের (Cognitive Domain) সর্বোচ্চ স্তর কোনটি?",
-        opts: ["Evaluate", "Analyze", "Create", "Apply"],
-        ans: 2,
-        exp: "Revised Bloom's Taxonomy-র ক্রম: Remember → Understand → Apply → Analyze → Evaluate → Create।"
-      },
-      {
-        sub: "CDP",
-        q: "কোনো শিশুর সংখ্যা চিনতে ও সাধারণ গাণিতিক হিসাব করতে স্থায়ী অসুবিধা হলে তাকে কী বলে?",
-        opts: ["Dyslexia", "Dysgraphia", "Dyscalculia", "Aphasia"],
-        ans: 2,
-        exp: "Dyslexia = পড়া, Dysgraphia = লেখা, এবং Dyscalculia = গণিত ও সংখ্যা সংক্রান্ত শিখন অক্ষমতা।"
-      },
-      {
-        sub: "CDP",
-        q: "Microteaching-এর সঠিক চক্র (Cycle) কোনটি?",
-        opts: [
-          "Teach → Plan → Feedback → Re-teach",
-          "Plan → Teach → Feedback → Re-plan → Re-teach → Re-feedback",
-          "Plan → Feedback → Teach → Evaluate",
-          "Observe → Plan → Teach → Test"
-        ],
-        ans: 1,
-        exp: "Microteaching চক্র: Plan → Teach → Feedback → Re-plan → Re-teach → Re-feedback।"
-      },
+    function populateDaySelect() {
+      const sel = document.getElementById("daySelect");
+      sel.innerHTML = "";
+      DAYS_90.filter(x => x.month === currentMonth).forEach(d => {
+        const open = state.unlockedDays.includes(d.day);
+        const doneMark = state.completedDays.includes(d.day) ? "✅ " : "";
+        const opt = document.createElement("option");
+        opt.value = d.day;
+        opt.textContent = `${doneMark}${open ? "🔓" : "🔒"} Day ${d.day} (Month ${d.month}) — ${MATH_DATA[d.math].topic} ও ৪ বিষয়`;
+        if (d.day === currentDay) opt.selected = true;
+        sel.appendChild(opt);
+      });
+    }
 
-      // English Pedagogy PDF Questions (CTET PYQs & One-Liners)
-      {
-        sub: "English",
-        q: "According to Noam Chomsky, what is the inborn ability that enables children to acquire language?",
-        opts: ["Zone of Proximal Development", "Language Acquisition Device (LAD)", "Monitor Hypothesis", "Operant Conditioning"],
-        ans: 1,
-        exp: "Chomsky proposed that children are born with an innate Language Acquisition Device (LAD) and Universal Grammar."
-      },
-      {
-        sub: "English",
-        q: "Which reading strategy is used to locate a specific piece of information (like a date or name) quickly?",
-        opts: ["Skimming", "Scanning", "Extensive Reading", "Intensive Reading"],
-        ans: 1,
-        exp: "Scanning is looking quickly through a text to find specific information, whereas Skimming is reading for the general idea."
-      },
-      {
-        sub: "English",
-        q: "In Communicative Language Teaching (CLT), the role of the teacher is primarily that of a:",
-        opts: ["Strict controller", "Lecturer", "Facilitator and guide", "Translator"],
-        ans: 2,
-        exp: "In CLT, the teacher acts as a facilitator who encourages real-life communication and interaction."
-      },
-      {
-        sub: "English",
-        q: "When a learner writes 'He goed to school' instead of 'He went to school', what type of error is this?",
-        opts: ["Omission", "Addition", "Misformation (Overgeneralization)", "Misordering"],
-        ans: 2,
-        exp: "Using a wrong form of a word by overgeneralizing the '-ed' past tense rule is a Misformation error."
-      },
-      {
-        sub: "English",
-        q: "Who introduced the concept of 'Communicative Competence'?",
-        opts: ["B.F. Skinner", "Dell Hymes", "Jean Piaget", "Edward Thorndike"],
-        ans: 1,
-        exp: "Dell Hymes introduced the concept of Communicative Competence."
-      },
-      {
-        sub: "English",
-        q: "What is the correct sequence of steps in the Process Approach to Writing?",
-        opts: [
-          "Drafting → Pre-writing → Editing → Revising → Publishing",
-          "Pre-writing → Drafting → Revising → Editing → Publishing",
-          "Publishing → Editing → Drafting → Pre-writing",
-          "Revising → Pre-writing → Drafting → Publishing"
-        ],
-        ans: 1,
-        exp: "The Process Writing Approach follows: Pre-writing → Drafting → Revising → Editing → Publishing."
-      },
-      {
-        sub: "English",
-        q: "Using real objects (like fruits, toys, tickets) in an English classroom to teach vocabulary is known as:",
-        opts: ["Abstract aids", "Realia", "Drill method", "Translation"],
-        ans: 1,
-        exp: "Realia refers to real-life objects used in the classroom to provide concrete understanding."
-      },
+    function renderDay(dayNum) {
+      const dObj = DAYS_90.find(x => x.day === Number(dayNum)) || DAYS_90[0];
+      currentDay = dObj.day;
+      currentMonth = dObj.month;
+      document.querySelectorAll("#monthPills .pill").forEach(p => p.classList.toggle("active", Number(p.dataset.m) === currentMonth));
+      populateDaySelect();
 
-      // Math & EVS Questions
-      {
-        sub: "Math",
-        q: "প্রাথমিক শ্রেণিতে ভগ্নাংশের ধারণা দেওয়ার জন্য কোন শিক্ষণ সহায়ক উপকরণ (TLM) সবচেয়ে উপযুক্ত?",
-        opts: ["চক ও ডাস্টার", "কাগজ ভাঁজ করা বা আপেল/রুটি সমান ভাগে কেটে দেখানো", "লগারিদম টেবিল", "ক্যালকুলেটর"],
-        ans: 1,
-        exp: "বাস্তব বস্তু যেমন কাগজ ভাঁজ করা বা ফল সমান ভাগে কেটে দেখালে শিশুরা ভগ্নাংশ সহজে বোঝে।"
-      },
-      {
-        sub: "Math",
-        q: "কয়েকটি নির্দিষ্ট উদাহরণ থেকে শিক্ষার্থী যখন একটি সাধারণ নিয়ম বা সূত্রে পৌঁছায়, তখন তাকে কোন পদ্ধতি বলে?",
-        opts: ["অবরোহী পদ্ধতি (Deductive)", "আরোহী পদ্ধতি (Inductive)", "বক্তৃতা পদ্ধতি", "মুখস্থ পদ্ধতি"],
-        ans: 1,
-        exp: "Inductive Method = Specific Examples → General Rule।"
-      },
-      {
-        sub: "EVS",
-        q: "পরিবেশ বিদ্যা (EVS) শিক্ষাদানের ক্ষেত্রে নিচের কোন পদ্ধতিটি সবচেয়ে বিজ্ঞানসম্মত?",
-        opts: ["ব্ল্যাকবোর্ড থেকে নোট টুকতে দেওয়া", "ক্ষেত্র সমীক্ষা ও হাতে-কলমে পর্যবেক্ষণ (Field Trip)", "সংজ্ঞা মুখস্থ করানো", "কেবল বক্তৃতা পদ্ধতি"],
-        ans: 1,
-        exp: "পরিবেশ বিদ্যা সরাসরি প্রকৃতি ও চারপাশের পরিবেশ পর্যবেক্ষণের মাধ্যমে শেখা সবচেয়ে ফলপ্রসূ।"
-      },
-      {
-        sub: "EVS",
-        q: "পশ্চিমবঙ্গের রাজ্য প্রাণী (State Animal) কোনটি?",
-        opts: ["রয়্যাল বেঙ্গল টাইগার", "মেছো বিড়াল (Fishing Cat)", "একশৃঙ্গ গণ্ডার", "হাতি"],
-        ans: 1,
-        exp: "পশ্চিমবঙ্গের রাজ্য প্রাণী হলো মেছো বিড়াল (Fishing Cat)।"
-      }
-    ];
+      const cdp = CDP_DATA[dObj.cdp];
+      const bn = BN_DATA[dObj.bn];
+      const en = EN_DATA[dObj.en];
+      const mt = MATH_DATA[dObj.math];
+      const evs = EVS_DATA[dObj.evs];
 
-    // ==========================================
-    // 5. RENDER SYLLABUS
-    // ==========================================
-    function renderSyllabus() {
-      const container = document.getElementById("syllabusContainer");
-      let totalTopics = 0;
-      syllabusData.forEach(s => totalTopics += s.topics.length);
-
-      const doneCount = state.completedTopics.length;
-      const pct = totalTopics ? Math.round((doneCount / totalTopics) * 100) : 0;
-      document.getElementById("progressText").textContent = `${pct}% সম্পন্ন (${doneCount}/${totalTopics})`;
-      document.getElementById("progressFill").style.width = `${pct}%`;
-
-      container.innerHTML = syllabusData.map((sec, sIdx) => {
-        const subDone = sec.topics.filter((_, tIdx) => state.completedTopics.includes(`${sec.code}_${tIdx}`)).length;
-        const topicsHtml = sec.topics.map((tName, tIdx) => {
-          const key = `${sec.code}_${tIdx}`;
-          const isChecked = state.completedTopics.includes(key) ? "checked" : "";
-          return `
-            <div class="topic-row">
-              <span style="flex:1;padding-right:8px;">${tName}</span>
-              <input type="checkbox" class="topic-chk" ${isChecked} onchange="toggleTopic('${key}')" />
-            </div>
-          `;
-        }).join("");
-
-        return `
-          <div class="syl-card">
-            <div class="syl-head" onclick="toggleAccordion('sylBody_${sIdx}')">
-              <span>${sec.name}</span>
-              <span style="font-size:12px;color:var(--primary);">${subDone}/${sec.topics.length} ▾</span>
-            </div>
-            <div class="syl-body ${sIdx === 0 ? 'open' : ''}" id="sylBody_${sIdx}">
-              ${topicsHtml}
-            </div>
+      document.getElementById("dailyContentArea").innerHTML = `
+        <div class="qa-card cdp-c">
+          <span class="qa-tag">🧠 CDP • ${cdp.topic}</span>
+          <div class="qa-q">প্রশ্ন: ${cdp.q}</div>
+          <div class="qa-a">✅ উত্তর: ${cdp.a}</div>
+          <div class="qa-exp"><strong>💡 ব্যাখ্যা:</strong> ${cdp.exp}</div>
+        </div>
+        <div class="qa-card math-c">
+          <span class="qa-tag" style="background:#d97706;">🔢 গণিত (Details + Shortcut) • ${mt.topic}</span>
+          <div class="qa-q">প্রশ্ন: ${mt.q}</div>
+          <div class="qa-a">✅ উত্তর: ${mt.a}</div>
+          <div class="qa-exp"><strong>📝 বিস্তারিত নিয়ম (Details Process):</strong><br/>${mt.process}</div>
+          <div class="math-shortcut">${mt.shortcut}</div>
+        </div>
+        <div class="ad-strip" style="margin:12px 0;">
+          <div style="flex:1;">
+            <span class="ad-badge">SPONSORED AD</span>
+            <div style="font-size:13px;font-weight:700;color:#92400e;">📚 WB Primary TET স্পেশাল গাইড ও ফ্রি অফার</div>
           </div>
-        `;
-      }).join("");
+          <a href="${state.adLink}" target="_blank" class="btn btn-yellow" style="padding:6px 10px;font-size:12px;">👉 দেখুন</a>
+        </div>
+        <div class="qa-card bn-c">
+          <span class="qa-tag" style="background:#059669;">🇧🇩 বাংলা • ${bn.topic}</span>
+          <div class="qa-q">প্রশ্ন: ${bn.q}</div>
+          <div class="qa-a">✅ উত্তর: ${bn.a}</div>
+          <div class="qa-exp"><strong>💡 ব্যাখ্যা:</strong> ${bn.exp}</div>
+        </div>
+        <div class="qa-card en-c">
+          <span class="qa-tag" style="background:#2563eb;">🇬🇧 English • ${en.topic}</span>
+          <div class="qa-q">Q: ${en.q}</div>
+          <div class="qa-a">✅ Ans: ${en.a}</div>
+          <div class="qa-exp"><strong>💡 Explanation:</strong> ${en.exp}</div>
+        </div>
+        <div class="qa-card evs-c">
+          <span class="qa-tag" style="background:#0891b2;">🌿 পরিবেশ বিদ্যা (EVS) • ${evs.topic}</span>
+          <div class="qa-q">প্রশ্ন: ${evs.q}</div>
+          <div class="qa-a">✅ উত্তর: ${evs.a}</div>
+          <div class="qa-exp"><strong>💡 ব্যাখ্যা:</strong> ${evs.exp}</div>
+        </div>
+        <div class="ad-strip blue-ad" style="margin:12px 0;">
+          <div style="flex:1;">
+            <span class="ad-badge">BONUS OFFER</span>
+            <div style="font-size:13px;font-weight:700;color:#1e3a8a;">⚡ আজকের বোনাস কুইজ ও স্পন্সর ডিল চেক করুন</div>
+          </div>
+          <a href="${state.adLink}" target="_blank" class="btn btn-primary" style="width:auto;padding:6px 10px;font-size:12px;">👉 খুলুন</a>
+        </div>
+      `;
     }
 
-    function toggleAccordion(id) {
-      document.getElementById(id).classList.toggle("open");
-    }
-
-    function toggleTopic(key) {
-      if (state.completedTopics.includes(key)) {
-        state.completedTopics = state.completedTopics.filter(k => k !== key);
+    function openOrUnlockDay(targetDay) {
+      if (targetDay < 1 || targetDay > 90) return;
+      if (state.unlockedDays.includes(targetDay)) {
+        renderDay(targetDay);
       } else {
-        state.completedTopics.push(key);
+        triggerAdModal("🔒", `Day ${targetDay} ফ্রি আনলক করুন`, `একটি ছোট বিজ্ঞাপন দেখে Day ${targetDay} সম্পূর্ণ ফ্রি আনলক করুন!`, () => {
+          if (!state.unlockedDays.includes(targetDay)) state.unlockedDays.push(targetDay);
+          saveState();
+          renderDay(targetDay);
+        });
       }
-      saveState();
-      renderSyllabus();
     }
 
-    // ==========================================
-    // 6. RENDER NOTES WITH REWARDED AD UNLOCK
-    // ==========================================
-    let activeNoteFilter = "ALL";
-    let pendingUnlockNoteId = null;
+    document.getElementById("daySelect").addEventListener("change", (e) => {
+      const chosen = Number(e.target.value);
+      e.target.value = currentDay;
+      openOrUnlockDay(chosen);
+    });
 
-    function getAllNotes() {
-      return [...builtInNotes, ...state.customNotes];
+    document.getElementById("btnPrevDay").addEventListener("click", () => openOrUnlockDay(currentDay - 1));
+    document.getElementById("btnNextDay").addEventListener("click", () => openOrUnlockDay(currentDay + 1));
+
+    document.getElementById("btnCompleteDay").addEventListener("click", () => {
+      if (!state.completedDays.includes(currentDay)) {
+        state.completedDays.push(currentDay);
+        saveState();
+      }
+      triggerAdModal("🎉", `Day ${currentDay} সম্পন্ন হয়েছে!`, "দারুণ! পরের দিনের প্রস্তুতিতে যেতে বিজ্ঞাপন দেখে Continue করুন।", () => {
+        openOrUnlockDay(Math.min(90, currentDay + 1));
+      });
+    });
+
+    document.querySelectorAll("#monthPills .pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        currentMonth = Number(btn.dataset.m);
+        const firstDay = currentMonth === 1 ? 1 : (currentMonth === 2 ? 31 : 61);
+        openOrUnlockDay(firstDay);
+      });
+    });
+
+    // SUBJECT-WISE TAB (With In-Feed Ads after every 3 items for higher revenue)
+    function renderSubjectQa() {
+      const box = document.getElementById("subjectQaList");
+      const adHtml = `<div class="ad-strip" style="margin:10px 0;"><div style="flex:1;"><span class="ad-badge">SPONSORED AD</span><div style="font-size:12px;font-weight:700;color:#92400e;">🎯 ফ্রি স্টাডি মেটেরিয়াল সাপোর্ট করতে এখানে ক্লিক করুন</div></div><a href="${state.adLink}" target="_blank" class="btn btn-yellow" style="padding:5px 10px;font-size:11px;">👉 দেখুন</a></div>`;
+
+      if (activeSubFilter === "MATH") {
+        box.innerHTML = MATH_DATA.map((mt, i) => `
+          <div class="qa-card math-c">
+            <span class="qa-tag" style="background:#d97706;">🔢 গণিত #${i+1} • ${mt.topic}</span>
+            <div class="qa-q">${mt.q}</div>
+            <div class="qa-a">✅ উত্তর: ${mt.a}</div>
+            <div class="qa-exp"><strong>📝 বিস্তারিত নিয়ম:</strong><br/>${mt.process}</div>
+            <div class="math-shortcut">${mt.shortcut}</div>
+          </div>
+          ${(i + 1) % 3 === 0 ? adHtml : ""}
+        `).join("");
+      } else {
+        const map = { CDP: [CDP_DATA, "cdp-c", "#7c3aed", "🧠 CDP"], BN: [BN_DATA, "bn-c", "#059669", "🇧🇩 বাংলা"], EN: [EN_DATA, "en-c", "#2563eb", "🇬🇧 English"], EVS: [EVS_DATA, "evs-c", "#0891b2", "🌿 EVS"] };
+        const [arr, cls, col, lbl] = map[activeSubFilter];
+        box.innerHTML = arr.map((it, i) => `
+          <div class="qa-card ${cls}">
+            <span class="qa-tag" style="background:${col};">${lbl} #${i+1} • ${it.topic}</span>
+            <div class="qa-q">${it.q}</div>
+            <div class="qa-a">✅ উত্তর: ${it.a}</div>
+            <div class="qa-exp"><strong>💡 ব্যাখ্যা:</strong> ${it.exp}</div>
+          </div>
+          ${(i + 1) % 3 === 0 ? adHtml : ""}
+        `).join("");
+      }
     }
 
-    function renderNotes() {
-      const container = document.getElementById("notesList");
-      const allNotes = getAllNotes();
-      const filtered = activeNoteFilter === "ALL"
-        ? allNotes
-        : allNotes.filter(n => n.sub === activeNoteFilter);
+    document.querySelectorAll("#subFilterPills .pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#subFilterPills .pill").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeSubFilter = btn.dataset.sub;
+        renderSubjectQa();
+      });
+    });
+
+    // SPECIAL MEDIA LIBRARY (PDF + IMAGE + TEXT) WITH AD UNLOCK
+    function renderSpecialMedia() {
+      const box = document.getElementById("specialMediaList");
+      const all = getAllMedia();
+      const filtered = activeMediaFilter === "ALL" ? all : all.filter(m => m.type === activeMediaFilter);
 
       if (filtered.length === 0) {
-        container.innerHTML = `<p style="text-align:center;color:var(--muted);font-size:13px;padding:16px 0;">এই বিষয়ে এখনো কোনো নোট যোগ করা হয়নি।</p>`;
+        box.innerHTML = `<div style="text-align:center;padding:18px 8px;color:var(--muted);font-size:13px;">এখনো কোনো স্পেশাল PDF বা ছবি আপলোড করা হয়নি।<br/><strong>Admin Studio (PIN: 1234)</strong> থেকে যেকোনো PDF বা নোটসের ছবি আপলোড করুন!</div>`;
         return;
       }
 
-      container.innerHTML = filtered.map((n) => {
-        const isUnlocked = state.isPro || !n.locked || state.unlockedNoteIds.includes(n.id);
-
-        if (!isUnlocked) {
-          return `
-            <div class="note-card locked-note">
-              <span class="note-tag" style="background:#64748b;">🔒 ${n.sub} • প্রিমিয়াম নোট</span>
-              <div class="note-title">${n.topic}</div>
-              <p style="font-size:12px;color:var(--muted);margin:4px 0 10px;">এই সম্পূর্ণ রিভিশন নোটটি পড়তে ১০ সেকেন্ডের একটি বিজ্ঞাপন দেখুন অথবা TET Pro আনলক করুন।</p>
-              <button class="btn btn-yellow" style="padding:7px 12px;font-size:12px;" onclick="promptUnlockNote(${n.id}, '${n.topic.replace(/'/g, "")}')">🎬 বিজ্ঞাপন দেখে ফ্রি পড়ুন</button>
-            </div>
-          `;
-        }
-
-        let openBtn = "";
-        if (n.dataUrl) {
-          openBtn = `<button class="btn btn-primary" style="width:auto;padding:7px 12px;font-size:12px;" onclick="openPdfModal(${n.id})">📖 অ্যাপেই PDF পড়ুন</button>`;
-        } else if (n.link) {
-          openBtn = `<a href="${n.link}" target="_blank" class="btn btn-primary" style="width:auto;padding:7px 12px;font-size:12px;">🔗 Google Drive PDF খুলুন</a>`;
+      box.innerHTML = filtered.map(item => {
+        const isUnlocked = state.unlockedMedia.includes(item.id);
+        let bodyHtml = "";
+        if (!isUnlocked && (item.pdfData || item.imgData || item.driveLink)) {
+          bodyHtml = `<button class="btn btn-yellow" style="width:100%;margin-top:6px;" onclick="unlockMediaItem(${item.id})">🎬 ছোট বিজ্ঞাপন দেখে ফ্রি খুলুন</button>`;
+        } else {
+          let imgPart = item.imgData ? `<img src="${item.imgData}" class="media-thumb" onclick="openViewer(${item.id})" alt="Note Image" />` : "";
+          let btns = `<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px;">`;
+          if (item.pdfData) {
+            btns += `<button class="btn btn-primary" style="width:auto;padding:6px 12px;font-size:12px;" onclick="openViewer(${item.id})">📖 PDF পড়ুন</button>`;
+            btns += `<a href="${item.pdfData}" download="${item.title}.pdf" class="btn btn-yellow" style="padding:6px 12px;font-size:12px;">⬇️ Download PDF</a>`;
+          }
+          if (item.imgData) {
+            btns += `<button class="btn btn-primary" style="width:auto;padding:6px 12px;font-size:12px;" onclick="openViewer(${item.id})">🔍 ছবি বড় করে দেখুন</button>`;
+          }
+          if (item.driveLink) {
+            btns += `<a href="${item.driveLink}" target="_blank" class="btn btn-primary" style="width:auto;padding:6px 12px;font-size:12px;">🔗 Google Drive PDF খুলুন</a>`;
+          }
+          btns += `</div>`;
+          bodyHtml = `${imgPart}${item.text ? `<div class="qa-exp">${item.text}</div>` : ""}${btns}`;
         }
 
         return `
-          <div class="note-card">
-            <span class="note-tag">${n.sub}</span>
-            <div class="note-title">${n.topic}</div>
-            ${n.summary ? `<div class="note-desc">${n.summary}</div>` : ""}
-            <div class="note-actions">${openBtn}</div>
+          <div class="media-card">
+            <span class="qa-tag">${item.sub} • ${item.type}</span>
+            <div class="qa-q">${item.title}</div>
+            ${bodyHtml}
           </div>
         `;
       }).join("");
     }
 
-    function promptUnlockNote(noteId, title) {
-      pendingUnlockNoteId = noteId;
-      document.getElementById("unlockNoteTitle").textContent = title;
-      document.getElementById("adTimerBox").style.display = "none";
-      document.getElementById("unlockNoteModal").classList.add("open");
+    function unlockMediaItem(id) {
+      triggerAdModal("📂", "স্পেশাল নোট আনলক করুন", "একটি ছোট বিজ্ঞাপন দেখে এই PDF/ছবিটি সম্পূর্ণ ফ্রি খুলুন!", () => {
+        if (!state.unlockedMedia.includes(id)) state.unlockedMedia.push(id);
+        saveState();
+        renderSpecialMedia();
+      });
     }
 
-    document.getElementById("btnWatchNoteAd").addEventListener("click", () => {
-      if (state.adLink) window.open(state.adLink, "_blank");
-      const box = document.getElementById("adTimerBox");
-      const fill = document.getElementById("adProgFill");
-      const txt = document.getElementById("adTimerText");
-      box.style.display = "block";
-      let sec = 10;
-      const iv = setInterval(() => {
-        sec--;
-        fill.style.width = `${((10 - sec) / 10) * 100}%`;
-        txt.textContent = `বিজ্ঞাপন চলছে... ${sec} সেকেন্ড অপেক্ষা করুন`;
-        if (sec <= 0) {
-          clearInterval(iv);
-          if (pendingUnlockNoteId && !state.unlockedNoteIds.includes(pendingUnlockNoteId)) {
-            state.unlockedNoteIds.push(pendingUnlockNoteId);
-            saveState();
-          }
-          document.getElementById("unlockNoteModal").classList.remove("open");
-          renderNotes();
-          alert("🎉 অভিনন্দন! নোটটি আনলক হয়ে গেছে!");
-        }
-      }, 1000);
-    });
-
-    document.getElementById("btnCloseUnlockNote").addEventListener("click", () => {
-      document.getElementById("unlockNoteModal").classList.remove("open");
-    });
-
-    document.getElementById("btnModalProFromNote").addEventListener("click", () => {
-      document.getElementById("unlockNoteModal").classList.remove("open");
-      document.getElementById("proModal").classList.add("open");
-    });
-
-    function openPdfModal(id) {
-      const note = getAllNotes().find(x => x.id === id);
-      if (!note || !note.dataUrl) return;
-      document.getElementById("pdfModalTitle").textContent = note.topic;
-      document.getElementById("pdfViewerFrame").src = note.dataUrl;
-      document.getElementById("pdfModal").classList.add("open");
+    function openViewer(id) {
+      const item = getAllMedia().find(x => x.id === id);
+      if (!item) return;
+      document.getElementById("viewerTitle").textContent = item.title;
+      const body = document.getElementById("viewerBody");
+      if (item.imgData) {
+        body.innerHTML = `<img src="${item.imgData}" style="max-width:100%;max-height:100%;object-fit:contain;" />`;
+      } else if (item.pdfData) {
+        body.innerHTML = `<iframe src="${item.pdfData}" style="width:100%;height:100%;border:none;background:#fff;"></iframe>`;
+      }
+      document.getElementById("viewerModal").classList.add("open");
     }
 
-    document.getElementById("btnClosePdf").addEventListener("click", () => {
-      document.getElementById("pdfModal").classList.remove("open");
-      document.getElementById("pdfViewerFrame").src = "";
+    document.getElementById("btnCloseViewer").addEventListener("click", () => {
+      document.getElementById("viewerModal").classList.remove("open");
+      document.getElementById("viewerBody").innerHTML = "";
     });
 
-    document.querySelectorAll("#noteSubjectPills .pill").forEach(btn => {
+    document.querySelectorAll("#mediaFilterPills .pill").forEach(btn => {
       btn.addEventListener("click", () => {
-        document.querySelectorAll("#noteSubjectPills .pill").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll("#mediaFilterPills .pill").forEach(b => b.classList.remove("active"));
         btn.classList.add("active");
-        activeNoteFilter = btn.dataset.sub;
-        renderNotes();
+        activeMediaFilter = btn.dataset.mcat;
+        renderSpecialMedia();
       });
     });
 
-    // Save New PDF Note
-    document.getElementById("btnSavePdfNote").addEventListener("click", () => {
-      const sub = document.getElementById("addNoteSubject").value;
-      const topic = document.getElementById("addNoteTopic").value.trim();
-      const summary = document.getElementById("addNoteSummary").value.trim();
-      const link = document.getElementById("addNoteLink").value.trim();
-      const fileInput = document.getElementById("addNoteFile");
+    // MOCK TEST
+    const mockBank = [
+      { sub: "CDP", q: "মাথা থেকে পায়ের দিকে শিশুর বিকাশকে কোন নীতি বলে?", opts: ["Proximodistal", "Cephalocaudal", "Spiral", "Random"], ans: 1 },
+      { sub: "CDP", q: "Revised Bloom's Taxonomy-এর সর্বোচ্চ স্তর কোনটি?", opts: ["Evaluate", "Analyze", "Create", "Apply"], ans: 2 },
+      { sub: "MATH", q: "প্রথম ৫০টি স্বাভাবিক সংখ্যার (1+2+...+50) যোগফল কত?", opts: ["1225", "1275", "1300", "2550"], ans: 1 },
+      { sub: "MATH", q: "চিনির দাম 25% বাড়লে খরচ একই রাখতে ব্যবহার কত % কমাতে হবে?", opts: ["25%", "20%", "15%", "30%"], ans: 1 },
+      { sub: "MATH", q: "A একটি কাজ 10 দিনে ও B 15 দিনে করলে দুজনে একসাথে কত দিনে করবে?", opts: ["5 দিনে", "6 দিনে", "8 দিনে", "12 দিনে"], ans: 1 },
+      { sub: "BN", q: "ভাষার চারটি দক্ষতার মধ্যে কোন দুটি গ্রহণমূলক (Receptive)?", opts: ["কথন ও লিখন", "শ্রবণ ও পঠন", "পঠন ও লিখন", "শ্রবণ ও কথন"], ans: 1 },
+      { sub: "BN", q: "'নাবিক' শব্দের সঠিক সন্ধিবিচ্ছেদ কোনটি?", opts: ["নৌ + ইক", "না + বিক", "নব + ইক", "নৌ + বিক"], ans: 0 },
+      { sub: "EN", q: "Who introduced 'Communicative Competence'?", opts: ["Skinner", "Dell Hymes", "Piaget", "Thorndike"], ans: 1 },
+      { sub: "EN", q: "He is fond ___ reading books.", opts: ["in", "at", "of", "on"], ans: 2 },
+      { sub: "EVS", q: "মিনামাটা (Minamata) রোগ কোন ধাতুর দূষণে হয়?", opts: ["আর্সেনিক", "ক্যাডমিয়াম", "পারদ (Mercury)", "সীসা"], ans: 2 }
+    ];
 
-      if (!topic) return alert("অধ্যায় বা টপিকের নাম লিখুন!");
-
-      if (fileInput.files && fileInput.files[0]) {
-        const file = fileInput.files[0];
-        if (file.size > 3 * 1024 * 1024) {
-          return alert("⚠️ ফাইলটি ৩ MB-এর বড়! অনুগ্রহ করে ফাইলটি Google Drive-এ আপলোড করে তার লিংক দিন।");
-        }
-        const reader = new FileReader();
-        reader.onload = function(e) {
-          state.customNotes.unshift({ id: Date.now(), locked: false, sub, topic, summary, link: "", dataUrl: e.target.result });
-          saveState();
-          renderNotes();
-          resetNoteForm();
-          alert("✅ PDF ফাইল সফলভাবে সেভ হয়েছে!");
-        };
-        reader.readAsDataURL(file);
-      } else {
-        state.customNotes.unshift({ id: Date.now(), locked: false, sub, topic, summary, link, dataUrl: "" });
-        saveState();
-        renderNotes();
-        resetNoteForm();
-        alert("✅ নোট সফলভাবে সেভ হয়েছে!");
-      }
-    });
-
-    function resetNoteForm() {
-      document.getElementById("addNoteTopic").value = "";
-      document.getElementById("addNoteSummary").value = "";
-      document.getElementById("addNoteLink").value = "";
-      document.getElementById("addNoteFile").value = "";
-    }
-
-    // ==========================================
-    // 7. MOCK TEST ENGINE WITH POST-TEST DUAL AD
-    // ==========================================
-    let currentTestQs = [];
-    let mockTimerIv = null;
-
-    function getAllQuestions() {
-      return [...defaultQuestions, ...state.customQuestions];
-    }
+    let activeQs = [];
+    let mockIv = null;
 
     document.getElementById("btnStartMock").addEventListener("click", () => {
-      const sub = document.getElementById("mockSubjectSelect").value;
-      const pool = sub === "ALL" ? getAllQuestions() : getAllQuestions().filter(q => q.sub === sub);
-      if (pool.length === 0) return alert("এই বিষয়ে এখনো কোনো প্রশ্ন নেই!");
-
-      currentTestQs = [...pool].sort(() => Math.random() - 0.5);
+      const sub = document.getElementById("mockSubSelect").value;
+      activeQs = sub === "ALL" ? [...mockBank] : mockBank.filter(x => x.sub === sub);
       document.getElementById("mockSetupCard").style.display = "none";
       document.getElementById("mockResultCard").style.display = "none";
       document.getElementById("mockActiveArea").style.display = "block";
-      document.getElementById("btnSubmitMock").style.display = "block";
-      document.getElementById("mockTitleLabel").textContent = `${sub === "ALL" ? "ফুল মক টেস্ট" : sub + " মক টেস্ট"} (${currentTestQs.length}টি প্রশ্ন)`;
-
-      const qContainer = document.getElementById("questionsContainer");
-      qContainer.innerHTML = currentTestQs.map((item, idx) => `
-        <div class="q-box" id="qBox_${idx}">
-          <div class="q-text">${idx + 1}. [${item.sub}] ${item.q}</div>
-          ${item.opts.map((opt, oIdx) => `
-            <label class="opt-label" id="optLabel_${idx}_${oIdx}">
-              <input type="radio" name="q_${idx}" value="${oIdx}" />
-              <span>${opt}</span>
-            </label>
-          `).join("")}
-          <div class="exp-box" id="expBox_${idx}">💡 <strong>ব্যাখ্যা:</strong> ${item.exp || "সঠিক উত্তরটি উপরে সবুজ রঙে দেখানো হয়েছে।"}</div>
+      document.getElementById("mockQContainer").innerHTML = activeQs.map((q, i) => `
+        <div class="qa-card">
+          <div class="qa-q">${i+1}. [${q.sub}] ${q.q}</div>
+          ${q.opts.map((o, oi) => `<label style="display:block;padding:7px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:5px;cursor:pointer;"><input type="radio" name="mq_${i}" value="${oi}" /> ${o}</label>`).join("")}
         </div>
       `).join("");
-
-      clearInterval(mockTimerIv);
-      let totalSec = currentTestQs.length * 60;
-      mockTimerIv = setInterval(() => {
-        totalSec--;
-        const m = String(Math.floor(totalSec / 60)).padStart(2, "0");
-        const s = String(totalSec % 60).padStart(2, "0");
-        document.getElementById("mockTimer").textContent = `${m}:${s}`;
-        if (totalSec <= 0) {
-          clearInterval(mockTimerIv);
-          finalizeMockScore();
-        }
+      clearInterval(mockIv);
+      let sec = activeQs.length * 60;
+      mockIv = setInterval(() => {
+        sec--;
+        document.getElementById("mockTimerLbl").textContent = `${String(Math.floor(sec/60)).padStart(2,"0")}:${String(sec%60).padStart(2,"0")}`;
+        if (sec <= 0) { clearInterval(mockIv); showMockScore(); }
       }, 1000);
     });
 
-    function finalizeMockScore() {
-      clearInterval(mockTimerIv);
-      let score = 0;
-
-      currentTestQs.forEach((item, idx) => {
-        const selected = document.querySelector(`input[name="q_${idx}"]:checked`);
-        const userAns = selected ? Number(selected.value) : -1;
-
-        const correctLabel = document.getElementById(`optLabel_${idx}_${item.ans}`);
-        if (correctLabel) correctLabel.classList.add("correct-ans");
-
-        if (userAns === item.ans) {
-          score++;
-        } else if (userAns !== -1) {
-          const wrongLabel = document.getElementById(`optLabel_${idx}_${userAns}`);
-          if (wrongLabel) wrongLabel.classList.add("wrong-ans");
-        }
-
-        document.getElementById(`expBox_${idx}`).style.display = "block";
+    function showMockScore() {
+      clearInterval(mockIv);
+      let sc = 0;
+      activeQs.forEach((q, i) => {
+        const sel = document.querySelector(`input[name="mq_${i}"]:checked`);
+        if (sel && Number(sel.value) === q.ans) sc++;
       });
-
-      document.getElementById("btnSubmitMock").style.display = "none";
-      const resCard = document.getElementById("mockResultCard");
-      resCard.style.display = "block";
-      const pct = Math.round((score / currentTestQs.length) * 100);
-      document.getElementById("resultScoreText").textContent = `আপনার স্কোর: ${score} / ${currentTestQs.length}`;
-      document.getElementById("resultAccuracyText").textContent = `সঠিকতার হার: ${pct}% • নিচে প্রতিটি প্রশ্নের ব্যাখ্যা দেখুন`;
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      document.getElementById("mockActiveArea").style.display = "none";
+      document.getElementById("mockResultCard").style.display = "block";
+      document.getElementById("mockScoreText").textContent = `আপনার স্কোর: ${sc} / ${activeQs.length}`;
     }
 
     document.getElementById("btnSubmitMock").addEventListener("click", () => {
-      if (!state.isPro) {
-        document.getElementById("modalAdTitle").textContent = state.bannerTitle;
-        document.getElementById("modalAdDesc").textContent = state.bannerDesc;
-        document.getElementById("modalAdLinkBtn").href = state.bannerUrl || state.payLink;
-        document.getElementById("postTestAdModal").classList.add("open");
-      } else {
-        finalizeMockScore();
-      }
+      triggerAdModal("🏆", "মক টেস্ট সাবমিট হয়েছে!", "আপনার ফলাফল দেখতে নিচের বাটনে চাপুন।", showMockScore);
     });
-
-    document.getElementById("btnMockResultContinue").addEventListener("click", () => {
-      if (state.adLink) window.open(state.adLink, "_blank");
-      document.getElementById("postTestAdModal").classList.remove("open");
-      finalizeMockScore();
-    });
-
     document.getElementById("btnRetakeMock").addEventListener("click", () => {
-      document.getElementById("mockActiveArea").style.display = "none";
       document.getElementById("mockResultCard").style.display = "none";
       document.getElementById("mockSetupCard").style.display = "block";
     });
 
-    // Save Custom MCQ Question
-    document.getElementById("btnSaveNewQ").addEventListener("click", () => {
-      const sub = document.getElementById("addQSub").value;
-      const q = document.getElementById("addQText").value.trim();
-      const opts = [
-        document.getElementById("addOptA").value.trim(),
-        document.getElementById("addOptB").value.trim(),
-        document.getElementById("addOptC").value.trim(),
-        document.getElementById("addOptD").value.trim()
-      ];
-      const ans = Number(document.getElementById("addCorrectOpt").value);
-      const exp = document.getElementById("addQExp").value.trim();
-
-      if (!q || opts.some(o => !o)) return alert("প্রশ্ন এবং চারটি অপশনই পূরণ করুন!");
-
-      state.customQuestions.push({ sub, q, opts, ans, exp });
-      saveState();
-      document.getElementById("addQText").value = "";
-      document.getElementById("addOptA").value = "";
-      document.getElementById("addOptB").value = "";
-      document.getElementById("addOptC").value = "";
-      document.getElementById("addOptD").value = "";
-      document.getElementById("addQExp").value = "";
-      alert("✅ নতুন প্রশ্ন মক টেস্ট ব্যাংক-এ যোগ হয়েছে!");
-    });
-
-    // ==========================================
-    // 8. ADMIN STUDIO, PRO & SHARE
-    // ==========================================
-    document.getElementById("btnOpenProModal").addEventListener("click", () => {
-      document.getElementById("proModal").classList.add("open");
-    });
-    document.getElementById("btnClosePro").addEventListener("click", () => {
-      document.getElementById("proModal").classList.remove("open");
-    });
-    document.getElementById("btnActivatePro").addEventListener("click", () => {
-      const code = document.getElementById("proCodeInput").value.trim().toUpperCase();
-      if (code === "TET99" || code === "PRO99") {
-        state.isPro = true;
-        saveState();
-        renderNotes();
-        document.getElementById("proModal").classList.remove("open");
-        alert("👑 অভিনন্দন! সব প্রিমিয়াম নোটস ও মক টেস্ট আনলক হয়ে গেছে!");
-      } else {
-        alert("❌ ভুল কোড! সঠিক কোড দিন (Demo: TET99)।");
-      }
-    });
-
+    // ADMIN STUDIO: PDF + IMAGE (AUTO-COMPRESSED) + TEXT UPLOAD & 1-CLICK SELF-BAKING EXPORT
     document.getElementById("btnOpenAdmin").addEventListener("click", () => {
-      const pin = prompt("Admin PIN দিন:");
-      if (pin === state.adminPin) {
+      if (prompt("Admin PIN দিন:") === "1234") {
         document.getElementById("adminPanel").style.display = "block";
-        document.getElementById("adminPayLink").value = state.payLink;
         document.getElementById("adminAdLink").value = state.adLink;
         document.getElementById("adminBannerTitle").value = state.bannerTitle;
-        document.getElementById("adminBannerDesc").value = state.bannerDesc;
-        document.getElementById("adminBannerUrl").value = state.bannerUrl;
-      } else if (pin !== null) {
-        alert("❌ ভুল পিন!");
+        document.getElementById("adminWaNum").value = state.waNum;
       }
     });
 
-    document.getElementById("btnSaveAdminSettings").addEventListener("click", () => {
-      state.payLink = document.getElementById("adminPayLink").value.trim() || DEFAULT_PAY_LINK;
-      state.adLink = document.getElementById("adminAdLink").value.trim() || DEFAULT_AD_LINK;
-      state.bannerTitle = document.getElementById("adminBannerTitle").value.trim() || state.bannerTitle;
-      state.bannerDesc = document.getElementById("adminBannerDesc").value.trim() || state.bannerDesc;
-      state.bannerUrl = document.getElementById("adminBannerUrl").value.trim() || state.payLink;
-      saveState();
-      alert("✅ পেমেন্ট ও অ্যাড সেটিংস সেভ হয়েছে!");
-    });
+    function compressImageToDataUrl(file, callback) {
+      const reader = new FileReader();
+      reader.onload = function(ev) {
+        const img = new Image();
+        img.onload = function() {
+          const maxW = 1000;
+          let w = img.width, h = img.height;
+          if (w > maxW) { h = Math.round((h * maxW) / w); w = maxW; }
+          const c = document.createElement("canvas");
+          c.width = w; c.height = h;
+          c.getContext("2d").drawImage(img, 0, 0, w, h);
+          callback(c.toDataURL("image/jpeg", 0.72));
+        };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
 
-    document.getElementById("btnChangePin").addEventListener("click", () => {
-      const newPin = document.getElementById("adminNewPin").value.trim();
-      if (newPin.length >= 4) {
-        state.adminPin = newPin;
+    document.getElementById("btnAddMediaItem").addEventListener("click", () => {
+      const sub = document.getElementById("upSubject").value;
+      const title = document.getElementById("upTitle").value.trim();
+      const text = document.getElementById("upText").value.trim();
+      const driveLink = document.getElementById("upDriveLink").value.trim();
+      const pdfFile = document.getElementById("upPdfFile").files[0];
+      const imgFile = document.getElementById("upImgFile").files[0];
+
+      if (!title) return alert("নোট বা সাজেশনের শিরোনাম লিখুন!");
+
+      function finalizeAdd(type, pdfData, imgData) {
+        state.customMedia.unshift({ id: Date.now(), sub, type, title, text, driveLink, pdfData, imgData });
         saveState();
-        document.getElementById("adminNewPin").value = "";
-        alert(`✅ Admin PIN পরিবর্তন হয়ে '${newPin}' হয়েছে!`);
-      } else {
-        alert("❌ কমপক্ষে ৪ সংখ্যার PIN দিন!");
+        renderSpecialMedia();
+        document.getElementById("upTitle").value = "";
+        document.getElementById("upText").value = "";
+        document.getElementById("upDriveLink").value = "";
+        document.getElementById("upPdfFile").value = "";
+        document.getElementById("upImgFile").value = "";
+        alert("✅ সফলভাবে যুক্ত হয়েছে! সবার ফোনে পাঠাতে নিচে থেকে আপডেট করা index.html ডাউনলোড করুন।");
       }
+
+      if (imgFile) {
+        compressImageToDataUrl(imgFile, (dataUrl) => finalizeAdd("IMAGE", "", dataUrl));
+      } else if (pdfFile) {
+        if (pdfFile.size > 3 * 1024 * 1024) return alert("⚠️ PDF ৩ MB-এর বড়! Google Drive লিংক দিন।");
+        const r = new FileReader();
+        r.onload = (e) => finalizeAdd("PDF", e.target.result, "");
+        r.readAsDataURL(pdfFile);
+      } else if (driveLink) {
+        finalizeAdd("PDF", "", "");
+      } else {
+        finalizeAdd("TEXT", "", "");
+      }
+    });
+
+    document.getElementById("btnSaveAdmin").addEventListener("click", () => {
+      state.adLink = document.getElementById("adminAdLink").value.trim() || BAKED_SETTINGS.adLink;
+      state.bannerTitle = document.getElementById("adminBannerTitle").value.trim() || BAKED_SETTINGS.bannerTitle;
+      state.waNum = document.getElementById("adminWaNum").value.trim() || BAKED_SETTINGS.waNum;
+      saveState();
+      alert("✅ অ্যাড ও WhatsApp সেটিংস সেভ হয়েছে!");
+    });
+
+    document.getElementById("btnExportUpdatedApp").addEventListener("click", () => {
+      const mergedMedia = [...BAKED_MEDIA_ITEMS, ...state.customMedia];
+      const mergedSet = { adLink: state.adLink, bannerTitle: state.bannerTitle, waNum: state.waNum };
+      const block =
+        "/*__BAKED_TET_DATA_START__*/\n" +
+        "    const BAKED_MEDIA_ITEMS = " + JSON.stringify(mergedMedia) + ";\n" +
+        "    const BAKED_SETTINGS = " + JSON.stringify(mergedSet) + ";\n" +
+        "    /*__BAKED_TET_DATA_END__*/";
+
+      let fullDoc = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+      const sMark = "/*__BAKED_TET_DATA_START__*/";
+      const eMark = "/*__BAKED_TET_DATA_END__*/";
+      const sIdx = fullDoc.indexOf(sMark);
+      const eIdx = fullDoc.indexOf(eMark);
+      if (sIdx !== -1 && eIdx !== -1) {
+        fullDoc = fullDoc.substring(0, sIdx) + block + fullDoc.substring(eIdx + eMark.length);
+      }
+      const blob = new Blob([fullDoc], { type: "text/html;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "index.html";
+      a.click();
+      alert("✅ আপডেট করা index.html ডাউনলোড হয়েছে! এবার GitHub-এ আপলোড করে Commit changes দিন।");
     });
 
     document.getElementById("btnShareApp").addEventListener("click", () => {
-      const text = `📚 প্রাথমিক শিক্ষকদের *In-Service TET* প্রস্তুতির সেরা ফ্রি অ্যাপ!\n\n✅ সম্পূর্ণ সিলেবাস ও প্রোগ্রেস ট্র্যাকার\n✅ শিশু মনস্তত্ত্ব, বাংলা ও ইংরেজি পেডাগগির বাছাই করা নোটস\n✅ টাইমারসহ অনলাইন মক টেস্ট\n\nএখনই ওপেন করুন:\n${window.location.href}`;
-      if (navigator.share) {
-        navigator.share({ title: "In-Service TET Prep", text }).catch(() => {});
-      } else {
-        window.open("https://wa.me/?text=" + encodeURIComponent(text), "_blank");
-      }
+      const txt = `📚 WB Primary In-Service TET-এর ৯০ দিনের ১০০% ফ্রি প্রস্তুতি অ্যাপ!\n✅ ৫টি বিষয়ের সহজ প্রশ্নোত্তর ও ব্যাখ্যা\n✅ গণিতের বিস্তারিত নিয়ম ও Shortcut Rule\n✅ স্পেশাল PDF, নোটসের ছবি ও অনলাইন মক টেস্ট\n\nএখনই ওপেন করুন: ${window.location.href}`;
+      if (navigator.share) navigator.share({ title: "WB In-Service TET", text: txt }).catch(() => {});
+      else window.open("https://wa.me/?text=" + encodeURIComponent(txt), "_blank");
     });
+    document.getElementById("btnShareApp2").addEventListener("click", () => document.getElementById("btnShareApp").click());
 
     document.querySelectorAll(".nav-btn").forEach(btn => {
       btn.addEventListener("click", () => {
@@ -1323,24 +961,16 @@
     });
 
     let deferredPrompt;
-    window.addEventListener("beforeinstallprompt", (e) => {
-      e.preventDefault();
-      deferredPrompt = e;
-    });
+    window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); deferredPrompt = e; });
     document.getElementById("btnInstall").addEventListener("click", async () => {
-      if (deferredPrompt) {
-        deferredPrompt.prompt();
-        await deferredPrompt.userChoice;
-        deferredPrompt = null;
-      } else {
-        alert("📲 অ্যাপটি ফোনে সেভ করতে Chrome-এর ডানদিকের ৩টি ডট (⋮) মেনুতে ক্লিক করে 'Add to Home screen' বা 'Install app' সিলেক্ট করুন।");
-      }
+      if (deferredPrompt) { deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt = null; }
+      else alert("📲 Chrome-এর ⋮ মেনু থেকে 'Add to Home screen' সিলেক্ট করুন।");
     });
 
-    // Initialize
-    updateMonetizationUI();
-    renderSyllabus();
-    renderNotes();
+    updateUI();
+    renderDay(1);
+    renderSubjectQa();
+    renderSpecialMedia();
   </script>
 </body>
 </html>
