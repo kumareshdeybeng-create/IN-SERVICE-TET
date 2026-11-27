@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#1e3a8a" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <title>WB In-Service TET 90-Day Prep (100% Free)</title>
+  <title>WB In-Service TET 90-Day Prep (Full Syllabus)</title>
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
@@ -63,7 +63,6 @@
       font-weight: 700;
       cursor: pointer;
     }
-
     .container { max-width: 720px; margin: 0 auto; padding: 14px; }
     .card {
       background: var(--card);
@@ -75,7 +74,6 @@
     }
     .sec-title { font-size: 16px; font-weight: 700; margin: 0 0 6px; color: var(--primary); }
     .sec-sub { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
-
     select, input, textarea {
       width: 100%;
       padding: 10px 12px;
@@ -108,7 +106,6 @@
     .btn-red { background: var(--danger); color: #fff; }
     .btn-outline { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; }
 
-    /* High-Visibility Ad Strips */
     .ad-strip {
       background: linear-gradient(135deg, #fffbeb, #fef3c7);
       border: 1.5px solid #f59e0b;
@@ -120,17 +117,10 @@
       justify-content: space-between;
       gap: 10px;
     }
-    .ad-strip.blue-ad {
-      background: linear-gradient(135deg, #eff6ff, #dbeafe);
-      border-color: #3b82f6;
-    }
     .ad-badge {
       background: #d97706; color: #fff; font-size: 9px; font-weight: 700;
       padding: 2px 6px; border-radius: 4px; display: inline-block; margin-bottom: 2px;
     }
-    .blue-ad .ad-badge { background: #1d4ed8; }
-
-    /* Suggestion / WhatsApp Request Card */
     .req-card {
       background: linear-gradient(135deg, #ecfdf5, #d1fae5);
       border: 1.5px solid #34d399;
@@ -138,7 +128,6 @@
       padding: 14px;
       margin-bottom: 14px;
     }
-
     .pills { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
     .pill {
       padding: 7px 11px; border-radius: 99px; border: 1px solid #cbd5e1;
@@ -147,7 +136,6 @@
     }
     .pill.active { background: var(--primary); color: #fff; border-color: var(--primary); }
 
-    /* QA & Math Cards */
     .qa-card {
       border: 1px solid #cbd5e1;
       border-radius: 12px;
@@ -160,6 +148,8 @@
     .qa-card.en-c { border-left: 4px solid #2563eb; background: #eff6ff; }
     .qa-card.math-c { border-left: 4px solid #d97706; background: #fffbeb; }
     .qa-card.evs-c { border-left: 4px solid #0891b2; background: #ecfeff; }
+    .qa-card.rev-right { border-left: 5px solid #16a34a; background: #f0fdf4; }
+    .qa-card.rev-wrong { border-left: 5px solid #dc2626; background: #fef2f2; }
 
     .qa-tag {
       display: inline-block; font-size: 10px; font-weight: 700;
@@ -169,8 +159,8 @@
     .qa-q { font-size: 15px; font-weight: 700; margin: 2px 0 6px; color: #0f172a; }
     .qa-a { font-size: 14px; font-weight: 700; color: #15803d; margin-bottom: 6px; }
     .qa-exp {
-      font-size: 13px; color: #334155; background: rgba(255,255,255,0.9);
-      padding: 8px 10px; border-radius: 8px; line-height: 1.6; white-space: pre-line;
+      font-size: 13px; color: #334155; background: rgba(255,255,255,0.92);
+      padding: 8px 10px; border-radius: 8px; line-height: 1.65; white-space: pre-line;
     }
     .math-shortcut {
       margin-top: 8px;
@@ -182,8 +172,6 @@
       font-weight: 700;
       color: #92400e;
     }
-
-    /* Special Uploaded Media Cards (PDF + Image + Text) */
     .media-card {
       border: 1.5px solid #93c5fd;
       background: #eff6ff;
@@ -200,11 +188,9 @@
       margin: 8px 0;
       cursor: pointer;
     }
-
     .prog-wrap { width: 100%; height: 10px; background: #e2e8f0; border-radius: 99px; overflow: hidden; margin: 8px 0; }
     .prog-fill { height: 100%; background: var(--success); width: 0%; transition: width 0.3s; }
 
-    /* 5-Tab Bottom Nav */
     .bottom-nav {
       position: fixed; bottom: 0; left: 0; right: 0;
       background: #fff; border-top: 1px solid var(--border);
@@ -219,19 +205,18 @@
     }
     .nav-btn.active { color: var(--primary); font-weight: 700; }
     .nav-icon { font-size: 17px; }
-
     .pane { display: none; }
     .pane.active { display: block; }
 
     .modal {
-      position: fixed; inset: 0; background: rgba(15,23,42,0.85);
+      position: fixed; inset: 0; background: rgba(15,23,42,0.88);
       display: none; align-items: center; justify-content: center;
       padding: 14px; z-index: 200;
     }
     .modal.open { display: flex; }
     .modal-box-sm {
       background: #fff; border-radius: 16px; max-width: 420px; width: 100%;
-      padding: 20px; text-align: center; box-shadow: 0 20px 35px rgba(0,0,0,0.25);
+      padding: 20px; text-align: center; box-shadow: 0 20px 35px rgba(0,0,0,0.3);
     }
     .modal-viewer {
       background: #fff; border-radius: 14px; width: 100%; max-width: 680px;
@@ -250,7 +235,7 @@
       <div class="badge-icon">TET</div>
       <div>
         <div class="brand-title">WB In-Service TET <span class="status-pill">100% FREE</span></div>
-        <div class="brand-sub">৯০ দিন প্রস্তুতি • PDF ও ছবিসহ সাজেশন</div>
+        <div class="brand-sub">১২৫+ প্রশ্নোত্তর • ৫০টি মক টেস্ট • ৯০ দিন</div>
       </div>
     </div>
     <div style="display:flex;gap:5px;">
@@ -261,12 +246,11 @@
 
   <main class="container">
 
-    <!-- TOP SPONSORED BANNER (MONETAG) -->
+    <!-- TOP SPONSORED BANNER -->
     <div class="ad-strip" id="topAdBanner">
       <div style="flex:1;">
         <span class="ad-badge">SPONSORED AD</span>
         <div style="font-size:13px;font-weight:700;color:#92400e;" id="topAdTitle">🎁 ফ্রি স্টাডি মেটেরিয়াল ও স্পন্সর অফার দেখুন!</div>
-        <div style="font-size:11px;color:#475569;">অ্যাপটি সবার জন্য ১০০% ফ্রি রাখতে স্পন্সর বিজ্ঞাপনে ক্লিক করে সাপোর্ট করুন।</div>
       </div>
       <a id="topAdBtn" href="#" target="_blank" class="btn btn-yellow" style="padding:7px 10px;font-size:12px;white-space:nowrap;">👉 দেখুন</a>
     </div>
@@ -279,7 +263,7 @@
           <span style="font-weight:700;color:var(--success);font-size:13px;" id="dayProgressText">0 / 90 দিন সম্পন্ন</span>
         </div>
         <div class="prog-wrap"><div class="prog-fill" id="dayProgressFill"></div></div>
-        <p class="sec-sub" style="margin:4px 0 8px;">দিন ১–২ ফ্রি • পরের সব দিন (Day 3–90) ছোট বিজ্ঞাপন দেখে একদম ফ্রি আনলক করুন</p>
+        <p class="sec-sub" style="margin:4px 0 8px;">দিন ১ ফ্রি • পরের প্রতিটি দিন ও পেজে এগোতে ছোট বিজ্ঞাপন দেখে ফ্রি আনলক করুন</p>
 
         <div class="pills" id="monthPills">
           <button class="pill active" data-m="1">Month 1 (1–30)</button>
@@ -294,34 +278,44 @@
 
       <div style="display:flex;gap:8px;margin-bottom:14px;">
         <button class="btn btn-outline" style="flex:1;" id="btnPrevDay">⬅️ আগের দিন</button>
-        <button class="btn btn-green" style="flex:2;" id="btnCompleteDay">✅ পাঠ সম্পন্ন করুন</button>
-        <button class="btn btn-outline" style="flex:1;" id="btnNextDay">পরের দিন ➡️</button>
+        <button class="btn btn-green" style="flex:2;" id="btnCompleteDay">✅ পাঠ সম্পন্ন ও পরের দিন</button>
+        <button class="btn btn-yellow" style="flex:1;" id="btnNextDay">পরের দিন ➡️</button>
       </div>
 
       <!-- WHATSAPP DEMAND / SUGGESTION BOX (8513876751) -->
       <div class="req-card">
         <h3 class="sec-title" style="color:#065f46;">💬 আপনার চাহিদা ও সাজেশন জানান (WhatsApp)</h3>
-        <p class="sec-sub" style="margin-bottom:8px;">কোনো নির্দিষ্ট অধ্যায়ের PDF, অঙ্কের শর্টকাট বা সাজেশন লাগলে নিচে লিখে পাঠান—সরাসরি WhatsApp-এ পৌঁছে যাবে এবং পরের আপডেটেই অ্যাপে যুক্ত হবে!</p>
+        <p class="sec-sub" style="margin-bottom:8px;">কোনো অধ্যায়ের PDF, অঙ্কের শর্টকাট বা সাজেশন লাগলে নিচে লিখে পাঠান—সরাসরি WhatsApp-এ পৌঁছে যাবে!</p>
         <input type="text" id="userSuggestionInput" placeholder="যেমন: ভগ্নাংশের অঙ্ক বা বাংলা ব্যাকরণের সাজেশন PDF চাই..." />
         <button class="btn btn-green" style="width:100%;" id="btnSendSuggestionWA">📲 WhatsApp-এ সাজেশন পাঠান (8513876751)</button>
       </div>
     </section>
 
-    <!-- TAB 2: SUBJECT-WISE Q&A + MATH DETAILS & SHORTCUTS -->
+    <!-- TAB 2: FULL SYLLABUS SUBJECT-WISE Q&A (125 QUESTIONS, PAGINATED WITH MANDATORY AD GATE) -->
     <section class="pane" id="pane-subjects">
       <div class="card">
-        <h3 class="sec-title">📚 বিষয়ভিত্তিক প্রশ্নোত্তর, ব্যাখ্যা ও Math Shortcut</h3>
-        <p class="sec-sub">WB Govt Primary TET সিলেবাস অনুযায়ী প্রতিটি বিষয়ের সহজ প্রশ্নোত্তর ও ব্যাখ্যা</p>
+        <h3 class="sec-title">📚 সম্পূর্ণ সিলেবাস: বিষয়ভিত্তিক ১২৫টি প্রশ্নোত্তর</h3>
+        <p class="sec-sub">প্রতিটি বিষয়ে ২৫টি করে গুরুত্বপূর্ণ প্রশ্ন, সহজ ব্যাখ্যা এবং গণিতের বিস্তারিত নিয়ম ও শর্টকাট</p>
 
         <div class="pills" id="subFilterPills">
-          <button class="pill active" data-sub="MATH">🔢 গণিত (Details + Shortcut)</button>
-          <button class="pill" data-sub="CDP">🧠 শিশু মনস্তত্ত্ব</button>
-          <button class="pill" data-sub="BN">🇧🇩 বাংলা</button>
-          <button class="pill" data-sub="EN">🇬🇧 ইংরেজি</button>
-          <button class="pill" data-sub="EVS">🌿 পরিবেশ</button>
+          <button class="pill active" data-sub="MATH">🔢 গণিত (২৫টি)</button>
+          <button class="pill" data-sub="CDP">🧠 CDP (২৫টি)</button>
+          <button class="pill" data-sub="BN">🇧🇩 বাংলা (২৫টি)</button>
+          <button class="pill" data-sub="EN">🇬🇧 ইংরেজি (২৫টি)</button>
+          <button class="pill" data-sub="EVS">🌿 পরিবেশ (২৫টি)</button>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:12px;font-weight:700;color:var(--primary);">
+          <span id="subPageInfo">পেজ ১ / ৫</span>
+          <span>প্রতি পেজে ৫টি প্রশ্ন</span>
         </div>
 
         <div id="subjectQaList"></div>
+
+        <div style="display:flex;gap:8px;margin-top:10px;">
+          <button class="btn btn-outline" style="flex:1;" id="btnSubPrevPage">⬅️ আগের পেজ</button>
+          <button class="btn btn-yellow" style="flex:1;" id="btnSubNextPage">পরের পেজ ➡️</button>
+        </div>
       </div>
     </section>
 
@@ -329,7 +323,7 @@
     <section class="pane" id="pane-uploads">
       <div class="card">
         <h3 class="sec-title">📂 স্পেশাল সাজেশন, PDF ও ছবি লাইব্রেরি</h3>
-        <p class="sec-sub">পরীক্ষার্থীদের চাহিদা অনুযায়ী আপলোড করা সব PDF, হাতে লেখা নোটসের ছবি এবং সাজেশন এখানে পাবেন</p>
+        <p class="sec-sub">পরীক্ষার্থীদের চাহিদা অনুযায়ী আপলোড করা সব PDF, নোটসের ছবি এবং সাজেশন</p>
 
         <div class="pills" id="mediaFilterPills">
           <button class="pill active" data-mcat="ALL">সবগুলো</button>
@@ -340,29 +334,20 @@
 
         <div id="specialMediaList"></div>
       </div>
-
-      <!-- Ad Strip Inside Library -->
-      <div class="ad-strip blue-ad">
-        <div style="flex:1;">
-          <span class="ad-badge">SPONSORED</span>
-          <div style="font-size:13px;font-weight:700;color:#1e3a8a;">🔥 নতুন ফ্রি TET প্র্যাকটিস সেট ও অফার</div>
-        </div>
-        <a id="midLibAdBtn" href="#" target="_blank" class="btn btn-primary" style="width:auto;padding:6px 11px;font-size:12px;">👉 দেখুন</a>
-      </div>
     </section>
 
-    <!-- TAB 4: MOCK TEST -->
+    <!-- TAB 4: 50-QUESTION MOCK TEST WITH FULL RIGHT/WRONG ANSWER REVIEW -->
     <section class="pane" id="pane-mock">
       <div class="card" id="mockSetupCard">
-        <h3 class="sec-title">⏱️ অনলাইন মক টেস্ট (CBT Practice)</h3>
-        <p class="sec-sub">প্রতিদিন অনুশীলন শেষে সময় ধরে মক টেস্ট দিয়ে নিজেকে যাচাই করুন</p>
+        <h3 class="sec-title">⏱️ অনলাইন মক টেস্ট (৫০টি প্রশ্নের ব্যাংক)</h3>
+        <p class="sec-sub">সাবমিট করার পর কোনটি ভুল হলো আর সঠিক উত্তর কোনটি—ব্যাখ্যাসহ দেখতে পাবেন</p>
         <select id="mockSubSelect">
-          <option value="ALL">ফুল মক টেস্ট (সব ৫টি বিষয় মিলিয়ে)</option>
-          <option value="CDP">শিশু মনস্তত্ত্ব (CDP)</option>
-          <option value="BN">বাংলা (Bengali)</option>
-          <option value="EN">ইংরেজি (English)</option>
-          <option value="MATH">গণিত (Mathematics)</option>
-          <option value="EVS">পরিবেশ বিদ্যা (EVS)</option>
+          <option value="ALL">ফুল মক টেস্ট — সব ৫টি বিষয় (৫০টি প্রশ্ন)</option>
+          <option value="CDP">শিশু মনস্তত্ত্ব — CDP (১০টি প্রশ্ন)</option>
+          <option value="MATH">গণিত — Mathematics (১০টি প্রশ্ন)</option>
+          <option value="BN">বাংলা — Bengali (১০টি প্রশ্ন)</option>
+          <option value="EN">ইংরেজি — English (১০টি প্রশ্ন)</option>
+          <option value="EVS">পরিবেশ বিদ্যা — EVS (১০টি প্রশ্ন)</option>
         </select>
         <button class="btn btn-primary" id="btnStartMock">▶️ মক টেস্ট শুরু করুন</button>
       </div>
@@ -373,31 +358,33 @@
           <span>⏱️ <span id="mockTimerLbl">10:00</span></span>
         </div>
         <div id="mockQContainer"></div>
-        <button class="btn btn-green" style="width:100%;padding:13px;" id="btnSubmitMock">✅ সাবমিট করুন ও স্কোর দেখুন</button>
+        <button class="btn btn-green" style="width:100%;padding:13px;font-size:15px;" id="btnSubmitMock">✅ সাবমিট করুন ও সঠিক উত্তর দেখুন</button>
       </div>
 
-      <div class="card" id="mockResultCard" style="display:none;text-align:center;">
-        <div style="font-size:34px;">🏆</div>
-        <h3 id="mockScoreText" style="margin:6px 0;">আপনার স্কোর: 0 / 0</h3>
-        <button class="btn btn-yellow" id="btnRetakeMock">🔄 আবার মক টেস্ট দিন</button>
+      <div id="mockResultArea" style="display:none;">
+        <div class="card" style="text-align:center;">
+          <div style="font-size:34px;">🏆</div>
+          <h3 id="mockScoreText" style="margin:6px 0;">আপনার স্কোর: 0 / 0</h3>
+          <p id="mockSummaryStats" style="font-size:13px;color:var(--muted);margin:0 0 12px;"></p>
+          <button class="btn btn-yellow" id="btnRetakeMock">🔄 আবার মক টেস্ট দিন</button>
+        </div>
+        <h4 style="margin:0 0 8px;color:var(--primary);">📋 ভুল ও সঠিক উত্তরের বিস্তারিত তালিকা:</h4>
+        <div id="mockReviewList"></div>
       </div>
     </section>
 
-    <!-- TAB 5: SHARE & ADMIN QUICK-UPDATE STUDIO (PDF + IMAGE + TEXT + 1-CLICK EXPORT) -->
+    <!-- TAB 5: SHARE & ADMIN QUICK-UPDATE STUDIO -->
     <section class="pane" id="pane-admin">
       <div class="card">
         <h3 class="sec-title">📤 শিক্ষকদের গ্রুপে অ্যাপটি শেয়ার করুন</h3>
-        <p class="sec-sub">যত বেশি পরীক্ষার্থী এই ফ্রি অ্যাপটি ব্যবহার করবেন, আপনার বিজ্ঞাপন থেকে আয় তত বেশি বাড়বে!</p>
         <button class="btn btn-green" style="width:100%;" id="btnShareApp2">📲 WhatsApp-এ শেয়ার করুন</button>
       </div>
 
       <div class="card" style="background:#f1f5f9;">
         <h3 class="sec-title">⚙️ Admin Quick-Update & Ad Studio (PIN: 1234)</h3>
-        <p class="sec-sub">ফোন থেকেই যেকোনো PDF, নোটসের ছবি (Image) বা সাজেশন আপলোড করুন এবং ১ ক্লিকে সবার জন্য আপডেট করুন।</p>
         <button class="btn" style="background:#0f172a;color:#fff;width:100%;" id="btnOpenAdmin">🔐 Admin Studio খুলুন</button>
 
         <div id="adminPanel" style="display:none;margin-top:12px;border-top:1px solid #cbd5e1;padding-top:12px;">
-          <!-- UPLOAD PDF / IMAGE / TEXT -->
           <div style="background:#fff;border:1.5px solid #2563eb;border-radius:12px;padding:12px;margin-bottom:14px;">
             <h4 style="margin:0 0 8px;color:#1e3a8a;">⚡ ১. নতুন PDF, ছবি (Image) বা সাজেশন আপলোড করুন</h4>
             <select id="upSubject">
@@ -418,7 +405,6 @@
             <button class="btn btn-primary" id="btnAddMediaItem">+ অ্যাপে যুক্ত করুন</button>
           </div>
 
-          <!-- AD SETTINGS -->
           <div style="background:#fff;border:1px solid #cbd5e1;border-radius:12px;padding:12px;margin-bottom:14px;">
             <h4 style="margin:0 0 8px;color:#0f172a;">💰 ২. Monetag অ্যাড ও WhatsApp নম্বর সেটিংস</h4>
             <label style="font-size:12px;font-weight:700;">Monetag Direct Ad Link:</label>
@@ -430,12 +416,10 @@
             <button class="btn btn-yellow" style="width:100%;" id="btnSaveAdmin">Save Ad Settings</button>
           </div>
 
-          <!-- 1-CLICK SELF-BAKING EXPORT TO GITHUB -->
           <div style="background:#fef3c7;border:1.5px solid #f59e0b;border-radius:12px;padding:12px;">
             <h4 style="margin:0 0 6px;color:#92400e;">🚀 ৩. সব ইউজারের ফোনে একসাথে আপডেট পাঠান</h4>
-            <p style="font-size:12px;color:#78350f;margin:0 0 10px;">নতুন PDF বা ছবি যোগ করার পর নিচের বাটনে চাপলে আপডেট করা <strong>index.html</strong> ডাউনলোড হবে—সেটি GitHub-এ আপলোড করলেই সবার ফোনে চলে যাবে!</p>
             <button class="btn btn-orange" id="btnExportUpdatedApp">⬇️ আপডেট করা index.html ডাউনলোড করুন</button>
-            <a href="https://github.com/kumareshdeybeng-create/INSERVICE-TET/upload/main" target="_blank" class="btn" style="background:#1e293b;color:#fff;width:100%;margin-top:8px;font-size:13px;">🌐 সরাসরি GitHub Upload পেজ খুলুন</a>
+            <a href="https://github.com/kumareshdeybeng-create/IN-SERVICE-TET/upload/main" target="_blank" class="btn" style="background:#1e293b;color:#fff;width:100%;margin-top:8px;font-size:13px;">🌐 সরাসরি GitHub Upload পেজ খুলুন</a>
           </div>
         </div>
       </div>
@@ -443,23 +427,22 @@
 
   </main>
 
-  <!-- 5-Tab Bottom Navigation -->
   <nav class="bottom-nav">
     <button class="nav-btn active" data-target="pane-90days"><span class="nav-icon">📅</span>৯০ দিন</button>
-    <button class="nav-btn" data-target="pane-subjects"><span class="nav-icon">📚</span>বিষয় ও Math</button>
+    <button class="nav-btn" data-target="pane-subjects"><span class="nav-icon">📚</span>সিলেবাস</button>
     <button class="nav-btn" data-target="pane-uploads"><span class="nav-icon">📂</span>PDF ও ছবি</button>
     <button class="nav-btn" data-target="pane-mock"><span class="nav-icon">⏱️</span>মক টেস্ট</button>
     <button class="nav-btn" data-target="pane-admin"><span class="nav-icon">⚙️</span>অ্যাডমিন</button>
   </nav>
 
-  <!-- Monetag Ad Unlock Modal -->
+  <!-- MANDATORY AD GATE MODAL (User MUST click the Ad button to proceed!) -->
   <div class="modal" id="adModal">
     <div class="modal-box-sm">
-      <div style="font-size:34px;" id="adModalIcon">🎉</div>
-      <h3 style="margin:6px 0;" id="adModalTitle">অ্যাক্টিভিটি সম্পন্ন হয়েছে!</h3>
-      <p style="font-size:13px;color:var(--muted);margin-bottom:14px;" id="adModalDesc">পরবর্তী ধাপে যেতে নিচের বাটনে চাপুন (একটি ছোট স্পন্সর বিজ্ঞাপন খুলবে)।</p>
-      <button class="btn btn-yellow" style="width:100%;margin-bottom:10px;padding:13px;font-size:15px;" id="btnAdContinue">🎬 বিজ্ঞাপন দেখে এগিয়ে যান (Free)</button>
-      <button class="btn btn-outline" style="width:100%;" id="btnCloseAdModal">বন্ধ করুন</button>
+      <div style="font-size:36px;" id="adModalIcon">🔒</div>
+      <h3 style="margin:6px 0;" id="adModalTitle">পরবর্তী পেজ আনলক করুন</h3>
+      <p style="font-size:13px;color:var(--muted);margin-bottom:14px;" id="adModalDesc">এগিয়ে যেতে নিচের বাটনে ক্লিক করে একটি ছোট বিজ্ঞাপন দেখুন—সাথে সাথেই আনলক হয়ে যাবে।</p>
+      <button class="btn btn-yellow" style="width:100%;margin-bottom:10px;padding:14px;font-size:15px;" id="btnAdContinue">🎬 বিজ্ঞাপন দেখে আনলক করুন (এগিয়ে যান)</button>
+      <button class="btn btn-outline" style="width:100%;font-size:12px;" id="btnCloseAdModal">পিছনে ফিরে যান (Cancel)</button>
     </div>
   </div>
 
@@ -484,16 +467,17 @@
     };
     /*__BAKED_TET_DATA_END__*/
 
-        const CDP_DATA = [{"topic": "Growth & Development", "q": "বৃদ্ধি (Growth) ও বিকাশ (Development)-এর মূল পার্থক্য কী?", "a": "বৃদ্ধি হলো পরিমাণগত (Quantitative) পরিবর্তন (উচ্চতা, ওজন), আর বিকাশ হলো পরিমাণগত ও গুণগত (Qualitative) সামগ্রিক পরিবর্তন।", "exp": "বৃদ্ধি একটি নির্দিষ্ট বয়সে থেমে যায়, কিন্তু বিকাশ জন্ম থেকে মৃত্যু পর্যন্ত জীবনব্যাপী চলে।"}, {"topic": "Cephalocaudal Principle", "q": "মাথা থেকে পায়ের দিকে শিশুর বিকাশকে কোন নীতি বলে?", "a": "Cephalocaudal Principle (মস্তিষ্ক-পাদমুখী নীতি)।", "exp": "শিশু প্রথমে মাথা ও ঘাড়ের নিয়ন্ত্রণ শেখে, তারপর বসা ও শেষে পা দিয়ে হাঁটা শেখে।"}, {"topic": "Piaget's Theory", "q": "Jean Piaget-এর মতে কোন স্তরে শিশুর মধ্যে Conservation (সংরক্ষণ) ও Reversibility আসে?", "a": "Concrete Operational Stage (৭–১১ বছর)।", "exp": "Preoperational stage (২–৭ বছর)-এ শিশু আকৃতি বদলালে পরিমাণ বদলে গেছে মনে করে, কিন্তু ৭–১১ বছরে যুক্তি দিয়ে বুঝতে পারে পরিমাণ একই আছে।"}, {"topic": "Vygotsky's ZPD", "q": "Lev Vygotsky-এর মতে ZPD (Zone of Proximal Development) কী?", "a": "শিশু একা যা করতে পারে এবং দক্ষ ব্যক্তির সাহায্যে যা করতে পারে—এই দুইয়ের মধ্যবর্তী ক্ষেত্র।", "exp": "এই ক্ষেত্রটিতে শিক্ষক বা সহপাঠী (MKO) যে সাময়িক সহায়তা দেন তাকে Scaffolding বলে।"}, {"topic": "Kohlberg's Moral Development", "q": "Kohlberg-এর নৈতিক বিকাশের তত্ত্বে মোট কয়টি স্তর (Level) ও পর্যায় (Stage) আছে?", "a": "৩টি স্তর (Pre-conventional, Conventional, Post-conventional) এবং ৬টি পর্যায়।", "exp": "Kohlberg-এর Heinz Dilemma-তে উত্তরের চেয়ে নৈতিক যুক্তির ধরন (Moral Reasoning) বেশি গুরুত্বপূর্ণ।"}, {"topic": "Thorndike's Laws", "q": "Thorndike-এর শিখনের প্রধান ৩টি সূত্র কী কী?", "a": "Law of Readiness (প্রস্তুতি), Law of Exercise (অনুশীলন) এবং Law of Effect (ফললাভ)।", "exp": "কোনো কাজের ফল সন্তোষজনক হলে সেই কাজটি আবার করার প্রবণতা বাড়ে—এটিই Law of Effect।"}, {"topic": "Skinner's Operant Conditioning", "q": "Negative Reinforcement ও Punishment-এর মধ্যে পার্থক্য কী?", "a": "Negative Reinforcement ভালো আচরণ বাড়ায় (অপ্রীতিকর কিছু সরিয়ে), আর Punishment খারাপ আচরণ কমায়।", "exp": "TET পরীক্ষায় মনে রাখবেন: Negative Reinforcement কখনোই শাস্তি (Punishment) নয়।"}, {"topic": "Gardner's Multiple Intelligence", "q": "Howard Gardner-এর বহুমুখী বুদ্ধির তত্ত্বে কয় ধরনের বুদ্ধির কথা বলা হয়েছে?", "a": "প্রধান ৮ ধরনের বুদ্ধি (Linguistic, Logical-Math, Spatial, Musical, Bodily-Kinesthetic, Interpersonal, Intrapersonal, Naturalistic)।", "exp": "প্রত্যেক শিশুর বুদ্ধির ধরন আলাদা, তাই এক পদ্ধতিতে সবার বিচার করা উচিত নয়।"}, {"topic": "Inclusive Education & SLD", "q": "Dyslexia, Dysgraphia এবং Dyscalculia কোন কোন বিষয়ের শিখন অক্ষমতা?", "a": "Dyslexia = পড়া, Dysgraphia = লেখা, এবং Dyscalculia = গণিত/সংখ্যা।", "exp": "এটি কম বুদ্ধিমত্তার লক্ষণ নয়; উপযুক্ত Multisensory ও সহায়ক পদ্ধতিতে এঁরা ভালো শিখতে পারেন।"}, {"topic": "Bloom's Taxonomy", "q": "Revised Bloom's Taxonomy (2001) অনুযায়ী Cognitive Domain-এর সর্বোচ্চ স্তর কোনটি?", "a": "Create (সৃষ্টি করা)।", "exp": "সঠিক ক্রম: Remember → Understand → Apply → Analyze → Evaluate → Create।"}, {"topic": "CCE & Assessment", "q": "Assessment for Learning এবং Assessment of Learning-এর পার্থক্য কী?", "a": "Assessment for Learning হলো শিখন চলাকালীন উন্নতির জন্য (Formative), আর Assessment of Learning হলো পাঠ শেষে অর্জনের মূল্যায়ন (Summative)।", "exp": "Diagnostic Test দিয়ে শিশুর দুর্বলতা খুঁজে বের করে Remedial Teaching দেওয়া হয়।"}, {"topic": "Microteaching", "q": "Microteaching-এর সঠিক চক্র (Cycle) কোনটি?", "a": "Plan → Teach → Feedback → Re-plan → Re-teach → Re-feedback।", "exp": "এটি ৫–১০ জন শিক্ষার্থী ও ৫–১০ মিনিট সময়ের মধ্যে একটি নির্দিষ্ট Teaching Skill উন্নতির কৌশল।"}, {"topic": "Progressive Education", "q": "John Dewey-এর প্রগতিশীল শিক্ষার মূল মন্ত্র কী?", "a": "Learning by Doing (হাতে-কলমে কাজের মাধ্যমে শেখা)।", "exp": "এখানে শিশু সক্রিয় শিক্ষার্থী এবং শিক্ষক হলেন Facilitator বা সহায়ক।"}, {"topic": "Chomsky's LAD", "q": "Noam Chomsky-এর মতে শিশুর ভাষা অর্জনের জন্মগত ক্ষমতাকে কী বলে?", "a": "LAD (Language Acquisition Device) এবং Universal Grammar।", "exp": "চমস্কির মতে শিশু শুধু অনুকরণ করে নয়, জন্মগত ক্ষমতার সাহায্যে অসংখ্য নতুন বাক্য তৈরি করতে পারে।"}, {"topic": "Maslow's Motivation", "q": "Maslow-এর চাহিদার শ্রেণিবিন্যাস তত্ত্বে সর্বনিম্ন ও সর্বোচ্চ স্তর কোনটি?", "a": "সর্বনিম্ন: Physiological Needs (খাদ্য, ঘুম), সর্বোচ্চ: Self-Actualization (আত্ম-উপলব্ধি)।", "exp": "ক্ষুধার্ত বা ভীত শিক্ষার্থী পড়াশোনায় মনোযোগ দিতে পারে না, তাই নিরাপদ ও আনন্দদায়ক পরিবেশ জরুরি।"}];
-        const BN_DATA = [{"topic": "ভাষার ৪টি দক্ষতা (LSRW)", "q": "ভাষার চারটি মৌলিক দক্ষতা কী কী এবং কোন দুটি গ্রহণমূলক (Receptive)?", "a": "শ্রবণ, কথন, পঠন ও লিখন (LSRW)। এর মধ্যে শ্রবণ ও পঠন হলো গ্রহণমূলক (Receptive) দক্ষতা।", "exp": "কথন ও লিখন হলো উৎপাদনমূলক (Productive/Active) দক্ষতা, কারণ এর মাধ্যমে ভাব প্রকাশ করা হয়।"}, {"topic": "পঠন কৌশল (Skimming & Scanning)", "q": "Skimming ও Scanning-এর মধ্যে পার্থক্য কী?", "a": "Skimming হলো ওপর ওপর চোখ বুলিয়ে মূল ভাব নেওয়া, আর Scanning হলো নির্দিষ্ট কোনো তথ্য (যেমন তারিখ বা নম্বর) খুঁজে বের করা।", "exp": "খবরের কাগজের হেডলাইন দেখা Skimming, আর রুটিনে নিজের পরীক্ষার তারিখ খোঁজা Scanning।"}, {"topic": "সরব ও নীরব পাঠ", "q": "প্রাথমিক স্তরে সরব পাঠ (Loud Reading) কেন বেশি জরুরি?", "a": "বর্ণ ও শব্দের সঠিক উচ্চারণ শেখা, জড়তা কাটানো এবং ছন্দ-যতিচিহ্ন বোঝার জন্য।", "exp": "উচ্চতর শ্রেণিতে গভীর অধ্যয়ন ও দ্রুত পড়ার জন্য নীরব পাঠ (Silent Reading) বেশি কার্যকর।"}, {"topic": "পাঠের প্রকারভেদ", "q": "কবিতার রস আস্বাদন ও কবির অনুভূতি উপলব্ধির পাঠকে কী বলে?", "a": "স্বাদনা পাঠ (Appreciation Study)।", "exp": "সাধারণ ধারণার জন্য ধারণা পাঠ, আর গভীর বিচার-বিশ্লেষণের জন্য চর্বণা পাঠ (Critical Study) করা হয়।"}, {"topic": "লিখন দক্ষতা", "q": "শ্রুতিলিখন (Dictation)-এর মূল উপকারিতা কী?", "a": "এটি একসাথে শিক্ষার্থীর শ্রবণ দক্ষতা (Listening) এবং সঠিক বানান লেখার ক্ষমতা যাচাই করে।", "exp": "দেখে লেখাকে অনুলিপি (Copying) এবং নিজের ভাষায় লেখাকে মুক্ত লিখন (Free Writing) বলে।"}, {"topic": "সন্ধি বিচ্ছেদ", "q": "'বিদ্যালয়' ও 'নাবিক' শব্দ দুটির সঠিক সন্ধিবিচ্ছেদ কী?", "a": "বিদ্যা + আলয় = বিদ্যালয়; নৌ + ইক = নাবিক।", "exp": "স্বরধ্বনির সাথে স্বরধ্বনির মিলনে স্বরসন্ধি হয় (আ+আ=আ; ঔ+ই=আবি)।"}, {"topic": "সমাস", "q": "'সিংহাসন' ও 'দম্পতি' কোন সমাসের উদাহরণ?", "a": "সিংহাসন = মধ্যপদলোপী কর্মধারয় (সিংহ চিহ্নিত আসন); দম্পতি = দ্বন্দ্ব সমাস (জায়া ও পতি)।", "exp": "যে সমাসে উভয় পদের অর্থই প্রাধান্য পায় তাকে দ্বন্দ্ব সমাস বলে।"}, {"topic": "কারক ও বিভক্তি", "q": "'তিলে তৈল আছে' — এখানে 'তিলে' কোন কারক?", "a": "অধিকরণ কারকে 'এ' বিভক্তি।", "exp": "ক্রিয়ার আধার বা স্থান/সময় বোঝালে অধিকরণ কারক হয় (তিলের মধ্যে তৈল আছে)।"}, {"topic": "ধ্বনি ও বর্ণ", "q": "বাংলা ভাষায় মৌলিক স্বরধ্বনি কয়টি?", "a": "৭টি (অ, আ, ই, উ, এ, ও, অ্যা)।", "exp": "বাংলা বর্ণমালায় স্বরবর্ণ ১১টি হলেও মৌলিক স্বরধ্বনি ৭টি।"}, {"topic": "সংশোধনমূলক শিক্ষণ", "q": "সংশোধনমূলক শিক্ষণ (Remedial Teaching) কখন দেওয়া হয়?", "a": "নির্ণায়ক অভীক্ষা (Diagnostic Test)-এর মাধ্যমে শিক্ষার্থীর শিখন-ঘাটতি শনাক্ত করার পর।", "exp": "পিছিয়ে পড়া শিক্ষার্থীদের মূল স্রোতে ফিরিয়ে আনাই এর লক্ষ্য।"}];
-        const EN_DATA = [{"topic": "Acquisition vs Learning", "q": "What is the main difference between Language Acquisition and Language Learning?", "a": "Acquisition is natural and subconscious (like mother tongue); Learning is formal and conscious (in a classroom).", "exp": "Stephen Krashen emphasized that real fluency comes more from acquisition through comprehensible input (i+1)."}, {"topic": "CLT Approach", "q": "What is the primary focus of Communicative Language Teaching (CLT)?", "a": "Meaningful real-life communication and fluency rather than rote grammar rules.", "exp": "In CLT, the teacher acts as a Facilitator and encourages pair work, group discussion, and role play."}, {"topic": "Receptive vs Productive", "q": "Which two skills are Productive (Active) Skills in English?", "a": "Speaking and Writing.", "exp": "Listening and Reading are Receptive (Passive) Skills because learners receive information through them."}, {"topic": "Error Analysis", "q": "Writing 'He goed to school' instead of 'He went to school' is which type of error?", "a": "Misformation (Overgeneralization) Error.", "exp": "The learner over-applied the regular '-ed' past tense rule. Errors are windows into a learner's thinking."}, {"topic": "Process Writing", "q": "What is the correct order of steps in Process Approach to Writing?", "a": "Pre-writing → Drafting → Revising → Editing → Publishing.", "exp": "Brainstorming happens in Pre-writing, and grammar/spelling correction happens in Editing."}, {"topic": "Realia & TLM", "q": "What is 'Realia' in an English classroom?", "a": "Using real-life objects (fruits, tickets, toys, menus) as teaching aids.", "exp": "Realia makes vocabulary learning concrete, joyful, and connected to real life."}, {"topic": "Grammar Teaching", "q": "Which method is best for teaching grammar at the primary level: Inductive or Deductive?", "a": "Inductive Method (Examples first, then rules in context).", "exp": "Deductive gives rules first; Inductive helps children discover patterns naturally from familiar examples."}, {"topic": "Communicative Competence", "q": "Who introduced the concept of 'Communicative Competence'?", "a": "Dell Hymes.", "exp": "It has 4 components: Linguistic, Sociolinguistic, Discourse, and Strategic competence."}, {"topic": "Preposition Rule", "q": "Fill in the blank: 'He is fond ___ reading story books.'", "a": "of ('fond of').", "exp": "Appropriate prepositions: fond of, good at, afraid of, proud of, listen to."}, {"topic": "NEP 2020 Language", "q": "What does NEP 2020 recommend as the medium of instruction up to Grade 5?", "a": "Mother tongue / Home language / Local language.", "exp": "NEP 2020 promotes Multilingualism and Foundational Literacy & Numeracy (FLN)."}];
-        const MATH_DATA = [{"topic": "সংখ্যা তত্ত্ব (Number System)", "q": "প্রথম ৫০টি স্বাভাবিক সংখ্যার (1 + 2 + 3 + ... + 50) যোগফল কত?", "a": "1275", "process": "১. এখানে প্রথম পদ $a = 1$, শেষ পদ $l = 50$ এবং মোট পদ সংখ্যা $n = 50$।\n২. সমান্তর প্রগতির সূত্র: $\\text{যোগফল} = \\frac{n(n+1)}{2}$\n৩. মান বসিয়ে পাই: $\\frac{50 \\times (50+1)}{2} = \\frac{50 \\times 51}{2} = 25 \\times 51 = 1275$।", "shortcut": "⚡ Shortcut Rule: শেষ সংখ্যাটিকে তার পরের সংখ্যা দিয়ে গুণ করে ২ দিয়ে ভাগ করুন। এখানে $(50 \\times 51) \\div 2 = 25 \\times 51 = 1275$।"}, {"topic": "ল.সা.গু ও গ.সা.গু (LCM & HCF)", "q": "দুটি সংখ্যার ল.সা.গু 60 এবং গ.সা.গু 5। একটি সংখ্যা 15 হলে অপর সংখ্যাটি কত?", "a": "20", "process": "১. আমরা জানি: $\\text{প্রথম সংখ্যা} \\times \\text{দ্বিতীয় সংখ্যা} = \\text{ল.সা.গু} \\times \\text{গ.সা.গু}$\n২. ধরি, অপর সংখ্যাটি $x$।\n৩. $15 \\times x = 60 \\times 5 \\Rightarrow 15x = 300$\n৪. $x = \\frac{300}{15} = 20$।", "shortcut": "⚡ Shortcut Rule: $\\text{অপর সংখ্যা} = \\frac{\\text{LCM} \\times \\text{HCF}}{\\text{দেওয়া সংখ্যা}} = \\frac{60 \\times 5}{15} = 4 \\times 5 = 20$।"}, {"topic": "শতকরা (Percentage)", "q": "চিনির দাম 25% বেড়ে গেলে, খরচ একই রাখতে চিনির ব্যবহার শতকরা কত কমাতে হবে?", "a": "20%", "process": "১. ধরি, আগে 100 টাকার চিনি লাগতো। 25% দাম বাড়ায় এখন সেই চিনির দাম = $100 + 25 = 125$ টাকা।\n২. খরচ 100 টাকাই রাখতে হলে 125 টাকার মধ্যে কমাতে হবে 25 টাকা।\n৩. শতকরা কমাতে হবে = $\\frac{25}{125} \\times 100 = \\frac{1}{5} \\times 100 = 20\\%$।", "shortcut": "⚡ Shortcut Rule: দাম $R\\%$ বাড়লে ব্যবহার কমাতে হবে = $\\frac{R}{100+R} \\times 100\\% = \\frac{25}{125} \\times 100 = 20\\%$।"}, {"topic": "লাভ ও ক্ষতি (Profit & Loss)", "q": "একটি বই 240 টাকায় বিক্রি করলে 20% লাভ হয়। বইটির ক্রয়মূল্য কত?", "a": "200 টাকা", "process": "১. 20% লাভ মানে ক্রয়মূল্য 100 টাকা হলে বিক্রয়মূল্য $100 + 20 = 120$ টাকা।\n২. বিক্রয়মূল্য 120 টাকা হলে ক্রয়মূল্য = 100 টাকা।\n৩. বিক্রয়মূল্য 240 টাকা হলে ক্রয়মূল্য = $\\frac{100}{120} \\times 240 = 100 \\times 2 = 200$ টাকা।", "shortcut": "⚡ Shortcut Rule: $\\text{ক্রয়মূল্য} = \\text{বিক্রয়মূল্য} \\times \\frac{100}{100 + \\text{লাভ}\\%} = 240 \\times \\frac{100}{120} = 200$ টাকা।"}, {"topic": "গড় (Average)", "q": "৫টি সংখ্যার গড় 20। এদের মধ্যে ৪টি সংখ্যার গড় 18 হলে ৫ম সংখ্যাটি কত?", "a": "28", "process": "১. ৫টি সংখ্যার মোট সমষ্টি = $5 \\times 20 = 100$।\n২. ৪টি সংখ্যার মোট সমষ্টি = $4 \\times 18 = 72$।\n৩. অতএব, ৫ম সংখ্যাটি = $100 - 72 = 28$।", "shortcut": "⚡ Shortcut Rule: $20 + (20 - 18) \\times 4 = 20 + 8 = 28$ (গড় ২ কমেছে ৪টি সংখ্যায়, তাই ৫ম সংখ্যায় $2 \\times 4 = 8$ বেশি থাকবে)।"}, {"topic": "ভগ্নাংশের তুলনা (Fractions)", "q": "$\\frac{3}{4}$ এবং $\\frac{5}{6}$-এর মধ্যে কোন ভগ্নাংশটি বড়?", "a": "$\\frac{5}{6}$ বড়", "process": "১. হর 4 ও 6-এর ল.সা.গু = 12।\n২. $\\frac{3}{4} = \\frac{3 \\times 3}{4 \\times 3} = \\frac{9}{12}$ এবং $\\frac{5}{6} = \\frac{5 \\times 2}{6 \\times 2} = \\frac{10}{12}$।\n৩. যেহেতু $10 > 9$, তাই $\\frac{5}{6}$ বড়।", "shortcut": "⚡ Shortcut Rule (কোনা-কুনি গুণ): $3 \\times 6 = 18$ এবং $5 \\times 4 = 20$। যেহেতু $20 > 18$, তাই ডানদিকের $\\frac{5}{6}$ বড়!"}, {"topic": "সময় ও কার্য (Time & Work)", "q": "A একটি কাজ 10 দিনে এবং B ওই কাজ 15 দিনে করতে পারে। দুজনে একসাথে কাজটি কত দিনে শেষ করবে?", "a": "6 দিনে", "process": "১. A ১ দিনে করে $\\frac{1}{10}$ অংশ এবং B ১ দিনে করে $\\frac{1}{15}$ অংশ।\n২. দুজনে ১ দিনে করে = $\\frac{1}{10} + \\frac{1}{15} = \\frac{3+2}{30} = \\frac{5}{30} = \\frac{1}{6}$ অংশ।\n৩. সম্পূর্ণ কাজ করতে সময় লাগবে = 6 দিন।", "shortcut": "⚡ Shortcut Rule: $\\frac{x \\times y}{x + y} = \\frac{10 \\times 15}{10 + 15} = \\frac{150}{25} = 6$ দিন।"}, {"topic": "জ্যামিতি (Geometry)", "q": "একটি ত্রিভুজের দুটি কোণ $50^\\circ$ ও $60^\\circ$ হলে তৃতীয় কোণটির মান কত?", "a": "$70^\\circ$", "process": "১. আমরা জানি, ত্রিভুজের তিনটি কোণের সমষ্টি সর্বদা $180^\\circ$।\n২. দুটি কোণের যোগফল = $50^\\circ + 60^\\circ = 110^\\circ$।\n৩. তৃতীয় কোণ = $180^\\circ - 110^\\circ = 70^\\circ$।", "shortcut": "⚡ Shortcut Rule: সরাসরি $180 - (50 + 60) = 70^\\circ$। (মনে রাখবেন: চতুর্ভুজের ৪ কোণের সমষ্টি $360^\\circ$)।"}, {"topic": "সরল সুদ (Simple Interest)", "q": "500 টাকার বার্ষিক 6% সরল সুদের হারে 4 বছরের সুদ কত হবে?", "a": "120 টাকা", "process": "১. এখানে আসল $P = 500$, সুদের হার $R = 6\\%$, সময় $T = 4$ বছর।\n২. সূত্র: $I = \\frac{P \\times R \\times T}{100}$\n৩. $I = \\frac{500 \\times 6 \\times 4}{100} = 5 \\times 24 = 120$ টাকা।", "shortcut": "⚡ Shortcut Rule: ৪ বছরে মোট সুদের হার = $6\\% \\times 4 = 24\\%$। 500-এর $24\\% = 5 \\times 24 = 120$ টাকা।"}, {"topic": "বিভাজ্যতা (Divisibility)", "q": "4572 সংখ্যাটি কি 9 দিয়ে সম্পূর্ণ বিভাজ্য?", "a": "হ্যাঁ, বিভাজ্য", "process": "১. 4572-কে 9 দিয়ে ভাগ করলে: $9 \\times 508 = 4572$, ভাগশেষ 0।\n২. তাই সংখ্যাটি 9 দ্বারা বিভাজ্য।", "shortcut": "⚡ Shortcut Rule (3 ও 9-এর নিয়ম): অঙ্কগুলোর যোগফল করুন: $4 + 5 + 7 + 2 = 18$। যেহেতু 18 সংখ্যাটি 9 দিয়ে ভাগ যায়, তাই পুরো সংখ্যাটিও 9 দিয়ে বিভাজ্য!"}, {"topic": "গণিত পেডাগগি (Math Pedagogy)", "q": "কয়েকটি নির্দিষ্ট উদাহরণ থেকে সাধারণ সূত্রে পৌঁছানোকে কোন পদ্ধতি বলে?", "a": "আরোহী পদ্ধতি (Inductive Method)।", "process": "১. শিক্ষার্থী প্রথমে দেখে $2+3=5$, $3+2=5$।\n২. এভাবে একাধিক উদাহরণ দেখে সে সাধারণ নিয়ম $a+b=b+a$ আবিষ্কার করে।\n৩. প্রাথমিক স্তরে এটি সবচেয়ে বিজ্ঞানসম্মত।", "shortcut": "⚡ Shortcut Rule: Inductive = Example → Rule (বিশেষ থেকে সাধারণ); Deductive = Rule → Example (সাধারণ থেকে বিশেষ)।"}, {"topic": "আয়তক্ষেত্রের পরিসীমা ও ক্ষেত্রফল", "q": "একটি আয়তক্ষেত্রের দৈর্ঘ্য 12 মিটার ও প্রস্থ 8 মিটার হলে পরিসীমা ও ক্ষেত্রফল কত?", "a": "পরিসীমা 40 মিটার, ক্ষেত্রফল 96 বর্গমিটার", "process": "১. পরিসীমা = $2 \\times (\\text{দৈর্ঘ্য} + \\text{প্রস্থ}) = 2 \\times (12 + 8) = 2 \\times 20 = 40$ মিটার।\n২. ক্ষেত্রফল = $\\text{দৈর্ঘ্য} \\times \\text{প্রস্থ} = 12 \\times 8 = 96$ বর্গমিটার।", "shortcut": "⚡ Shortcut Rule: পরিসীমা = (দৈর্ঘ্য+প্রস্থ)-এর দ্বিগুণ; ক্ষেত্রফল = দৈর্ঘ্য ও প্রস্থের গুণফল।"}];
-        const EVS_DATA = [{"topic": "পশ্চিমবঙ্গের ভূগোল", "q": "পশ্চিমবঙ্গের রাজ্য প্রাণী, রাজ্য পাখি ও রাজ্য ফুল কী কী?", "a": "রাজ্য প্রাণী: মেছো বিড়াল (Fishing Cat), রাজ্য পাখি: সাদা বুক মাছরাঙা, রাজ্য ফুল: শিউলি।", "exp": "পশ্চিমবঙ্গের রাজ্য বৃক্ষ হলো ছাতিম (Chatim)।"}, {"topic": "খাদ্য ও পুষ্টি", "q": "ভিটামিন A, C এবং D-এর অভাবে কোন কোন রোগ হয়?", "a": "ভিটামিন A = রাতকানা, ভিটামিন C = স্কার্ভি, ভিটামিন D = রিকেট।", "exp": "ভিটামিন B1-এর অভাবে বেরিবেরি এবং আয়োডিনের অভাবে গলগণ্ড (Goitre) হয়।"}, {"topic": "পরিবেশ দূষণ", "q": "মিনামাটা (Minamata) ও ইতাই-ইতাই (Itai-Itai) রোগ কোন ধাতুর দূষণে হয়?", "a": "মিনামাটা = পারদ (Mercury), ইতাই-ইতাই = ক্যাডমিয়াম (Cadmium)।", "exp": "আর্সেনিক দূষণে ব্ল্যাকফুট (Blackfoot) রোগ হয়।"}, {"topic": "বাস্তুতন্ত্র (Ecosystem)", "q": "খাদ্যশৃঙ্খলে শক্তির প্রবাহ কেমন এবং ১০% সূত্র কে দিয়েছেন?", "a": "শক্তির প্রবাহ সর্বদা একমুখী (Unidirectional) এবং ১০% সূত্র দিয়েছেন লিন্ডেম্যান (Lindeman)।", "exp": "এক পুষ্টিস্তর থেকে পরের স্তরে মাত্র ১০% শক্তি স্থানান্তরিত হয়।"}, {"topic": "পরিবেশ আন্দোলন", "q": "চিপকো (Chipko) আন্দোলনের নেতৃত্ব কে দিয়েছিলেন?", "a": "সুন্দরলাল বহুগুণা (১৯৭৩, উত্তরাখণ্ড)।", "exp": "গাছ কাটা রুখতে স্থানীয় মহিলারা গাছ জড়িয়ে ধরেছিলেন—একে চিপকো আন্দোলন বলে।"}, {"topic": "বায়ুমণ্ডল ও ওজোন স্তর", "q": "ওজোন স্তর বায়ুমণ্ডলের কোন স্তরে থাকে এবং এর ক্ষয়ের প্রধান কারণ কী?", "a": "স্ট্র্যাটোস্ফিয়ার (Stratosphere)-এ থাকে; প্রধান ক্ষয়কারী গ্যাস CFC (ক্লোরোফ্লুরোকার্বন)।", "exp": "ওজোন স্তর সূর্যের ক্ষতিকর অতিবেগুনি রশ্মি (UV Ray) থেকে পৃথিবীকে রক্ষা করে।"}, {"topic": "পশ্চিমবঙ্গের অভয়ারণ্য", "q": "জলদাপাড়া জাতীয় উদ্যান কোন প্রাণীর জন্য বিখ্যাত?", "a": "একশৃঙ্গ গণ্ডার (One-horned Rhinoceros)।", "exp": "জলদাপাড়া আলিপুরদুয়ার জেলায় অবস্থিত, আর সুন্দরবন রয়্যাল বেঙ্গল টাইগারের জন্য বিখ্যাত।"}, {"topic": "EVS পেডাগগি", "q": "প্রাথমিক স্তরে পরিবেশ বিদ্যা (EVS) শেখানোর সেরা পদ্ধতি কোনটি?", "a": "ক্ষেত্র সমীক্ষা (Field Trip), পর্যবেক্ষণ ও হাতে-কলমে প্রকল্প পদ্ধতি (Project Method)।", "exp": "NCF 2005 অনুযায়ী EVS-কে বিজ্ঞান ও সমাজবিজ্ঞানের সমন্বিত (Integrated) রূপে পড়াতে হয়।"}, {"topic": "জলচক্র ও সংরক্ষণ", "q": "বিশ্ব পরিবেশ দিবস ও বিশ্ব জল দিবস কবে পালিত হয়?", "a": "বিশ্ব পরিবেশ দিবস: ৫ই জুন; বিশ্ব জল দিবস: ২২শে মার্চ।", "exp": "২২শে এপ্রিল বসুন্ধরা দিবস (Earth Day) পালিত হয়।"}, {"topic": "রোগ ও জীবাণু", "q": "ম্যালেরিয়া ও ডেঙ্গু রোগ কোন কোন মশার কামড়ে হয়?", "a": "ম্যালেরিয়া = স্ত্রী অ্যানোফিলিস মশা; ডেঙ্গু = এডিস ইজিপ্টাই মশা।", "exp": "ম্যালেরিয়ার জীবাণু হলো প্লাজমোডিয়াম (প্রোটোজোয়া), আর ডেঙ্গু ভাইরাসঘটিত রোগ।"}];
-        const DAYS_90 = [{"day": 1, "month": 1, "cdp": 0, "bn": 0, "en": 0, "math": 0, "evs": 0}, {"day": 2, "month": 1, "cdp": 1, "bn": 1, "en": 1, "math": 1, "evs": 1}, {"day": 3, "month": 1, "cdp": 2, "bn": 2, "en": 2, "math": 2, "evs": 2}, {"day": 4, "month": 1, "cdp": 3, "bn": 3, "en": 3, "math": 3, "evs": 3}, {"day": 5, "month": 1, "cdp": 4, "bn": 4, "en": 4, "math": 4, "evs": 4}, {"day": 6, "month": 1, "cdp": 5, "bn": 5, "en": 5, "math": 5, "evs": 5}, {"day": 7, "month": 1, "cdp": 6, "bn": 6, "en": 6, "math": 6, "evs": 6}, {"day": 8, "month": 1, "cdp": 7, "bn": 7, "en": 7, "math": 7, "evs": 7}, {"day": 9, "month": 1, "cdp": 8, "bn": 8, "en": 8, "math": 8, "evs": 8}, {"day": 10, "month": 1, "cdp": 9, "bn": 9, "en": 9, "math": 9, "evs": 9}, {"day": 11, "month": 1, "cdp": 10, "bn": 0, "en": 0, "math": 10, "evs": 0}, {"day": 12, "month": 1, "cdp": 11, "bn": 1, "en": 1, "math": 11, "evs": 1}, {"day": 13, "month": 1, "cdp": 12, "bn": 2, "en": 2, "math": 0, "evs": 2}, {"day": 14, "month": 1, "cdp": 13, "bn": 3, "en": 3, "math": 1, "evs": 3}, {"day": 15, "month": 1, "cdp": 14, "bn": 4, "en": 4, "math": 2, "evs": 4}, {"day": 16, "month": 1, "cdp": 0, "bn": 5, "en": 5, "math": 3, "evs": 5}, {"day": 17, "month": 1, "cdp": 1, "bn": 6, "en": 6, "math": 4, "evs": 6}, {"day": 18, "month": 1, "cdp": 2, "bn": 7, "en": 7, "math": 5, "evs": 7}, {"day": 19, "month": 1, "cdp": 3, "bn": 8, "en": 8, "math": 6, "evs": 8}, {"day": 20, "month": 1, "cdp": 4, "bn": 9, "en": 9, "math": 7, "evs": 9}, {"day": 21, "month": 1, "cdp": 5, "bn": 0, "en": 0, "math": 8, "evs": 0}, {"day": 22, "month": 1, "cdp": 6, "bn": 1, "en": 1, "math": 9, "evs": 1}, {"day": 23, "month": 1, "cdp": 7, "bn": 2, "en": 2, "math": 10, "evs": 2}, {"day": 24, "month": 1, "cdp": 8, "bn": 3, "en": 3, "math": 11, "evs": 3}, {"day": 25, "month": 1, "cdp": 9, "bn": 4, "en": 4, "math": 0, "evs": 4}, {"day": 26, "month": 1, "cdp": 10, "bn": 5, "en": 5, "math": 1, "evs": 5}, {"day": 27, "month": 1, "cdp": 11, "bn": 6, "en": 6, "math": 2, "evs": 6}, {"day": 28, "month": 1, "cdp": 12, "bn": 7, "en": 7, "math": 3, "evs": 7}, {"day": 29, "month": 1, "cdp": 13, "bn": 8, "en": 8, "math": 4, "evs": 8}, {"day": 30, "month": 1, "cdp": 14, "bn": 9, "en": 9, "math": 5, "evs": 9}, {"day": 31, "month": 2, "cdp": 0, "bn": 0, "en": 0, "math": 6, "evs": 0}, {"day": 32, "month": 2, "cdp": 1, "bn": 1, "en": 1, "math": 7, "evs": 1}, {"day": 33, "month": 2, "cdp": 2, "bn": 2, "en": 2, "math": 8, "evs": 2}, {"day": 34, "month": 2, "cdp": 3, "bn": 3, "en": 3, "math": 9, "evs": 3}, {"day": 35, "month": 2, "cdp": 4, "bn": 4, "en": 4, "math": 10, "evs": 4}, {"day": 36, "month": 2, "cdp": 5, "bn": 5, "en": 5, "math": 11, "evs": 5}, {"day": 37, "month": 2, "cdp": 6, "bn": 6, "en": 6, "math": 0, "evs": 6}, {"day": 38, "month": 2, "cdp": 7, "bn": 7, "en": 7, "math": 1, "evs": 7}, {"day": 39, "month": 2, "cdp": 8, "bn": 8, "en": 8, "math": 2, "evs": 8}, {"day": 40, "month": 2, "cdp": 9, "bn": 9, "en": 9, "math": 3, "evs": 9}, {"day": 41, "month": 2, "cdp": 10, "bn": 0, "en": 0, "math": 4, "evs": 0}, {"day": 42, "month": 2, "cdp": 11, "bn": 1, "en": 1, "math": 5, "evs": 1}, {"day": 43, "month": 2, "cdp": 12, "bn": 2, "en": 2, "math": 6, "evs": 2}, {"day": 44, "month": 2, "cdp": 13, "bn": 3, "en": 3, "math": 7, "evs": 3}, {"day": 45, "month": 2, "cdp": 14, "bn": 4, "en": 4, "math": 8, "evs": 4}, {"day": 46, "month": 2, "cdp": 0, "bn": 5, "en": 5, "math": 9, "evs": 5}, {"day": 47, "month": 2, "cdp": 1, "bn": 6, "en": 6, "math": 10, "evs": 6}, {"day": 48, "month": 2, "cdp": 2, "bn": 7, "en": 7, "math": 11, "evs": 7}, {"day": 49, "month": 2, "cdp": 3, "bn": 8, "en": 8, "math": 0, "evs": 8}, {"day": 50, "month": 2, "cdp": 4, "bn": 9, "en": 9, "math": 1, "evs": 9}, {"day": 51, "month": 2, "cdp": 5, "bn": 0, "en": 0, "math": 2, "evs": 0}, {"day": 52, "month": 2, "cdp": 6, "bn": 1, "en": 1, "math": 3, "evs": 1}, {"day": 53, "month": 2, "cdp": 7, "bn": 2, "en": 2, "math": 4, "evs": 2}, {"day": 54, "month": 2, "cdp": 8, "bn": 3, "en": 3, "math": 5, "evs": 3}, {"day": 55, "month": 2, "cdp": 9, "bn": 4, "en": 4, "math": 6, "evs": 4}, {"day": 56, "month": 2, "cdp": 10, "bn": 5, "en": 5, "math": 7, "evs": 5}, {"day": 57, "month": 2, "cdp": 11, "bn": 6, "en": 6, "math": 8, "evs": 6}, {"day": 58, "month": 2, "cdp": 12, "bn": 7, "en": 7, "math": 9, "evs": 7}, {"day": 59, "month": 2, "cdp": 13, "bn": 8, "en": 8, "math": 10, "evs": 8}, {"day": 60, "month": 2, "cdp": 14, "bn": 9, "en": 9, "math": 11, "evs": 9}, {"day": 61, "month": 3, "cdp": 0, "bn": 0, "en": 0, "math": 0, "evs": 0}, {"day": 62, "month": 3, "cdp": 1, "bn": 1, "en": 1, "math": 1, "evs": 1}, {"day": 63, "month": 3, "cdp": 2, "bn": 2, "en": 2, "math": 2, "evs": 2}, {"day": 64, "month": 3, "cdp": 3, "bn": 3, "en": 3, "math": 3, "evs": 3}, {"day": 65, "month": 3, "cdp": 4, "bn": 4, "en": 4, "math": 4, "evs": 4}, {"day": 66, "month": 3, "cdp": 5, "bn": 5, "en": 5, "math": 5, "evs": 5}, {"day": 67, "month": 3, "cdp": 6, "bn": 6, "en": 6, "math": 6, "evs": 6}, {"day": 68, "month": 3, "cdp": 7, "bn": 7, "en": 7, "math": 7, "evs": 7}, {"day": 69, "month": 3, "cdp": 8, "bn": 8, "en": 8, "math": 8, "evs": 8}, {"day": 70, "month": 3, "cdp": 9, "bn": 9, "en": 9, "math": 9, "evs": 9}, {"day": 71, "month": 3, "cdp": 10, "bn": 0, "en": 0, "math": 10, "evs": 0}, {"day": 72, "month": 3, "cdp": 11, "bn": 1, "en": 1, "math": 11, "evs": 1}, {"day": 73, "month": 3, "cdp": 12, "bn": 2, "en": 2, "math": 0, "evs": 2}, {"day": 74, "month": 3, "cdp": 13, "bn": 3, "en": 3, "math": 1, "evs": 3}, {"day": 75, "month": 3, "cdp": 14, "bn": 4, "en": 4, "math": 2, "evs": 4}, {"day": 76, "month": 3, "cdp": 0, "bn": 5, "en": 5, "math": 3, "evs": 5}, {"day": 77, "month": 3, "cdp": 1, "bn": 6, "en": 6, "math": 4, "evs": 6}, {"day": 78, "month": 3, "cdp": 2, "bn": 7, "en": 7, "math": 5, "evs": 7}, {"day": 79, "month": 3, "cdp": 3, "bn": 8, "en": 8, "math": 6, "evs": 8}, {"day": 80, "month": 3, "cdp": 4, "bn": 9, "en": 9, "math": 7, "evs": 9}, {"day": 81, "month": 3, "cdp": 5, "bn": 0, "en": 0, "math": 8, "evs": 0}, {"day": 82, "month": 3, "cdp": 6, "bn": 1, "en": 1, "math": 9, "evs": 1}, {"day": 83, "month": 3, "cdp": 7, "bn": 2, "en": 2, "math": 10, "evs": 2}, {"day": 84, "month": 3, "cdp": 8, "bn": 3, "en": 3, "math": 11, "evs": 3}, {"day": 85, "month": 3, "cdp": 9, "bn": 4, "en": 4, "math": 0, "evs": 4}, {"day": 86, "month": 3, "cdp": 10, "bn": 5, "en": 5, "math": 1, "evs": 5}, {"day": 87, "month": 3, "cdp": 11, "bn": 6, "en": 6, "math": 2, "evs": 6}, {"day": 88, "month": 3, "cdp": 12, "bn": 7, "en": 7, "math": 3, "evs": 7}, {"day": 89, "month": 3, "cdp": 13, "bn": 8, "en": 8, "math": 4, "evs": 8}, {"day": 90, "month": 3, "cdp": 14, "bn": 9, "en": 9, "math": 5, "evs": 9}];
+    const CDP_DATA = [{"topic": "Growth & Development", "q": "বৃদ্ধি (Growth) ও বিকাশ (Development)-এর মূল পার্থক্য কী?", "a": "বৃদ্ধি হলো পরিমাণগত (Quantitative) পরিবর্তন, আর বিকাশ হলো পরিমাণগত ও গুণগত (Qualitative) সামগ্রিক পরিবর্তন।", "exp": "বৃদ্ধি একটি নির্দিষ্ট বয়সে থেমে যায়, কিন্তু বিকাশ জন্ম থেকে মৃত্যু পর্যন্ত জীবনব্যাপী চলে।"}, {"topic": "Cephalocaudal Principle", "q": "মাথা থেকে পায়ের দিকে শিশুর বিকাশকে কোন নীতি বলে?", "a": "Cephalocaudal Principle (মস্তিষ্ক-পাদমুখী নীতি)।", "exp": "শিশু প্রথমে মাথা ও ঘাড়ের নিয়ন্ত্রণ শেখে, তারপর বসা ও শেষে পা দিয়ে হাঁটা শেখে। কেন্দ্র থেকে বাইরের দিকের বিকাশকে Proximodistal বলে।"}, {"topic": "Piaget's Theory", "q": "Jean Piaget-এর মতে কোন স্তরে শিশুর মধ্যে Conservation (সংরক্ষণ) ও Reversibility আসে?", "a": "Concrete Operational Stage (৭–১১ বছর)।", "exp": "Preoperational stage (২–৭ বছর)-এ শিশু আকৃতি বদলালে পরিমাণ বদলে গেছে মনে করে, কিন্তু ৭–১১ বছরে যুক্তি দিয়ে বুঝতে পারে পরিমাণ একই আছে।"}, {"topic": "Piaget: Schema & Assimilation", "q": "পিঁয়াজের তত্ত্বে Assimilation (আত্মীকরণ) ও Accommodation (সহযোজন)-এর পার্থক্য কী?", "a": "পুরোনো স্কিমায় নতুন তথ্য যোগ করা হলো Assimilation, আর নতুন তথ্যের জন্য পুরোনো স্কিমা বদলানো হলো Accommodation।", "exp": "যেমন—সব চারপেয়ে প্রাণীকে 'কুকুর' বলা Assimilation, আর বিড়ালকে আলাদা করে চেনা Accommodation।"}, {"topic": "Vygotsky's ZPD & Scaffolding", "q": "Lev Vygotsky-এর মতে ZPD ও Scaffolding কী?", "a": "শিশু একা যা পারে এবং সাহায্যে যা পারে তার ব্যবধান হলো ZPD; আর সেই সাময়িক সাহায্যকে Scaffolding বলে।", "exp": "ভাইগটস্কি ভাষা ও সামাজিক মিথস্ক্রিয়াকে (Social Interaction) শিখনের প্রধান মাধ্যম বলেছেন।"}, {"topic": "Kohlberg's Moral Development", "q": "Kohlberg-এর নৈতিক বিকাশের তত্ত্বে মোট কয়টি স্তর (Level) ও পর্যায় (Stage) আছে?", "a": "৩টি স্তর (Pre-conventional, Conventional, Post-conventional) এবং ৬টি পর্যায়।", "exp": "Kohlberg-এর Heinz Dilemma-তে উত্তরের চেয়ে নৈতিক যুক্তির ধরন (Moral Reasoning) বেশি গুরুত্বপূর্ণ।"}, {"topic": "Thorndike's Laws", "q": "Thorndike-এর শিখনের প্রধান ৩টি সূত্র কী কী?", "a": "Law of Readiness (প্রস্তুতি), Law of Exercise (অনুশীলন) এবং Law of Effect (ফললাভ)।", "exp": "কোনো কাজের ফল সন্তোষজনক হলে সেই কাজটি আবার করার প্রবণতা বাড়ে—এটিই Law of Effect।"}, {"topic": "Pavlov's Classical Conditioning", "q": "প্যাভলভের প্রাচীন অনুবর্তন তত্ত্বে ঘণ্টার ধ্বনি ও লালাক্ষরণ কীসের উদাহরণ?", "a": "ঘণ্টার ধ্বনি = Conditioned Stimulus (CS), আর ঘণ্টা শুনে লালাক্ষরণ = Conditioned Response (CR)।", "exp": "খাবার হলো Unconditioned Stimulus (UCS) এবং খাবার দেখে লালাক্ষরণ হলো UCR।"}, {"topic": "Skinner's Operant Conditioning", "q": "Negative Reinforcement ও Punishment-এর মধ্যে পার্থক্য কী?", "a": "Negative Reinforcement ভালো আচরণ বাড়ায় (অপ্রীতিকর কিছু সরিয়ে), আর Punishment খারাপ আচরণ কমায়।", "exp": "TET পরীক্ষায় মনে রাখবেন: Negative Reinforcement কখনোই শাস্তি (Punishment) নয়।"}, {"topic": "Bandura's Social Learning", "q": "Albert Bandura-এর সামাজিক শিখন তত্ত্বের মূল কথা কী?", "a": "শিশু অন্যকে পর্যবেক্ষণ (Observation) ও অনুকরণ (Imitation/Modeling) করে শেখে।", "exp": "তাঁর বিখ্যাত পরীক্ষাটি হলো Bobo Doll Experiment।"}, {"topic": "Gardner's Multiple Intelligence", "q": "Howard Gardner-এর বহুমুখী বুদ্ধির তত্ত্বে কয় ধরনের বুদ্ধির কথা বলা হয়েছে?", "a": "প্রধান ৮ ধরনের বুদ্ধি (Linguistic, Logical-Math, Spatial, Musical, Bodily-Kinesthetic, Interpersonal, Intrapersonal, Naturalistic)।", "exp": "প্রত্যেক শিশুর বুদ্ধির ধরন আলাদা, তাই এক পদ্ধতিতে সবার বিচার করা উচিত নয়।"}, {"topic": "Spearman's Two-Factor Theory", "q": "Spearman-এর দ্বি-উপাদান তত্ত্বে 'g' ও 's' উপাদান কী বোঝায়?", "a": "'g' হলো সাধারণ মানসিক ক্ষমতা (General Factor) এবং 's' হলো বিশেষ ক্ষমতা (Specific Factor)।", "exp": "'g' উপাদান জন্মগত ও সব কাজে লাগে, আর 's' উপাদান অনুশীলনের মাধ্যমে অর্জিত হয়।"}, {"topic": "Inclusive Education & SLD", "q": "Dyslexia, Dysgraphia এবং Dyscalculia কোন কোন বিষয়ের শিখন অক্ষমতা?", "a": "Dyslexia = পড়া, Dysgraphia = লেখা, এবং Dyscalculia = গণিত/সংখ্যা।", "exp": "এটি কম বুদ্ধিমত্তার লক্ষণ নয়; উপযুক্ত Multisensory ও সহায়ক পদ্ধতিতে এঁরা ভালো শিখতে পারেন।"}, {"topic": "ADHD & Autism", "q": "ADHD-এর পূর্ণরূপ কী এবং এর প্রধান লক্ষণ কী?", "a": "Attention Deficit Hyperactivity Disorder—অমনোযোগিতা, অতিরিক্ত চঞ্চলতা ও আবেগপ্রবণতা।", "exp": "এদের জন্য ছোট ছোট কাজ, খেলাধুলা ও আকর্ষণীয় TLM ব্যবহার করা উচিত।"}, {"topic": "Bloom's Taxonomy", "q": "Revised Bloom's Taxonomy (2001) অনুযায়ী Cognitive Domain-এর সর্বোচ্চ স্তর কোনটি?", "a": "Create (সৃষ্টি করা)।", "exp": "সঠিক ক্রম: Remember → Understand → Apply → Analyze → Evaluate → Create।"}, {"topic": "CCE & Assessment", "q": "Assessment for Learning এবং Assessment of Learning-এর পার্থক্য কী?", "a": "Assessment for Learning হলো শিখন চলাকালীন উন্নতির জন্য (Formative), আর Assessment of Learning হলো পাঠ শেষে মূল্যায়ন (Summative)।", "exp": "Diagnostic Test দিয়ে শিশুর দুর্বলতা খুঁজে বের করে Remedial Teaching দেওয়া হয়।"}, {"topic": "Microteaching", "q": "Microteaching-এর সঠিক চক্র (Cycle) কোনটি?", "a": "Plan → Teach → Feedback → Re-plan → Re-teach → Re-feedback।", "exp": "এটি ৫–১০ জন শিক্ষার্থী ও ৫–১০ মিনিট সময়ের মধ্যে একটি নির্দিষ্ট Teaching Skill উন্নতির কৌশল।"}, {"topic": "Progressive Education", "q": "John Dewey-এর প্রগতিশীল শিক্ষার মূল মন্ত্র কী?", "a": "Learning by Doing (হাতে-কলমে কাজের মাধ্যমে শেখা)।", "exp": "এখানে শিশু সক্রিয় শিক্ষার্থী এবং শিক্ষক হলেন Facilitator বা সহায়ক।"}, {"topic": "Chomsky's LAD", "q": "Noam Chomsky-এর মতে শিশুর ভাষা অর্জনের জন্মগত ক্ষমতাকে কী বলে?", "a": "LAD (Language Acquisition Device) এবং Universal Grammar।", "exp": "চমস্কির মতে শিশু শুধু অনুকরণ করে নয়, জন্মগত ক্ষমতার সাহায্যে অসংখ্য নতুন বাক্য তৈরি করতে পারে।"}, {"topic": "Maslow's Motivation", "q": "Maslow-এর চাহিদার শ্রেণিবিন্যাস তত্ত্বে সর্বনিম্ন ও সর্বোচ্চ স্তর কোনটি?", "a": "সর্বনিম্ন: Physiological Needs (খাদ্য, ঘুম), সর্বোচ্চ: Self-Actualization (আত্ম-উপলব্ধি)।", "exp": "ক্ষুধার্ত বা ভীত শিক্ষার্থী পড়াশোনায় মনোযোগ দিতে পারে না, তাই নিরাপদ ও আনন্দদায়ক পরিবেশ জরুরি।"}, {"topic": "RTE Act 2009", "q": "RTE Act 2009 অনুযায়ী প্রাথমিক বিদ্যালয়ে শিক্ষক-শিক্ষার্থী অনুপাত (PTR) কত?", "a": "১:৩০ (প্রতি ৩০ জন শিক্ষার্থীর জন্য ১ জন শিক্ষক)।", "exp": "৬–১৪ বছর বয়সী সব শিশুর জন্য অবৈতনিক ও বাধ্যতামূলক শিক্ষা মৌলিক অধিকার (ধারা ২১A)।"}, {"topic": "NCF 2005", "q": "NCF 2005-এর মূল নীতি কী?", "a": "বোঝাবিহীন শিখন (Learning without Burden) এবং বিদ্যালয়ের জ্ঞানকে বাইরের জীবনের সাথে যুক্ত করা।", "exp": "মুখস্থবিদ্যা পরিহার করে গঠনবাদী (Constructivist) পদ্ধতিতে শেখানোর কথা বলা হয়েছে।"}, {"topic": "NEP 2020 Structure", "q": "NEP 2020 অনুযায়ী বিদ্যালয় শিক্ষার নতুন কাঠামো কী?", "a": "5 + 3 + 3 + 4 কাঠামো (Foundational, Preparatory, Middle, Secondary)।", "exp": "Foundational Stage হলো ৩–৮ বছর বয়স (৩ বছর প্রাক-প্রাথমিক + শ্রেণি ১ ও ২)।"}, {"topic": "Gender Stereotype", "q": "লিঙ্গ (Sex) ও জেন্ডার (Gender)-এর মধ্যে মূল পার্থক্য কী?", "a": "Sex হলো জৈবিক (Biological) বৈশিষ্ট্য, আর Gender হলো সামাজিকভাবে নির্মিত (Social Construct) ভূমিকা।", "exp": "শ্রেণিকক্ষে ছেলে-মেয়ে নির্বিশেষে সবাইকে সমান সুযোগ দিয়ে Gender Bias দূর করতে হবে।"}, {"topic": "Transfer of Learning", "q": "সাইকেল চালানো জানলে মোটরসাইকেল চালানো সহজ হয়—এটি কোন ধরনের শিখন সঞ্চালন?", "a": "ধনাত্মক সঞ্চালন (Positive Transfer of Learning)।", "exp": "পূর্বের অভিজ্ঞতা নতুন শিখনে বাধা দিলে ঋণাত্মক (Negative) এবং কোনো প্রভাব না ফেললে শূন্য (Zero) সঞ্চালন বলে।"}];
+    const BN_DATA = [{"topic": "ভাষার ৪টি দক্ষতা (LSRW)", "q": "ভাষার চারটি মৌলিক দক্ষতা কী কী এবং কোন দুটি গ্রহণমূলক (Receptive)?", "a": "শ্রবণ, কথন, পঠন ও লিখন (LSRW)। এর মধ্যে শ্রবণ ও পঠন হলো গ্রহণমূলক (Receptive) দক্ষতা।", "exp": "কথন ও লিখন হলো উৎপাদনমূলক (Productive/Active) দক্ষতা।"}, {"topic": "পঠন কৌশল (Skimming & Scanning)", "q": "Skimming ও Scanning-এর মধ্যে পার্থক্য কী?", "a": "Skimming হলো ওপর ওপর চোখ বুলিয়ে মূল ভাব নেওয়া, আর Scanning হলো নির্দিষ্ট কোনো তথ্য (যেমন তারিখ বা নম্বর) খুঁজে বের করা।", "exp": "খবরের কাগজের হেডলাইন দেখা Skimming, আর রুটিনে নিজের পরীক্ষার তারিখ খোঁজা Scanning।"}, {"topic": "সরব ও নীরব পাঠ", "q": "প্রাথমিক স্তরে সরব পাঠ (Loud Reading) কেন বেশি জরুরি?", "a": "বর্ণ ও শব্দের সঠিক উচ্চারণ শেখা, জড়তা কাটানো এবং ছন্দ-যতিচিহ্ন বোঝার জন্য।", "exp": "উচ্চতর শ্রেণিতে গভীর অধ্যয়ন ও দ্রুত পড়ার জন্য নীরব পাঠ (Silent Reading) বেশি কার্যকর।"}, {"topic": "পাঠের প্রকারভেদ", "q": "কবিতার রস আস্বাদন ও কবির অনুভূতি উপলব্ধির পাঠকে কী বলে?", "a": "স্বাদনা পাঠ (Appreciation Study)।", "exp": "সাধারণ ধারণার জন্য ধারণা পাঠ, আর গভীর বিচার-বিশ্লেষণের জন্য চর্বণা পাঠ (Critical Study) করা হয়।"}, {"topic": "লিখন দক্ষতা", "q": "শ্রুতিলিখন (Dictation)-এর মূল উপকারিতা কী?", "a": "এটি একসাথে শিক্ষার্থীর শ্রবণ দক্ষতা (Listening) এবং সঠিক বানান লেখার ক্ষমতা যাচাই করে।", "exp": "দেখে লেখাকে অনুলিপি (Copying) এবং নিজের ভাষায় লেখাকে মুক্ত লিখন (Free Writing) বলে।"}, {"topic": "সন্ধি বিচ্ছেদ ১", "q": "'বিদ্যালয়' ও 'নাবিক' শব্দ দুটির সঠিক সন্ধিবিচ্ছেদ কী?", "a": "বিদ্যা + আলয় = বিদ্যালয়; নৌ + ইক = নাবিক।", "exp": "স্বরধ্বনির সাথে স্বরধ্বনির মিলনে স্বরসন্ধি হয় (আ+আ=আ; ঔ+ই=আবি)।"}, {"topic": "সন্ধি বিচ্ছেদ ২", "q": "'সংবাদ' ও 'উচ্চারণ'-এর সঠিক সন্ধিবিচ্ছেদ কী?", "a": "সম্ + বাদ = সংবাদ; উৎ + চারণ = উচ্চারণ।", "exp": "এগুলো ব্যঞ্জনসন্ধির উদাহরণ।"}, {"topic": "সমাস ১", "q": "'সিংহাসন' ও 'দম্পতি' কোন সমাসের উদাহরণ?", "a": "সিংহাসন = মধ্যপদলোপী কর্মধারয়; দম্পতি = দ্বন্দ্ব সমাস (জায়া ও পতি)।", "exp": "যে সমাসে উভয় পদের অর্থই প্রাধান্য পায় তাকে দ্বন্দ্ব সমাস বলে।"}, {"topic": "সমাস ২", "q": "'বীণাপাণি' ও 'ত্রিফলা' কোন কোন সমাস?", "a": "বীণাপাণি = বহুব্রীহি সমাস (বীণা পাণিতে যার); ত্রিফলা = দ্বিগু সমাস (তিন ফলের সমাহার)।", "exp": "সংখ্যাবাচক শব্দ পূর্বে বসে সমাহার বোঝালে দ্বিগু সমাস হয়।"}, {"topic": "কারক ও বিভক্তি ১", "q": "'তিলে তৈল আছে' — এখানে 'তিলে' কোন কারক?", "a": "অধিকরণ কারকে 'এ' বিভক্তি।", "exp": "ক্রিয়ার আধার বা স্থান/সময় বোঝালে অধিকরণ কারক হয়। কিন্তু 'তিল থেকে তৈল হয়' বললে অপাদান কারক হবে।"}, {"topic": "কারক ও বিভক্তি ২", "q": "'ভিক্ষুককে ভিক্ষা দাও' — 'ভিক্ষুককে' কোন কারক?", "a": "সম্প্রদান কারক (বা নিমিত্ত কারক)।", "exp": "স্বত্ব ত্যাগ করে কিছু দান করলে সম্প্রদান কারক হয়।"}, {"topic": "ধ্বনি ও বর্ণ", "q": "বাংলা ভাষায় মৌলিক স্বরধ্বনি কয়টি?", "a": "৭টি (অ, আ, ই, উ, এ, ও, অ্যা)।", "exp": "বাংলা বর্ণমালায় স্বরবর্ণ ১১টি হলেও মৌলিক স্বরধ্বনি ৭টি।"}, {"topic": "যৌগিক স্বরধ্বনি", "q": "বাংলা বর্ণমালায় যৌগিক স্বরবর্ণ (দ্বিস্বর) কোন দুটি?", "a": "ঐ (অ+ই) এবং ঔ (অ+উ)।", "exp": "দুটি স্বরধ্বনি মিলে একটি অক্ষর তৈরি করলে তাকে যৌগিক স্বরধ্বনি বলে।"}, {"topic": "বর্ণের উচ্চারণ স্থান", "q": "ক-বর্গীয় ধ্বনি (ক, খ, গ, ঘ, ঙ) এবং প-বর্গীয় ধ্বনির উচ্চারণ স্থান কোথায়?", "a": "ক-বর্গ = কণ্ঠ্য ধ্বনি; প-বর্গ = ওষ্ঠ্য ধ্বনি।", "exp": "চ-বর্গ তালব্য, ট-বর্গ মূর্ধন্য এবং ত-বর্গ দন্ত্য ধ্বনি।"}, {"topic": "অল্পপ্রাণ ও মহাপ্রাণ", "q": "বর্গের কোন কোন ধ্বনি অল্পপ্রাণ ও কোনগুলো মহাপ্রাণ?", "a": "১ম ও ৩য় ধ্বনি অল্পপ্রাণ (যেমন ক, গ); ২য় ও ৪র্থ ধ্বনি মহাপ্রাণ (যেমন খ, ঘ)।", "exp": "মহাপ্রাণ ধ্বনি উচ্চারণে ফুসফুস থেকে বেশি বাতাস বের হয়।"}, {"topic": "উপসর্গ ও প্রত্যয়", "q": "উপসর্গ ও প্রত্যয় শব্দের কোথায় বসে?", "a": "উপসর্গ শব্দের পূর্বে (আগে) বসে, আর প্রত্যয় শব্দের বা ধাতুর পরে বসে।", "exp": "যেমন: প্র + হার = প্রহার ('প্র' উপসর্গ); চল্ + অন্ত = চলন্ত ('অন্ত' প্রত্যয়)।"}, {"topic": "শব্দ ভাণ্ডার", "q": "উৎস অনুযায়ী বাংলা শব্দকে কয় ভাগে ভাগ করা হয়?", "a": "প্রধানত ৫ ভাগে: তৎসম, অর্ধতৎসম, তদ্ভব, দেশি ও বিদেশি।", "exp": "হাত (হস্ত > হথ > হাত) হলো তদ্ভব শব্দ, আর ঢেঁকি, কুলা হলো দেশি শব্দ।"}, {"topic": "পদ প্রকরণ", "q": "বাংলা ব্যাকরণে পদ কয় প্রকার ও কী কী?", "a": "৫ প্রকার: বিশেষ্য, বিশেষণ, সর্বনাম, অব্যয় ও ক্রিয়া।", "exp": "বাক্যে ব্যবহৃত বিভক্তিযুক্ত শব্দকে পদ বলে।"}, {"topic": "বাক্য পরিবর্তন", "q": "গঠন অনুসারে বাক্য কয় প্রকার?", "a": "৩ প্রকার: সরল বাক্য, জটিল বাক্য ও যৌগিক বাক্য।", "exp": "যৌগিক বাক্যে 'এবং, ও, কিন্তু, অথবা' ইত্যাদি সংযোজক অব্যয় থাকে।"}, {"topic": "সংশোধনমূলক শিক্ষণ", "q": "সংশোধনমূলক শিক্ষণ (Remedial Teaching) কখন দেওয়া হয়?", "a": "নির্ণায়ক অভীক্ষা (Diagnostic Test)-এর মাধ্যমে শিক্ষার্থীর শিখন-ঘাটতি শনাক্ত করার পর।", "exp": "পিছিয়ে পড়া শিক্ষার্থীদের মূল স্রোতে ফিরিয়ে আনাই এর লক্ষ্য।"}, {"topic": "শিক্ষণ প্রদীপন (TLM)", "q": "চার্ট, মডেল ও ফ্ল্যাশ কার্ড কোন ধরনের শিক্ষণ প্রদীপন?", "a": "দৃশ্যনির্ভর প্রদীপন (Visual Aid)।", "exp": "রেডিও শ্রবণনির্ভর (Audio) এবং টিভি/প্রজেক্টর দৃশ্য-শ্রাব্য (Audio-Visual) প্রদীপন।"}, {"topic": "ব্যাকরণ শিক্ষণ পদ্ধতি", "q": "প্রাথমিক স্তরে বাংলা ব্যাকরণ শেখানোর সেরা পদ্ধতি কোনটি?", "a": "আরোহী পদ্ধতি (Inductive Method — আগে উদাহরণ, পরে সূত্র)।", "exp": "এতে শিশুরা পরিচিত বাক্য থেকে নিজেই ব্যাকরণের নিয়ম বুঝতে পারে।"}, {"topic": "মাতৃভাষার গুরুত্ব", "q": "প্রাথমিক শিক্ষায় মাতৃভাষাকে কেন শিক্ষার মাধ্যম করা উচিত?", "a": "শিশু মাতৃভাষায় সবচেয়ে সহজে চিন্তা করতে, বুঝতে ও নিজের ভাব প্রকাশ করতে পারে।", "exp": "রবীন্দ্রনাথ ঠাকুর বলেছেন—'শিক্ষায় মাতৃভাষা মাতৃদুগ্ধস্বরূপ'।"}, {"topic": "বিপরীত শব্দ", "q": "'অনুরাগ', 'আবির্ভাব' ও 'উৎকর্ষ'-এর বিপরীত শব্দ কী?", "a": "অনুরাগ → বিরাগ; আবির্ভাব → তিরোভাব; উৎকর্ষ → অপকর্ষ।", "exp": "TET পরীক্ষায় বিপরীত শব্দ ও সমার্থক শব্দ থেকে নিয়মিত প্রশ্ন আসে।"}, {"topic": "এক কথায় প্রকাশ", "q": "'যা পূর্বে ছিল এখন নেই' এবং 'যার কোনো শত্রু জন্মায়নি'—এক কথায় কী হবে?", "a": "ভূতপূর্ব এবং অজাতশত্রু।", "exp": "সংক্ষেপে সুন্দর ভাব প্রকাশের জন্য এক কথায় প্রকাশ ব্যবহৃত হয়।"}];
+    const EN_DATA = [{"topic": "Acquisition vs Learning", "q": "What is the main difference between Language Acquisition and Language Learning?", "a": "Acquisition is natural and subconscious (mother tongue); Learning is formal and conscious (classroom).", "exp": "Stephen Krashen emphasized that real fluency comes from acquisition through comprehensible input (i+1)."}, {"topic": "CLT Approach", "q": "What is the primary focus of Communicative Language Teaching (CLT)?", "a": "Meaningful real-life communication and fluency rather than rote grammar rules.", "exp": "In CLT, the teacher acts as a Facilitator and encourages pair work, group discussion, and role play."}, {"topic": "Receptive vs Productive", "q": "Which two skills are Productive (Active) Skills in English?", "a": "Speaking and Writing.", "exp": "Listening and Reading are Receptive (Passive) Skills because learners receive information through them."}, {"topic": "Error Analysis", "q": "Writing 'He goed to school' instead of 'He went to school' is which type of error?", "a": "Misformation (Overgeneralization) Error.", "exp": "The learner over-applied the regular '-ed' past tense rule. Errors show how a learner is processing rules."}, {"topic": "Process Writing", "q": "What is the correct order of steps in Process Approach to Writing?", "a": "Pre-writing → Drafting → Revising → Editing → Publishing.", "exp": "Brainstorming happens in Pre-writing, and grammar/spelling correction happens in Editing."}, {"topic": "Realia & TLM", "q": "What is 'Realia' in an English classroom?", "a": "Using real-life objects (fruits, tickets, toys, menus) as teaching aids.", "exp": "Realia makes vocabulary learning concrete, joyful, and connected to real life."}, {"topic": "Grammar Teaching", "q": "Which method is best for teaching grammar at the primary level: Inductive or Deductive?", "a": "Inductive Method (Examples first, then rules in context).", "exp": "Deductive gives rules first; Inductive helps children discover patterns naturally from familiar examples."}, {"topic": "Communicative Competence", "q": "Who introduced the concept of 'Communicative Competence'?", "a": "Dell Hymes.", "exp": "It has 4 components: Linguistic, Sociolinguistic, Discourse, and Strategic competence."}, {"topic": "Preposition Rule 1", "q": "Fill in the blank: 'He is fond ___ reading story books.'", "a": "of ('fond of').", "exp": "Common pairs: fond of, good at, afraid of, proud of, listen to, senior to."}, {"topic": "Preposition Rule 2", "q": "Fill in the blank: 'She prefers tea ___ coffee.'", "a": "to ('prefer... to').", "exp": "With 'prefer', 'senior', 'junior', 'superior', 'inferior' we always use 'to', never 'than'."}, {"topic": "NEP 2020 Language", "q": "What does NEP 2020 recommend as the medium of instruction up to Grade 5?", "a": "Mother tongue / Home language / Local language.", "exp": "NEP 2020 promotes Multilingualism and Foundational Literacy & Numeracy (FLN)."}, {"topic": "Phonetics: Sounds", "q": "How many total sounds (phonemes) are there in standard English?", "a": "44 sounds (20 Vowel sounds + 24 Consonant sounds).", "exp": "Among 20 vowel sounds, 12 are Monophthongs (pure vowels) and 8 are Diphthongs (gliding vowels)."}, {"topic": "Diphthong", "q": "What is a Diphthong?", "a": "A gliding vowel sound formed by combining two vowel sounds in a single syllable (e.g., boy, coin, house).", "exp": "Also called a gliding vowel because the tongue moves from one vowel position to another."}, {"topic": "Morphology: Morpheme", "q": "What is the smallest meaningful unit of a language?", "a": "Morpheme (whereas Phoneme is the smallest unit of sound).", "exp": "Example: 'Unhappy' has two morphemes: 'un-' (bound) + 'happy' (free)."}, {"topic": "Syntax & Semantics", "q": "What is the difference between Syntax and Semantics?", "a": "Syntax deals with sentence structure/grammar; Semantics deals with the meaning of words and sentences.", "exp": "Pragmatics deals with language use in social context."}, {"topic": "Direct Method", "q": "Which method strictly avoids using the mother tongue in an English classroom?", "a": "Direct Method (Natural Method).", "exp": "In Direct Method, English is taught directly through English using demonstration and objects."}, {"topic": "Grammar-Translation Method", "q": "What is the main drawback of the Grammar-Translation Method (GTM)?", "a": "It neglects Speaking and Listening skills and focuses only on reading, writing, and translation.", "exp": "Mother tongue is heavily used in GTM."}, {"topic": "Voice Change", "q": "Change to Passive Voice: 'She writes a letter.'", "a": "A letter is written by her.", "exp": "Present Indefinite Passive rule: Object + am/is/are + V3 + by + Subject."}, {"topic": "Narration Change", "q": "Change to Indirect Speech: He said, 'I am busy.'", "a": "He said that he was busy.", "exp": "When reporting verb is in past tense ('said'), present tense ('am') changes to past ('was')."}, {"topic": "Subject-Verb Agreement", "q": "Choose correctly: 'Neither Ravi nor his friends ___ present.'", "a": "were / are (plural verb).", "exp": "With 'neither...nor' / 'either...or', the verb agrees with the nearest subject ('friends' is plural)."}, {"topic": "Articles (A/An/The)", "q": "Fill in the blank: 'He is ___ honest man and ___ university student.'", "a": "an honest man, a university student.", "exp": "'Honest' starts with a vowel sound ('o'), while 'university' starts with a consonant sound ('yu')."}, {"topic": "Silent Letters", "q": "Which letter is silent in 'Psychology', 'Honest', and 'Knife'?", "a": "P in Psychology, H in Honest, K in Knife.", "exp": "Silent letter questions are frequently asked in WB Primary TET."}, {"topic": "Intensive vs Extensive Reading", "q": "What is the difference between Intensive and Extensive Reading?", "a": "Intensive is detailed study for specific facts/grammar; Extensive is reading for pleasure and overall flow.", "exp": "Reading a textbook chapter for exam is Intensive; reading a storybook for fun is Extensive."}, {"topic": "Idioms & Phrases", "q": "What is the meaning of the idiom 'Once in a blue moon'?", "a": "Very rarely (খুব কদাচিৎ).", "exp": "Other common idioms: 'A piece of cake' = very easy; 'Break a leg' = good luck."}, {"topic": "Remedial Teaching in English", "q": "What is the main goal of Remedial Teaching in English?", "a": "To remove learning gaps of slow learners after a Diagnostic Test.", "exp": "It uses simpler materials, extra time, and individualized attention."}];
+    const MATH_DATA = [{"topic": "সংখ্যা তত্ত্ব (Number System)", "q": "প্রথম ৫০টি স্বাভাবিক সংখ্যার (1 + 2 + 3 + ... + 50) যোগফল কত?", "a": "1275", "process": "১. এখানে মোট সংখ্যা (n) = 50।\n২. স্বাভাবিক সংখ্যার যোগফলের সূত্র = n × (n + 1) ÷ 2\n৩. মান বসিয়ে পাই = 50 × (50 + 1) ÷ 2 = 50 × 51 ÷ 2\n৪. 50-কে 2 দিয়ে ভাগ করলে 25 হয়। এবার 25 × 51 = 1275।", "shortcut": "⚡ Shortcut Rule: শেষ সংখ্যাটিকে তার পরের সংখ্যা দিয়ে গুণ করে ২ দিয়ে ভাগ করুন। এখানে (50 × 51) ÷ 2 = 25 × 51 = 1275।"}, {"topic": "ল.সা.গু ও গ.সা.গু (LCM & HCF)", "q": "দুটি সংখ্যার ল.সা.গু 60 এবং গ.সা.গু 5। একটি সংখ্যা 15 হলে অপর সংখ্যাটি কত?", "a": "20", "process": "১. আমরা জানি: প্রথম সংখ্যা × দ্বিতীয় সংখ্যা = ল.সা.গু × গ.সা.গু\n২. ধরি, অপর সংখ্যাটি = ক।\n৩. 15 × ক = 60 × 5 = 300\n৪. ক = 300 ÷ 15 = 20।", "shortcut": "⚡ Shortcut Rule: অপর সংখ্যা = (LCM × HCF) ÷ দেওয়া সংখ্যা = (60 × 5) ÷ 15 = 4 × 5 = 20।"}, {"topic": "শতকরা (Percentage)", "q": "চিনির দাম 25% বেড়ে গেলে, খরচ একই রাখতে চিনির ব্যবহার শতকরা কত কমাতে হবে?", "a": "20%", "process": "১. ধরি, আগে 100 টাকার চিনি লাগতো। 25% দাম বাড়ায় এখন দাম = 100 + 25 = 125 টাকা।\n২. খরচ 100 টাকাই রাখতে হলে 125 টাকার মধ্যে কমাতে হবে 25 টাকা।\n৩. শতকরা কমাতে হবে = (25 ÷ 125) × 100 = (1 ÷ 5) × 100 = 20%।", "shortcut": "⚡ Shortcut Rule: দাম R% বাড়লে ব্যবহার কমাতে হবে = [R ÷ (100 + R)] × 100% = (25 ÷ 125) × 100 = 20%।"}, {"topic": "লাভ ও ক্ষতি (Profit & Loss)", "q": "একটি বই 240 টাকায় বিক্রি করলে 20% লাভ হয়। বইটির ক্রয়মূল্য কত?", "a": "200 টাকা", "process": "১. 20% লাভ মানে ক্রয়মূল্য 100 টাকা হলে বিক্রয়মূল্য = 100 + 20 = 120 টাকা।\n২. বিক্রয়মূল্য 120 টাকা হলে ক্রয়মূল্য = 100 টাকা।\n৩. বিক্রয়মূল্য 240 টাকা হলে ক্রয়মূল্য = (100 ÷ 120) × 240 = 100 × 2 = 200 টাকা।", "shortcut": "⚡ Shortcut Rule: ক্রয়মূল্য = বিক্রয়মূল্য × 100 ÷ (100 + লাভ%) = (240 × 100) ÷ 120 = 200 টাকা।"}, {"topic": "গড় (Average)", "q": "৫টি সংখ্যার গড় 20। এদের মধ্যে ৪টি সংখ্যার গড় 18 হলে ৫ম সংখ্যাটি কত?", "a": "28", "process": "১. ৫টি সংখ্যার মোট সমষ্টি = 5 × 20 = 100।\n২. ৪টি সংখ্যার মোট সমষ্টি = 4 × 18 = 72।\n৩. অতএব, ৫ম সংখ্যাটি = 100 - 72 = 28।", "shortcut": "⚡ Shortcut Rule: 20 + (20 - 18) × 4 = 20 + 8 = 28 (৪টি সংখ্যায় ২ করে কমেছে, তাই ৫ম সংখ্যায় 2 × 4 = 8 বেশি থাকবে)।"}, {"topic": "ভগ্নাংশের তুলনা (Fractions)", "q": "3/4 এবং 5/6-এর মধ্যে কোন ভগ্নাংশটি বড়?", "a": "5/6 বড়", "process": "১. হর 4 ও 6-এর ল.সা.গু = 12।\n২. 3/4 = (3 × 3) / (4 × 3) = 9/12 এবং 5/6 = (5 × 2) / (6 × 2) = 10/12।\n৩. যেহেতু 10 > 9, তাই 5/6 বড়।", "shortcut": "⚡ Shortcut Rule (কোনা-কুনি গুণ): বামদিকের লব × ডানদিকের হর = 3 × 6 = 18; ডানদিকের লব × বামদিকের হর = 5 × 4 = 20। যেহেতু 20 > 18, তাই ডানদিকের 5/6 বড়!"}, {"topic": "সময় ও কার্য (Time & Work)", "q": "A একটি কাজ 10 দিনে এবং B ওই কাজ 15 দিনে করতে পারে। দুজনে একসাথে কাজটি কত দিনে শেষ করবে?", "a": "6 দিনে", "process": "১. A ১ দিনে করে 1/10 অংশ এবং B ১ দিনে করে 1/15 অংশ।\n২. দুজনে ১ দিনে করে = 1/10 + 1/15 = (3 + 2) / 30 = 5/30 = 1/6 অংশ।\n৩. সম্পূর্ণ কাজ করতে সময় লাগবে = 6 দিন।", "shortcut": "⚡ Shortcut Rule: (দিন১ × দিন২) ÷ (দিন১ + দিন২) = (10 × 15) ÷ (10 + 15) = 150 ÷ 25 = 6 দিন।"}, {"topic": "সময় ও দূরত্ব (Time & Distance)", "q": "একটি ট্রেনের গতিবেগ 72 কিমি/ঘণ্টা হলে, মিটার/সেকেন্ডে গতিবেগ কত?", "a": "20 মিটার/সেকেন্ড", "process": "১. 1 কিমি = 1000 মিটার এবং 1 ঘণ্টা = 3600 সেকেন্ড।\n২. 72 কিমি/ঘণ্টা = (72 × 1000) ÷ 3600 মিটার/সেকেন্ড।\n৩. কাটাকাটি করলে পাই = 20 মিটার/সেকেন্ড।", "shortcut": "⚡ Shortcut Rule: কিমি/ঘণ্টা থেকে মিটার/সেকেন্ড করতে 5/18 দিয়ে গুণ করুন: 72 × (5 ÷ 18) = 4 × 5 = 20 মিটার/সেকেন্ড।"}, {"topic": "জ্যামিতি (Geometry - Triangle)", "q": "একটি ত্রিভুজের দুটি কোণ 50° ও 60° হলে তৃতীয় কোণটির মান কত?", "a": "70°", "process": "১. আমরা জানি, ত্রিভুজের তিনটি কোণের সমষ্টি সর্বদা 180°।\n২. দুটি কোণের যোগফল = 50° + 60° = 110°।\n৩. তৃতীয় কোণ = 180° - 110° = 70°।", "shortcut": "⚡ Shortcut Rule: সরাসরি 180 - (50 + 60) = 70°। (মনে রাখবেন: চতুর্ভুজের ৪ কোণের সমষ্টি 360°)।"}, {"topic": "সরল সুদ (Simple Interest)", "q": "500 টাকার বার্ষিক 6% সরল সুদের হারে 4 বছরের সুদ কত হবে?", "a": "120 টাকা", "process": "১. এখানে আসল (P) = 500 টাকা, সুদের হার (R) = 6%, সময় (T) = 4 বছর।\n২. সূত্র: সুদ = (আসল × হার × সময়) ÷ 100।\n৩. সুদ = (500 × 6 × 4) ÷ 100 = 5 × 24 = 120 টাকা।", "shortcut": "⚡ Shortcut Rule: ৪ বছরে মোট সুদের হার = 6% × 4 = 24%। 500-এর 24% = 5 × 24 = 120 টাকা।"}, {"topic": "বিভাজ্যতা (Divisibility by 9)", "q": "4572 সংখ্যাটি কি 9 দিয়ে সম্পূর্ণ বিভাজ্য?", "a": "হ্যাঁ, বিভাজ্য", "process": "১. 4572-কে 9 দিয়ে ভাগ করলে: 9 × 508 = 4572, ভাগশেষ 0।\n২. তাই সংখ্যাটি 9 দ্বারা বিভাজ্য।", "shortcut": "⚡ Shortcut Rule (3 ও 9-এর নিয়ম): অঙ্কগুলোর যোগফল করুন: 4 + 5 + 7 + 2 = 18। যেহেতু 18 সংখ্যাটি 9 দিয়ে ভাগ যায়, তাই পুরো সংখ্যাটিও 9 দিয়ে বিভাজ্য!"}, {"topic": "আয়তক্ষেত্র (Rectangle)", "q": "একটি আয়তক্ষেত্রের দৈর্ঘ্য 12 মিটার ও প্রস্থ 8 মিটার হলে পরিসীমা ও ক্ষেত্রফল কত?", "a": "পরিসীমা 40 মিটার, ক্ষেত্রফল 96 বর্গমিটার", "process": "১. পরিসীমা = 2 × (দৈর্ঘ্য + প্রস্থ) = 2 × (12 + 8) = 2 × 20 = 40 মিটার।\n২. ক্ষেত্রফল = দৈর্ঘ্য × প্রস্থ = 12 × 8 = 96 বর্গমিটার।", "shortcut": "⚡ Shortcut Rule: পরিসীমা = (দৈর্ঘ্য + প্রস্থ)-এর দ্বিগুণ; ক্ষেত্রফল = দৈর্ঘ্য ও প্রস্থের গুণফল।"}, {"topic": "বর্গক্ষেত্র (Square)", "q": "একটি বর্গক্ষেত্রের পরিসীমা 36 সেমি হলে তার ক্ষেত্রফল কত?", "a": "81 বর্গসেমি", "process": "১. বর্গক্ষেত্রের ৪টি বাহু সমান। তাই ১টি বাহুর দৈর্ঘ্য = পরিসীমা ÷ 4 = 36 ÷ 4 = 9 সেমি।\n২. ক্ষেত্রফল = বাহু × বাহু = 9 × 9 = 81 বর্গসেমি।", "shortcut": "⚡ Shortcut Rule: পরিসীমাকে 4 দিয়ে ভাগ করে বর্গ করুন: (36 ÷ 4)² = 9² = 81 বর্গসেমি।"}, {"topic": "অনুপাত (Ratio)", "q": "600 টাকাকে রাম ও শ্যামের মধ্যে 2 : 3 অনুপাতে ভাগ করলে রাম কত টাকা পাবে?", "a": "240 টাকা", "process": "১. অনুপাতের যোগফল = 2 + 3 = 5 ভাগ।\n২. 5 ভাগের মান = 600 টাকা। অতএব 1 ভাগের মান = 600 ÷ 5 = 120 টাকা।\n৩. রাম পাবে 2 ভাগ = 2 × 120 = 240 টাকা।", "shortcut": "⚡ Shortcut Rule: রামের ভাগ = (600 × 2) ÷ (2 + 3) = 1200 ÷ 5 = 240 টাকা।"}, {"topic": "BODMAS সরলীকরণ", "q": "মান নির্ণয় করো: 20 + 12 ÷ 4 × 3 - 5 = ?", "a": "24", "process": "১. BODMAS নিয়মে আগে ভাগ (÷): 12 ÷ 4 = 3।\n২. তারপর গুণ (×): 3 × 3 = 9।\n৩. এবার যোগ (+): 20 + 9 = 29।\n৪. শেষে বিয়োগ (-): 29 - 5 = 24।", "shortcut": "⚡ Shortcut Rule: মনে রাখবেন B-O-D-M-A-S (বন্ধনী → এর → ভাগ → গুণ → যোগ → বিয়োগ)।"}, {"topic": "মৌলিক সংখ্যা (Prime Numbers)", "q": "1 থেকে 50-এর মধ্যে মোট কয়টি মৌলিক সংখ্যা আছে এবং সবচেয়ে ছোট জোড় মৌলিক সংখ্যা কোনটি?", "a": "মোট ১৫টি মৌলিক সংখ্যা; সবচেয়ে ছোট জোড় মৌলিক সংখ্যা হলো 2।", "exp": "", "process": "১. 1 থেকে 50-এর মধ্যে মৌলিক সংখ্যাগুলো হলো: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47 (মোট ১৫টি)।\n২. একমাত্র জোড় মৌলিক সংখ্যা হলো 2। (1 মৌলিক বা যৌগিক কোনোটিই নয়)।", "shortcut": "⚡ Shortcut Rule: মনে রাখুন— 1 থেকে 50 পর্যন্ত ১৫টি, আর 1 থেকে 100 পর্যন্ত মোট ২৫টি মৌলিক সংখ্যা আছে।"}, {"topic": "স্থানীয় মান ও প্রকৃত মান", "q": "5842 সংখ্যাটিতে 8-এর স্থানীয় মান (Place Value) ও প্রকৃত মান (Face Value)-এর পার্থক্য কত?", "a": "792", "process": "১. 5842 সংখ্যায় 8 আছে শতকের ঘরে, তাই স্থানীয় মান = 800।\n২. 8-এর প্রকৃত মান (Face Value) = 8।\n৩. পার্থক্য = 800 - 8 = 792।", "shortcut": "⚡ Shortcut Rule: 8-এর পরে ২টি অঙ্ক আছে তাই 800; তার থেকে 8 বিয়োগ = 792।"}, {"topic": "ঘড়ি ও কোণ (Clock Angle)", "q": "ঘড়িতে ঠিক ৩টে বাজলে ঘণ্টার কাঁটা ও মিনিটের কাঁটার মধ্যবর্তী কোণ কত ডিগ্রি?", "a": "90° (সমকোণ)", "process": "১. পুরো ঘড়ি = 360° এবং এতে ১২টি ঘর আছে।\n২. প্রতিটি ঘরের মান = 360° ÷ 12 = 30°।\n৩. ৩টে বাজলে দুই কাঁটার মাঝে ৩টি ঘর থাকে = 3 × 30° = 90°।", "shortcut": "⚡ Shortcut Rule: যতটা বাজবে তাকে 30 দিয়ে গুণ করুন (৩টে = 3 × 30 = 90°, ৪টে = 4 × 30 = 120°)।"}, {"topic": "বয়স সংক্রান্ত অঙ্ক (Age Problem)", "q": "পিতা ও পুত্রের বর্তমান বয়সের সমষ্টি 50 বছর। 5 বছর পর তাদের বয়সের সমষ্টি কত হবে?", "a": "60 বছর", "process": "১. 5 বছর পর পিতার বয়স বাড়বে 5 বছর এবং পুত্রের বয়স বাড়বে 5 বছর।\n২. মোট বয়স বাড়বে = 5 + 5 = 10 বছর।\n৩. অতএব সমষ্টি হবে = 50 + 10 = 60 বছর।", "shortcut": "⚡ Shortcut Rule: ২ জন মানুষ তাই 5 × 2 = 10 বছর সরাসরি যোগ করুন: 50 + 10 = 60 বছর।"}, {"topic": "সংখ্যা শ্রেণি (Number Series)", "q": "3, 6, 12, 24, ___ — পরের সংখ্যাটি কত হবে?", "a": "48", "process": "১. লক্ষ্য করুন প্রতিটি সংখ্যা তার আগের সংখ্যার দ্বিগুণ হচ্ছে।\n২. 3 × 2 = 6, 6 × 2 = 12, 12 × 2 = 24।\n৩. অতএব পরের সংখ্যা = 24 × 2 = 48।", "shortcut": "⚡ Shortcut Rule: গুণোত্তর শ্রেণি (× 2 প্যাটার্ন): সরাসরি 24 × 2 = 48।"}, {"topic": "একক রূপান্তর (Unit Conversion)", "q": "3.5 কেজি (kg) = কত গ্রাম (g)?", "a": "3500 গ্রাম", "process": "১. আমরা জানি 1 কেজি = 1000 গ্রাম।\n২. 3.5 কেজি = 3.5 × 1000 = 3500 গ্রাম।", "shortcut": "⚡ Shortcut Rule: কেজি থেকে গ্রাম করতে 1000 দিয়ে গুণ (দশমিক ৩ ঘর ডানে সরবে)।"}, {"topic": "গণিত পেডাগগি (Inductive Method)", "q": "কয়েকটি নির্দিষ্ট উদাহরণ থেকে সাধারণ সূত্রে পৌঁছানোকে কোন পদ্ধতি বলে?", "a": "আরোহী পদ্ধতি (Inductive Method)।", "process": "১. শিক্ষার্থী প্রথমে দেখে 2 + 3 = 5 এবং 3 + 2 = 5।\n২. একাধিক উদাহরণ দেখে সে সাধারণ নিয়ম (যোগের বিনিময় নিয়ম) আবিষ্কার করে।\n৩. প্রাথমিক স্তরে এটি সবচেয়ে বিজ্ঞানসম্মত।", "shortcut": "⚡ Shortcut Rule: Inductive = Example → Rule (বিশেষ থেকে সাধারণ); Deductive = Rule → Example।"}, {"topic": "গণিত পেডাগগি (Van Hiele Theory)", "q": "জ্যামিতিক চিন্তনের বিকাশের জন্য কোন মনোবিদের তত্ত্ব বিখ্যাত?", "a": "Van Hiele (ভ্যান হিল)-এর জ্যামিতিক চিন্তন তত্ত্ব।", "process": "১. এর ৫টি স্তর (Level 0 থেকে Level 4): Visualization, Analysis, Informal Deduction, Deduction, Rigor।\n২. প্রাথমিক স্তরের শিশুরা সাধারণত Level 0 (চোখে দেখে আকার চেনা) ও Level 1-এ থাকে।", "shortcut": "⚡ Shortcut Rule: Geometry = Van Hiele Theory (Level 0: Visualization থেকে শুরু)।"}, {"topic": "গণিত পেডাগগি (TLM)", "q": "প্রাথমিক স্তরে দশমিক সংখ্যা (Decimal) ও ভগ্নাংশ শেখানোর সেরা TLM কোনটি?", "a": "গ্রিড পেপার (Grid Paper / Graph Paper) এবং অ্যাবাকাস (Abacus)।", "process": "১. 10 × 10 গ্রিড পেপারে রঙ করে 0.1, 0.25 ইত্যাদি চোখে দেখিয়ে সহজে বোঝানো যায়।\n২. স্থানীয় মান শেখাতে Abacus ও Dienes Blocks খুব কার্যকর।", "shortcut": "⚡ Shortcut Rule: Decimal = Grid Paper; Place Value = Abacus / Dienes Blocks; Shapes = Geoboard।"}, {"topic": "গণিতের ভয় (Math Anxiety)", "q": "প্রাথমিক স্তরে গণিতের ভীতি দূর করতে শিক্ষকের কী করা উচিত?", "a": "বাস্তব জীবনের উদাহরণ, খেলাধুলা ও মূর্ত বস্তু (Concrete Objects) দিয়ে আনন্দদায়কভাবে শেখানো।", "process": "১. সরাসরি বিমূর্ত সূত্র মুখস্থ না করিয়ে আগে চকলেট, কাঠি বা খেলনা দিয়ে গণনা শেখাতে হবে।\n২. ভুল করলে বকা না দিয়ে উৎসাহ দিতে হবে।", "shortcut": "⚡ Shortcut Rule: মূর্ত থেকে বিমূর্ত (Concrete to Abstract) এবং জানা থেকে অজানা (Known to Unknown)।"}];
+    const EVS_DATA = [{"topic": "পশ্চিমবঙ্গের প্রতীক", "q": "পশ্চিমবঙ্গের রাজ্য প্রাণী, রাজ্য পাখি ও রাজ্য ফুল কী কী?", "a": "রাজ্য প্রাণী: মেছো বিড়াল (Fishing Cat), রাজ্য পাখি: সাদা বুক মাছরাঙা, রাজ্য ফুল: শিউলি।", "exp": "পশ্চিমবঙ্গের রাজ্য বৃক্ষ হলো ছাতিম (Chatim)।"}, {"topic": "খাদ্য ও ভিটামিন", "q": "ভিটামিন A, C এবং D-এর অভাবে কোন কোন রোগ হয়?", "a": "ভিটামিন A = রাতকানা, ভিটামিন C = স্কার্ভি, ভিটামিন D = রিকেট।", "exp": "ভিটামিন B1-এর অভাবে বেরিবেরি এবং আয়োডিনের অভাবে গলগণ্ড (Goitre) হয়।"}, {"topic": "পরিবেশ দূষণ ও রোগ", "q": "মিনামাটা (Minamata) ও ইতাই-ইতাই (Itai-Itai) রোগ কোন ধাতুর দূষণে হয়?", "a": "মিনামাটা = পারদ (Mercury), ইতাই-ইতাই = ক্যাডমিয়াম (Cadmium)।", "exp": "আর্সেনিক দূষণে ব্ল্যাকফুট (Blackfoot) রোগ হয়।"}, {"topic": "বাস্তুতন্ত্র (Ecosystem)", "q": "খাদ্যশৃঙ্খলে শক্তির প্রবাহ কেমন এবং ১০% সূত্র কে দিয়েছেন?", "a": "শক্তির প্রবাহ সর্বদা একমুখী (Unidirectional) এবং ১০% সূত্র দিয়েছেন লিন্ডেম্যান (Lindeman)।", "exp": "এক পুষ্টিস্তর থেকে পরের স্তরে মাত্র ১০% শক্তি স্থানান্তরিত হয়।"}, {"topic": "পরিবেশ আন্দোলন", "q": "চিপকো (Chipko) আন্দোলনের নেতৃত্ব কে দিয়েছিলেন?", "a": "সুন্দরলাল বহুগুণা (১৯৭৩, উত্তরাখণ্ড)।", "exp": "নর্মদা বাঁচাও আন্দোলনের নেত্রী মেধা পাটেকর এবং অ্যাপিকো আন্দোলন হয়েছিল কর্ণাটকে।"}, {"topic": "বায়ুমণ্ডল ও ওজোন স্তর", "q": "ওজোন স্তর বায়ুমণ্ডলের কোন স্তরে থাকে এবং এর ক্ষয়ের প্রধান কারণ কী?", "a": "স্ট্র্যাটোস্ফিয়ার (Stratosphere)-এ থাকে; প্রধান ক্ষয়কারী গ্যাস CFC (ক্লোরোফ্লুরোকার্বন)।", "exp": "ওজোন স্তর সূর্যের ক্ষতিকর অতিবেগুনি রশ্মি (UV Ray) থেকে পৃথিবীকে রক্ষা করে।"}, {"topic": "পশ্চিমবঙ্গের অভয়ারণ্য", "q": "জলদাপাড়া জাতীয় উদ্যান কোন প্রাণীর জন্য বিখ্যাত?", "a": "একশৃঙ্গ গণ্ডার (One-horned Rhinoceros)।", "exp": "জলদাপাড়া আলিপুরদুয়ার জেলায় অবস্থিত, আর সুন্দরবন রয়্যাল বেঙ্গল টাইগারের জন্য বিখ্যাত।"}, {"topic": "সুন্দরবন ও ম্যানগ্রোভ", "q": "সুন্দরবনের উদ্ভিদের শ্বাসমূল (Pneumatophore) থাকে কেন?", "a": "লবণাক্ত ও কর্দমাক্ত মাটিতে অক্সিজেনের অভাব থাকায় বাতাস থেকে শ্বাস নেওয়ার জন্য।", "exp": "সুন্দরী, গরান, গেঁওয়া হলো প্রধান ম্যানগ্রোভ উদ্ভিদ।"}, {"topic": "পশ্চিমবঙ্গের নদনদী", "q": "পশ্চিমবঙ্গের দীর্ঘতম নদী কোনটি এবং 'বাংলার দুঃখ' কাকে বলা হয়?", "a": "দীর্ঘতম নদী: গঙ্গা (ভাগীরথী-হুগলি); 'বাংলার দুঃখ': দামোদর নদ।", "exp": "উত্তরবঙ্গের 'ত্রাসের নদী' বলা হয় তিস্তাকে।"}, {"topic": "পশ্চিমবঙ্গের পর্বতশৃঙ্গ", "q": "পশ্চিমবঙ্গের সর্বোচ্চ পর্বতশৃঙ্গের নাম কী?", "a": "সান্দাকফু (উচ্চতা ৩,৬৩৬ মিটার, দার্জিলিং জেলা)।", "exp": "এটি সিঙ্গালিলা পর্বতশ্রেণিতে অবস্থিত।"}, {"topic": "গ্রিনহাউস গ্যাস", "q": "প্রধান গ্রিনহাউস গ্যাস কোনগুলো?", "a": "কার্বন ডাই-অক্সাইড (CO₂), মিথেন (CH₄), নাইট্রাস অক্সাইড (N₂O) ও জলীয় বাষ্প।", "exp": "গ্রিনহাউস গ্যাস বেড়ে যাওয়ায় বিশ্ব উষ্ণায়ন (Global Warming) ঘটছে।"}, {"topic": "অ্যাসিড বৃষ্টি (Acid Rain)", "q": "অ্যাসিড বৃষ্টির জন্য প্রধানত কোন দুটি গ্যাস দায়ী?", "a": "সালফার ডাই-অক্সাইড (SO₂) এবং নাইট্রোজেন ডাই-অক্সাইড (NO₂)।", "exp": "অ্যাসিড বৃষ্টির ফলে তাজমহলের মতো মার্বেল পাথরের সৌধ ক্ষতিগ্রস্ত হয় (স্টোন ক্যান্সার)।"}, {"topic": "পরিবেশ দিবসসমূহ", "q": "বিশ্ব পরিবেশ দিবস, বিশ্ব জল দিবস ও বসুন্ধরা দিবস কবে পালিত হয়?", "a": "পরিবেশ দিবস: ৫ই জুন; জল দিবস: ২২শে মার্চ; বসুন্ধরা দিবস: ২২শে এপ্রিল।", "exp": "১৬ই সেপ্টেম্বর বিশ্ব ওজোন দিবস পালিত হয়।"}, {"topic": "মশাবাহিত রোগ", "q": "ম্যালেরিয়া ও ডেঙ্গু রোগ কোন কোন মশার কামড়ে হয়?", "a": "ম্যালেরিয়া = স্ত্রী অ্যানোফিলিস মশা; ডেঙ্গু = এডিস ইজিপ্টাই মশা।", "exp": "ম্যালেরিয়ার জীবাণু প্লাজমোডিয়াম (প্রোটোজোয়া), আর ডেঙ্গু ভাইরাসঘটিত রোগ।"}, {"topic": "জলবাহিত রোগ", "q": "কয়েকটি জলবাহিত রোগের নাম লেখো।", "a": "কলেরা, টাইফয়েড, আমাশয় (Dysentery) ও হেপাটাইটিস-এ।", "exp": "দূষিত জল পান করলে এই রোগগুলো হয়, তাই ফোটানো বা বিশুদ্ধ জল পান করা উচিত।"}, {"topic": "সৌরজগৎ (Solar System)", "q": "সূর্যের সবচেয়ে কাছের গ্রহ, লাল গ্রহ এবং বৃহত্তম গ্রহ কোনগুলো?", "a": "সবচেয়ে কাছে: বুধ (Mercury); লাল গ্রহ: মঙ্গল (Mars); বৃহত্তম: বৃহস্পতি (Jupiter)।", "exp": "শুক্র (Venus) হলো সবচেয়ে উষ্ণ ও উজ্জ্বল গ্রহ (সন্ধ্যাতারা/শুকতারা)।"}, {"topic": "শক্তির উৎস", "q": "নবীকরণযোগ্য (Renewable) ও অনবীকরণযোগ্য শক্তির উদাহরণ দাও।", "a": "নবীকরণযোগ্য: সৌরশক্তি, বায়ুশক্তি, জলবিদ্যুৎ; অনবীকরণযোগ্য: কয়লা, পেট্রোলিয়াম, প্রাকৃতিক গ্যাস।", "exp": "নবীকরণযোগ্য শক্তি পরিবেশবান্ধব এবং কখনো শেষ হয় না।"}, {"topic": "মাটি ও কৃষি", "q": "পশ্চিমবঙ্গের কোন জেলাকে 'ধানের গোলা' বলা হয় এবং পাট চাষে কোন মাটি সেরা?", "a": "পূর্ব বর্ধমান জেলাকে 'বাংলার ধানের গোলা' বলা হয়; পাট চাষের জন্য পলিমাটি সেরা।", "exp": "চা চাষের জন্য পাহাড়ি ঢালু ও অম্লধর্মী মাটি (দার্জিলিং) উপযুক্ত।"}, {"topic": "প্লাস্টিক ও 3R নীতি", "q": "বর্জ্য ব্যবস্থাপনায় 3R-এর অর্থ কী?", "a": "Reduce (কমানো), Reuse (পুনর্ব্যবহার) এবং Recycle (পুনর্নবীকরণ)।", "exp": "পরিবেশ রক্ষায় প্লাস্টিকের ব্যবহার কমিয়ে 3R নীতি মেনে চলা জরুরি।"}, {"topic": "শব্দ দূষণ (Noise Pollution)", "q": "শব্দের তীব্রতা মাপার একক কী এবং কত ডেসিবেলের ওপরে শব্দ দূষণ হয়?", "a": "একক হলো ডেসিবেল (dB); সাধারণত ৬৫–৮৫ dB-এর ওপরে শব্দ মানুষের কানের জন্য ক্ষতিকর।", "exp": "হাসপাতাল ও স্কুলের কাছে 'Silence Zone' বজায় রাখা হয়।"}, {"topic": "জৈব বৈচিত্র্য (Biodiversity)", "q": "ইন-সিটু (In-situ) ও এক্স-সিটু (Ex-situ) সংরক্ষণের উদাহরণ দাও।", "a": "In-situ (নিজস্ব বাসস্থানে): জাতীয় উদ্যান, অভয়ারণ্য; Ex-situ (বাইরে): চিড়িয়াখানা, বোটানিক্যাল গার্ডেন।", "exp": "ভারতের বৃহত্তম বায়োস্ফিয়ার রিজার্ভ হলো কচ্ছের রণ, আর পশ্চিমবঙ্গে সুন্দরবন।"}, {"topic": "পঞ্চায়েতি রাজ", "q": "পশ্চিমবঙ্গে পঞ্চায়েতি রাজ ব্যবস্থা কয় স্তরবিশিষ্ট?", "a": "৩ স্তরবিশিষ্ট: গ্রাম পঞ্চায়েত, পঞ্চায়েত সমিতি এবং জেলা পরিষদ।", "exp": "৭৩তম সংবিধান সংশোধনীর মাধ্যমে পঞ্চায়েতি রাজ সাংবিধানিক স্বীকৃতি পায়।"}, {"topic": "EVS পেডাগগি (NCF 2005)", "q": "NCF 2005 অনুযায়ী প্রাথমিক স্তরের EVS সিলেবাসের ৬টি মূল থিম কী কী?", "a": "পরিবার ও বন্ধু, খাদ্য, আশ্রয়, জল, ভ্রমণ এবং আমরা যা তৈরি করি ও করি।", "exp": "EVS-কে বিজ্ঞান, সমাজবিজ্ঞান ও পরিবেশের সমন্বিত (Integrated) বিষয় হিসেবে পড়ানো হয়।"}, {"topic": "EVS শিক্ষণ পদ্ধতি", "q": "প্রাথমিক স্তরে পরিবেশ বিদ্যা শেখানোর সেরা পদ্ধতি কোনটি?", "a": "ক্ষেত্র সমীক্ষা (Field Trip), পর্যবেক্ষণ ও হাতে-কলমে প্রকল্প পদ্ধতি (Project Method)।", "exp": "শিশুরা সরাসরি প্রকৃতি ও সমাজ দেখে শিখলে জ্ঞান দীর্ঘস্থায়ী হয়।"}, {"topic": "পশ্চিমবঙ্গের লোকসংস্কৃতি", "q": "ছৌ নাচ ও বাউল গান পশ্চিমবঙ্গের কোন কোন অঞ্চলের সাথে যুক্ত?", "a": "ছৌ নাচ: পুরুলিয়া; বাউল গান: বীরভূম ও রাঢ় বাংলা।", "exp": "পশ্চিমবঙ্গের সমৃদ্ধ লোকসংস্কৃতি প্রাথমিক স্তরের পরিবেশ পাঠ্যবইয়ে অন্তর্ভুক্ত।"}];
+    const MOCK_BANK = [{"sub": "CDP", "q": "মাথা থেকে পায়ের দিকে শিশুর বিকাশকে কোন নীতি বলে?", "opts": ["Proximodistal", "Cephalocaudal", "Spiral", "Random"], "ans": 1, "exp": "মাথা থেকে পায়ের দিকের বিকাশকে Cephalocaudal Principle বলে।"}, {"sub": "CDP", "q": "Revised Bloom's Taxonomy-এর সর্বোচ্চ স্তর কোনটি?", "opts": ["Evaluate", "Analyze", "Create", "Apply"], "ans": 2, "exp": "সঠিক ক্রম: Remember → Understand → Apply → Analyze → Evaluate → Create।"}, {"sub": "CDP", "q": "Piaget-এর কোন স্তরে শিশুর মধ্যে Conservation (সংরক্ষণ) ধারণা আসে?", "opts": ["Sensory Motor", "Pre-operational", "Concrete Operational", "Formal Operational"], "ans": 2, "exp": "Concrete Operational Stage (৭–১১ বছর)-এ শিশু পরিমাণ সংরক্ষণ বুঝতে পারে।"}, {"sub": "CDP", "q": "Vygotsky-এর মতে শিশুকে দেওয়া সাময়িক সহায়তাকে কী বলে?", "opts": ["Schema", "Scaffolding", "Conditioning", "Assimilation"], "ans": 1, "exp": "ZPD-তে দক্ষ ব্যক্তির (MKO) সাময়িক সহায়তাকে Scaffolding বলে।"}, {"sub": "CDP", "q": "Dysgraphia কোন ধরনের শিখন অক্ষমতা?", "opts": ["পড়ার সমস্যা", "লেখার সমস্যা", "গণিতের সমস্যা", "শোনার সমস্যা"], "ans": 1, "exp": "Dyslexia = পড়া, Dysgraphia = লেখা, Dyscalculia = গণিত।"}, {"sub": "CDP", "q": "RTE Act 2009 অনুযায়ী প্রাথমিক স্তরে শিক্ষক-শিক্ষার্থী অনুপাত কত?", "opts": ["১:২০", "১:৩০", "১:৪০", "১:৫০"], "ans": 1, "exp": "RTE 2009 অনুযায়ী প্রাথমিকে PTR হলো ১:৩০।"}, {"sub": "CDP", "q": "NEP 2020 অনুযায়ী বিদ্যালয় শিক্ষার নতুন কাঠামো কোনটি?", "opts": ["10+2", "5+3+3+4", "5+4+3+2", "4+4+4+3"], "ans": 1, "exp": "NEP 2020-এ নতুন কাঠামো হলো 5+3+3+4।"}, {"sub": "CDP", "q": "John Dewey-এর প্রগতিশীল শিক্ষার মূল নীতি কী?", "opts": ["মুখস্থবিদ্যা", "শাস্তি দান", "Learning by Doing", "শুধু বক্তৃতা"], "ans": 2, "exp": "হাতে-কলমে কাজের মাধ্যমে শেখাই (Learning by Doing) প্রগতিশীল শিক্ষার মূল মন্ত্র।"}, {"sub": "CDP", "q": "Howard Gardner-এর তত্ত্বটি কী নামে পরিচিত?", "opts": ["Two-Factor Theory", "Multiple Intelligence", "Trial and Error", "Classical Conditioning"], "ans": 1, "exp": "গার্ডনার বহুমুখী বুদ্ধির তত্ত্ব (Multiple Intelligence Theory) দিয়েছেন।"}, {"sub": "CDP", "q": "Noam Chomsky-এর মতে শিশুর ভাষা অর্জনের জন্মগত যন্ত্রের নাম কী?", "opts": ["ZPD", "LAD", "IQ", "CCE"], "ans": 1, "exp": "LAD = Language Acquisition Device।"}, {"sub": "MATH", "q": "প্রথম ৫০টি স্বাভাবিক সংখ্যার (1+2+...+50) যোগফল কত?", "opts": ["1225", "1275", "1300", "2550"], "ans": 1, "exp": "সূত্র: (50 × 51) ÷ 2 = 25 × 51 = 1275।"}, {"sub": "MATH", "q": "চিনির দাম 25% বাড়লে খরচ একই রাখতে ব্যবহার কত % কমাতে হবে?", "opts": ["25%", "20%", "15%", "30%"], "ans": 1, "exp": "Shortcut: (25 ÷ 125) × 100 = 20%।"}, {"sub": "MATH", "q": "A একটি কাজ 10 দিনে ও B 15 দিনে করলে দুজনে একসাথে কত দিনে করবে?", "opts": ["5 দিনে", "6 দিনে", "8 দিনে", "12 দিনে"], "ans": 1, "exp": "Shortcut: (10 × 15) ÷ (10 + 15) = 150 ÷ 25 = 6 দিন।"}, {"sub": "MATH", "q": "72 কিমি/ঘণ্টা গতিবেগ মিটার/সেকেন্ডে কত হবে?", "opts": ["15 মি/সে", "20 মি/সে", "25 মি/সে", "18 মি/সে"], "ans": 1, "exp": "72 × (5 ÷ 18) = 4 × 5 = 20 মিটার/সেকেন্ড।"}, {"sub": "MATH", "q": "একটি ত্রিভুজের দুটি কোণ 50° ও 60° হলে তৃতীয় কোণ কত?", "opts": ["60°", "70°", "80°", "90°"], "ans": 1, "exp": "180° - (50° + 60°) = 70°।"}, {"sub": "MATH", "q": "500 টাকার 6% সরল সুদে 4 বছরের সুদ কত?", "opts": ["100 টাকা", "120 টাকা", "150 টাকা", "240 টাকা"], "ans": 1, "exp": "(500 × 6 × 4) ÷ 100 = 120 টাকা।"}, {"sub": "MATH", "q": "একটি বর্গক্ষেত্রের পরিসীমা 36 সেমি হলে ক্ষেত্রফল কত?", "opts": ["36 বর্গসেমি", "72 বর্গসেমি", "81 বর্গসেমি", "64 বর্গসেমি"], "ans": 2, "exp": "বাহু = 36 ÷ 4 = 9 সেমি; ক্ষেত্রফল = 9 × 9 = 81 বর্গসেমি।"}, {"sub": "MATH", "q": "20 + 12 ÷ 4 × 3 - 5 = কত?", "opts": ["19", "24", "28", "15"], "ans": 1, "exp": "BODMAS: 20 + (3 × 3) - 5 = 20 + 9 - 5 = 24।"}, {"sub": "MATH", "q": "সবচেয়ে ছোট জোড় মৌলিক সংখ্যা কোনটি?", "opts": ["0", "1", "2", "4"], "ans": 2, "exp": "2 হলো একমাত্র জোড় মৌলিক সংখ্যা।"}, {"sub": "MATH", "q": "জ্যামিতিক চিন্তনের বিকাশের তত্ত্ব কে দিয়েছেন?", "opts": ["Piaget", "Van Hiele", "Skinner", "Pavlov"], "ans": 1, "exp": "Van Hiele জ্যামিতিক চিন্তনের ৫টি স্তরের তত্ত্ব দিয়েছেন।"}, {"sub": "BN", "q": "ভাষার চারটি দক্ষতার মধ্যে কোন দুটি গ্রহণমূলক (Receptive)?", "opts": ["কথন ও লিখন", "শ্রবণ ও পঠন", "পঠন ও লিখন", "শ্রবণ ও কথন"], "ans": 1, "exp": "শ্রবণ ও পঠন গ্রহণমূলক (Receptive); কথন ও লিখন উৎপাদনমূলক (Productive)।"}, {"sub": "BN", "q": "'নাবিক' শব্দের সঠিক সন্ধিবিচ্ছেদ কোনটি?", "opts": ["নৌ + ইক", "না + বিক", "নব + ইক", "নৌ + বিক"], "ans": 0, "exp": "নৌ + ইক = নাবিক (স্বরসন্ধি)।"}, {"sub": "BN", "q": "বাংলা ভাষায় মৌলিক স্বরধ্বনি কয়টি?", "opts": ["১১টি", "৭টি", "৯টি", "৫টি"], "ans": 1, "exp": "মৌলিক স্বরধ্বনি ৭টি (অ, আ, ই, উ, এ, ও, অ্যা)।"}, {"sub": "BN", "q": "'তিলে তৈল আছে' — 'তিলে' কোন কারক?", "opts": ["অপাদান", "অধিকরণ", "করণ", "কর্ম"], "ans": 1, "exp": "আধার বোঝালে অধিকরণ কারক হয়।"}, {"sub": "BN", "q": "'বীণাপাণি' কোন সমাসের উদাহরণ?", "opts": ["দ্বন্দ্ব", "দ্বিগু", "বহুব্রীহি", "তৎপুরুষ"], "ans": 2, "exp": "বীণা পাণিতে যার (সরস্বতী) — বহুব্রীহি সমাস।"}, {"sub": "BN", "q": "কবিতার রস আস্বাদনের পাঠকে কী বলে?", "opts": ["ধারণা পাঠ", "চর্বণা পাঠ", "স্বাদনা পাঠ", "নীরব পাঠ"], "ans": 2, "exp": "কবিতার রস উপভোগের পাঠকে স্বাদনা পাঠ বলে।"}, {"sub": "BN", "q": "ক-বর্গীয় ধ্বনিগুলোর উচ্চারণ স্থান কোথায়?", "opts": ["তালু", "কণ্ঠ", "ওষ্ঠ", "দন্ত"], "ans": 1, "exp": "ক, খ, গ, ঘ, ঙ হলো কণ্ঠ্য ধ্বনি।"}, {"sub": "BN", "q": "উপসর্গ শব্দের কোথায় বসে?", "opts": ["পূর্বে", "পরে", "মাঝে", "বাক্যের শেষে"], "ans": 0, "exp": "উপসর্গ শব্দের আগে বসে নতুন অর্থ তৈরি করে।"}, {"sub": "BN", "q": "'অনুরাগ'-এর বিপরীত শব্দ কী?", "opts": ["রাগ", "বিরাগ", "সোহাগ", "ত্যাগ"], "ans": 1, "exp": "অনুরাগ-এর বিপরীত শব্দ বিরাগ।"}, {"sub": "BN", "q": "যার কোনো শত্রু জন্মায়নি — এক কথায় কী বলে?", "opts": ["শত্রুহীন", "অজাতশত্রু", "অজেয়", "নির্ভীক"], "ans": 1, "exp": "যার কোনো শত্রু জন্মায়নি তাকে অজাতশত্রু বলে।"}, {"sub": "EN", "q": "Who introduced 'Communicative Competence'?", "opts": ["Skinner", "Dell Hymes", "Piaget", "Thorndike"], "ans": 1, "exp": "Dell Hymes introduced the concept of Communicative Competence."}, {"sub": "EN", "q": "He is fond ___ reading books.", "opts": ["in", "at", "of", "on"], "ans": 2, "exp": "Appropriate preposition: 'fond of'."}, {"sub": "EN", "q": "She prefers tea ___ coffee.", "opts": ["than", "to", "from", "over"], "ans": 1, "exp": "'Prefer' is always followed by 'to', not 'than'."}, {"sub": "EN", "q": "How many total sounds (phonemes) are there in English?", "opts": ["26", "36", "44", "52"], "ans": 2, "exp": "English has 44 sounds (20 vowel + 24 consonant sounds)."}, {"sub": "EN", "q": "What is the smallest meaningful unit of a language?", "opts": ["Phoneme", "Morpheme", "Syntax", "Syllable"], "ans": 1, "exp": "Morpheme is the smallest meaningful unit; Phoneme is the smallest sound unit."}, {"sub": "EN", "q": "He is ___ honest man.", "opts": ["a", "an", "the", "no article"], "ans": 1, "exp": "'Honest' begins with a vowel sound ('o'), so 'an' is used."}, {"sub": "EN", "q": "Passive voice of 'She writes a letter' is:", "opts": ["A letter was written by her.", "A letter is written by her.", "A letter is being written by her.", "A letter wrote by her."], "ans": 1, "exp": "Present indefinite passive: Object + is/am/are + V3 + by + Subject."}, {"sub": "EN", "q": "Using real-life objects in the classroom is called:", "opts": ["Syntax", "Realia", "Diphthong", "Scanning"], "ans": 1, "exp": "Realia refers to real-life objects used as TLM."}, {"sub": "EN", "q": "Meaning of the idiom 'Once in a blue moon':", "opts": ["Daily", "Very rarely", "At night", "Very easily"], "ans": 1, "exp": "'Once in a blue moon' means very rarely."}, {"sub": "EN", "q": "Which two are Productive Skills?", "opts": ["Listening & Reading", "Speaking & Writing", "Reading & Writing", "Listening & Speaking"], "ans": 1, "exp": "Speaking and Writing are Productive (Active) skills."}, {"sub": "EVS", "q": "মিনামাটা (Minamata) রোগ কোন ধাতুর দূষণে হয়?", "opts": ["আর্সেনিক", "ক্যাডমিয়াম", "পারদ (Mercury)", "সীসা"], "ans": 2, "exp": "পারদ (Mercury) দূষণে মিনামাটা এবং ক্যাডমিয়াম দূষণে ইতাই-ইতাই রোগ হয়।"}, {"sub": "EVS", "q": "পশ্চিমবঙ্গের রাজ্য প্রাণী কোনটি?", "opts": ["রয়্যাল বেঙ্গল টাইগার", "মেছো বিড়াল", "একশৃঙ্গ গণ্ডার", "হরিণ"], "ans": 1, "exp": "মেছো বিড়াল (Fishing Cat) হলো পশ্চিমবঙ্গের রাজ্য প্রাণী।"}, {"sub": "EVS", "q": "খাদ্যশৃঙ্খলে ১০% সূত্র কে দিয়েছেন?", "opts": ["ডারউইন", "লিন্ডেম্যান", "ওডাম", "হেকেল"], "ans": 1, "exp": "লিন্ডেম্যান (Lindeman) শক্তির ১০% সূত্র দিয়েছেন।"}, {"sub": "EVS", "q": "ওজোন স্তর বায়ুমণ্ডলের কোন স্তরে অবস্থিত?", "opts": ["ট্রপোস্ফিয়ার", "স্ট্র্যাটোস্ফিয়ার", "মেসোস্ফিয়ার", "থার্মোস্ফিয়ার"], "ans": 1, "exp": "ওজোন স্তর স্ট্র্যাটোস্ফিয়ার (Stratosphere)-এ থাকে।"}, {"sub": "EVS", "q": "জলদাপাড়া জাতীয় উদ্যান কোন প্রাণীর জন্য বিখ্যাত?", "opts": ["সিংহ", "একশৃঙ্গ গণ্ডার", "হাতি", "চিতাবাঘ"], "ans": 1, "exp": "আলিপুরদুয়ারের জলদাপাড়া একশৃঙ্গ গণ্ডারের জন্য বিখ্যাত।"}, {"sub": "EVS", "q": "বিশ্ব পরিবেশ দিবস কবে পালিত হয়?", "opts": ["২২শে মার্চ", "২২শে এপ্রিল", "৫ই জুন", "১৬ই সেপ্টেম্বর"], "ans": 2, "exp": "৫ই জুন বিশ্ব পরিবেশ দিবস পালিত হয়।"}, {"sub": "EVS", "q": "ডেঙ্গু রোগ কোন মশার কামড়ে হয়?", "opts": ["অ্যানোফিলিস", "কিউলেক্স", "এডিস ইজিপ্টাই", "কোনোটিই নয়"], "ans": 2, "exp": "এডিস ইজিপ্টাই মশা ডেঙ্গু এবং স্ত্রী অ্যানোফিলিস মশা ম্যালেরিয়া ছড়ায়।"}, {"sub": "EVS", "q": "পশ্চিমবঙ্গের সর্বোচ্চ পর্বতশৃঙ্গের নাম কী?", "opts": ["কাঞ্চনজঙ্ঘা", "সান্দাকফু", "ফালুট", "টাইগার হিল"], "ans": 1, "exp": "সান্দাকফু (৩,৬৩৬ মিটার) পশ্চিমবঙ্গের সর্বোচ্চ শৃঙ্গ।"}, {"sub": "EVS", "q": "ভিটামিন C-এর অভাবে কোন রোগ হয়?", "opts": ["রাতকানা", "বেরিবেরি", "স্কার্ভি", "রিকেট"], "ans": 2, "exp": "ভিটামিন C-এর অভাবে স্কার্ভি (মাড়ি দিয়ে রক্ত পড়া) হয়।"}, {"sub": "EVS", "q": "বর্জ্য ব্যবস্থাপনায় 3R বলতে কী বোঝায়?", "opts": ["Read, Write, Run", "Reduce, Reuse, Recycle", "Rest, Relax, Repeat", "Rain, River, Root"], "ans": 1, "exp": "3R = Reduce, Reuse, Recycle।"}];
+    const DAYS_90 = [{"day": 1, "month": 1, "cdp": 0, "bn": 0, "en": 0, "math": 0, "evs": 0}, {"day": 2, "month": 1, "cdp": 1, "bn": 1, "en": 1, "math": 1, "evs": 1}, {"day": 3, "month": 1, "cdp": 2, "bn": 2, "en": 2, "math": 2, "evs": 2}, {"day": 4, "month": 1, "cdp": 3, "bn": 3, "en": 3, "math": 3, "evs": 3}, {"day": 5, "month": 1, "cdp": 4, "bn": 4, "en": 4, "math": 4, "evs": 4}, {"day": 6, "month": 1, "cdp": 5, "bn": 5, "en": 5, "math": 5, "evs": 5}, {"day": 7, "month": 1, "cdp": 6, "bn": 6, "en": 6, "math": 6, "evs": 6}, {"day": 8, "month": 1, "cdp": 7, "bn": 7, "en": 7, "math": 7, "evs": 7}, {"day": 9, "month": 1, "cdp": 8, "bn": 8, "en": 8, "math": 8, "evs": 8}, {"day": 10, "month": 1, "cdp": 9, "bn": 9, "en": 9, "math": 9, "evs": 9}, {"day": 11, "month": 1, "cdp": 10, "bn": 10, "en": 10, "math": 10, "evs": 10}, {"day": 12, "month": 1, "cdp": 11, "bn": 11, "en": 11, "math": 11, "evs": 11}, {"day": 13, "month": 1, "cdp": 12, "bn": 12, "en": 12, "math": 12, "evs": 12}, {"day": 14, "month": 1, "cdp": 13, "bn": 13, "en": 13, "math": 13, "evs": 13}, {"day": 15, "month": 1, "cdp": 14, "bn": 14, "en": 14, "math": 14, "evs": 14}, {"day": 16, "month": 1, "cdp": 15, "bn": 15, "en": 15, "math": 15, "evs": 15}, {"day": 17, "month": 1, "cdp": 16, "bn": 16, "en": 16, "math": 16, "evs": 16}, {"day": 18, "month": 1, "cdp": 17, "bn": 17, "en": 17, "math": 17, "evs": 17}, {"day": 19, "month": 1, "cdp": 18, "bn": 18, "en": 18, "math": 18, "evs": 18}, {"day": 20, "month": 1, "cdp": 19, "bn": 19, "en": 19, "math": 19, "evs": 19}, {"day": 21, "month": 1, "cdp": 20, "bn": 20, "en": 20, "math": 20, "evs": 20}, {"day": 22, "month": 1, "cdp": 21, "bn": 21, "en": 21, "math": 21, "evs": 21}, {"day": 23, "month": 1, "cdp": 22, "bn": 22, "en": 22, "math": 22, "evs": 22}, {"day": 24, "month": 1, "cdp": 23, "bn": 23, "en": 23, "math": 23, "evs": 23}, {"day": 25, "month": 1, "cdp": 24, "bn": 24, "en": 24, "math": 24, "evs": 24}, {"day": 26, "month": 1, "cdp": 0, "bn": 0, "en": 0, "math": 0, "evs": 0}, {"day": 27, "month": 1, "cdp": 1, "bn": 1, "en": 1, "math": 1, "evs": 1}, {"day": 28, "month": 1, "cdp": 2, "bn": 2, "en": 2, "math": 2, "evs": 2}, {"day": 29, "month": 1, "cdp": 3, "bn": 3, "en": 3, "math": 3, "evs": 3}, {"day": 30, "month": 1, "cdp": 4, "bn": 4, "en": 4, "math": 4, "evs": 4}, {"day": 31, "month": 2, "cdp": 5, "bn": 5, "en": 5, "math": 5, "evs": 5}, {"day": 32, "month": 2, "cdp": 6, "bn": 6, "en": 6, "math": 6, "evs": 6}, {"day": 33, "month": 2, "cdp": 7, "bn": 7, "en": 7, "math": 7, "evs": 7}, {"day": 34, "month": 2, "cdp": 8, "bn": 8, "en": 8, "math": 8, "evs": 8}, {"day": 35, "month": 2, "cdp": 9, "bn": 9, "en": 9, "math": 9, "evs": 9}, {"day": 36, "month": 2, "cdp": 10, "bn": 10, "en": 10, "math": 10, "evs": 10}, {"day": 37, "month": 2, "cdp": 11, "bn": 11, "en": 11, "math": 11, "evs": 11}, {"day": 38, "month": 2, "cdp": 12, "bn": 12, "en": 12, "math": 12, "evs": 12}, {"day": 39, "month": 2, "cdp": 13, "bn": 13, "en": 13, "math": 13, "evs": 13}, {"day": 40, "month": 2, "cdp": 14, "bn": 14, "en": 14, "math": 14, "evs": 14}, {"day": 41, "month": 2, "cdp": 15, "bn": 15, "en": 15, "math": 15, "evs": 15}, {"day": 42, "month": 2, "cdp": 16, "bn": 16, "en": 16, "math": 16, "evs": 16}, {"day": 43, "month": 2, "cdp": 17, "bn": 17, "en": 17, "math": 17, "evs": 17}, {"day": 44, "month": 2, "cdp": 18, "bn": 18, "en": 18, "math": 18, "evs": 18}, {"day": 45, "month": 2, "cdp": 19, "bn": 19, "en": 19, "math": 19, "evs": 19}, {"day": 46, "month": 2, "cdp": 20, "bn": 20, "en": 20, "math": 20, "evs": 20}, {"day": 47, "month": 2, "cdp": 21, "bn": 21, "en": 21, "math": 21, "evs": 21}, {"day": 48, "month": 2, "cdp": 22, "bn": 22, "en": 22, "math": 22, "evs": 22}, {"day": 49, "month": 2, "cdp": 23, "bn": 23, "en": 23, "math": 23, "evs": 23}, {"day": 50, "month": 2, "cdp": 24, "bn": 24, "en": 24, "math": 24, "evs": 24}, {"day": 51, "month": 2, "cdp": 0, "bn": 0, "en": 0, "math": 0, "evs": 0}, {"day": 52, "month": 2, "cdp": 1, "bn": 1, "en": 1, "math": 1, "evs": 1}, {"day": 53, "month": 2, "cdp": 2, "bn": 2, "en": 2, "math": 2, "evs": 2}, {"day": 54, "month": 2, "cdp": 3, "bn": 3, "en": 3, "math": 3, "evs": 3}, {"day": 55, "month": 2, "cdp": 4, "bn": 4, "en": 4, "math": 4, "evs": 4}, {"day": 56, "month": 2, "cdp": 5, "bn": 5, "en": 5, "math": 5, "evs": 5}, {"day": 57, "month": 2, "cdp": 6, "bn": 6, "en": 6, "math": 6, "evs": 6}, {"day": 58, "month": 2, "cdp": 7, "bn": 7, "en": 7, "math": 7, "evs": 7}, {"day": 59, "month": 2, "cdp": 8, "bn": 8, "en": 8, "math": 8, "evs": 8}, {"day": 60, "month": 2, "cdp": 9, "bn": 9, "en": 9, "math": 9, "evs": 9}, {"day": 61, "month": 3, "cdp": 10, "bn": 10, "en": 10, "math": 10, "evs": 10}, {"day": 62, "month": 3, "cdp": 11, "bn": 11, "en": 11, "math": 11, "evs": 11}, {"day": 63, "month": 3, "cdp": 12, "bn": 12, "en": 12, "math": 12, "evs": 12}, {"day": 64, "month": 3, "cdp": 13, "bn": 13, "en": 13, "math": 13, "evs": 13}, {"day": 65, "month": 3, "cdp": 14, "bn": 14, "en": 14, "math": 14, "evs": 14}, {"day": 66, "month": 3, "cdp": 15, "bn": 15, "en": 15, "math": 15, "evs": 15}, {"day": 67, "month": 3, "cdp": 16, "bn": 16, "en": 16, "math": 16, "evs": 16}, {"day": 68, "month": 3, "cdp": 17, "bn": 17, "en": 17, "math": 17, "evs": 17}, {"day": 69, "month": 3, "cdp": 18, "bn": 18, "en": 18, "math": 18, "evs": 18}, {"day": 70, "month": 3, "cdp": 19, "bn": 19, "en": 19, "math": 19, "evs": 19}, {"day": 71, "month": 3, "cdp": 20, "bn": 20, "en": 20, "math": 20, "evs": 20}, {"day": 72, "month": 3, "cdp": 21, "bn": 21, "en": 21, "math": 21, "evs": 21}, {"day": 73, "month": 3, "cdp": 22, "bn": 22, "en": 22, "math": 22, "evs": 22}, {"day": 74, "month": 3, "cdp": 23, "bn": 23, "en": 23, "math": 23, "evs": 23}, {"day": 75, "month": 3, "cdp": 24, "bn": 24, "en": 24, "math": 24, "evs": 24}, {"day": 76, "month": 3, "cdp": 0, "bn": 0, "en": 0, "math": 0, "evs": 0}, {"day": 77, "month": 3, "cdp": 1, "bn": 1, "en": 1, "math": 1, "evs": 1}, {"day": 78, "month": 3, "cdp": 2, "bn": 2, "en": 2, "math": 2, "evs": 2}, {"day": 79, "month": 3, "cdp": 3, "bn": 3, "en": 3, "math": 3, "evs": 3}, {"day": 80, "month": 3, "cdp": 4, "bn": 4, "en": 4, "math": 4, "evs": 4}, {"day": 81, "month": 3, "cdp": 5, "bn": 5, "en": 5, "math": 5, "evs": 5}, {"day": 82, "month": 3, "cdp": 6, "bn": 6, "en": 6, "math": 6, "evs": 6}, {"day": 83, "month": 3, "cdp": 7, "bn": 7, "en": 7, "math": 7, "evs": 7}, {"day": 84, "month": 3, "cdp": 8, "bn": 8, "en": 8, "math": 8, "evs": 8}, {"day": 85, "month": 3, "cdp": 9, "bn": 9, "en": 9, "math": 9, "evs": 9}, {"day": 86, "month": 3, "cdp": 10, "bn": 10, "en": 10, "math": 10, "evs": 10}, {"day": 87, "month": 3, "cdp": 11, "bn": 11, "en": 11, "math": 11, "evs": 11}, {"day": 88, "month": 3, "cdp": 12, "bn": 12, "en": 12, "math": 12, "evs": 12}, {"day": 89, "month": 3, "cdp": 13, "bn": 13, "en": 13, "math": 13, "evs": 13}, {"day": 90, "month": 3, "cdp": 14, "bn": 14, "en": 14, "math": 14, "evs": 14}];
 
     let state = {};
-    try { state = JSON.parse(localStorage.getItem("wb_tet_max_v1") || "{}"); } catch(e) { state = {}; }
-    state.unlockedDays = state.unlockedDays || [1, 2];
+    try { state = JSON.parse(localStorage.getItem("wb_tet_full_v2") || "{}"); } catch(e) { state = {}; }
+    state.unlockedDays = state.unlockedDays || [1];
     state.unlockedMedia = state.unlockedMedia || [];
     state.completedDays = state.completedDays || [];
     state.customMedia = state.customMedia || [];
@@ -504,11 +488,13 @@
     let currentDay = 1;
     let currentMonth = 1;
     let activeSubFilter = "MATH";
+    let subCurrentPage = 1;
+    const SUB_PER_PAGE = 5;
     let activeMediaFilter = "ALL";
     let pendingAdAction = null;
 
     function saveState() {
-      try { localStorage.setItem("wb_tet_max_v1", JSON.stringify(state)); } catch(e) {
+      try { localStorage.setItem("wb_tet_full_v2", JSON.stringify(state)); } catch(e) {
         alert("⚠️ ফোনের স্টোরেজ পূর্ণ! বড় PDF হলে Google Drive লিংক দিন।");
       }
       updateUI();
@@ -521,15 +507,14 @@
     function updateUI() {
       document.getElementById("topAdTitle").textContent = state.bannerTitle;
       document.getElementById("topAdBtn").href = state.adLink;
-      document.getElementById("midLibAdBtn").href = state.adLink;
-
       const done = state.completedDays.length;
       document.getElementById("dayProgressText").textContent = `${done} / 90 দিন সম্পন্ন`;
       document.getElementById("dayProgressFill").style.width = `${Math.round((done / 90) * 100)}%`;
     }
 
-    function triggerAdModal(icon, title, desc, onAfter) {
-      pendingAdAction = onAfter;
+    // Mandatory Ad Gate: Cancel does NOT proceed; ONLY clicking Ad button proceeds!
+    function requireAdToProceed(icon, title, desc, onProceed) {
+      pendingAdAction = onProceed;
       document.getElementById("adModalIcon").textContent = icon;
       document.getElementById("adModalTitle").textContent = title;
       document.getElementById("adModalDesc").textContent = desc;
@@ -546,7 +531,6 @@
       pendingAdAction = null;
     });
 
-    // WhatsApp User Demand / Suggestion to 8513876751
     document.getElementById("btnSendSuggestionWA").addEventListener("click", () => {
       const txt = document.getElementById("userSuggestionInput").value.trim();
       if (!txt) return alert("আপনার চাহিদা বা সাজেশনটি লিখুন!");
@@ -590,18 +574,11 @@
           <div class="qa-exp"><strong>💡 ব্যাখ্যা:</strong> ${cdp.exp}</div>
         </div>
         <div class="qa-card math-c">
-          <span class="qa-tag" style="background:#d97706;">🔢 গণিত (Details + Shortcut) • ${mt.topic}</span>
+          <span class="qa-tag" style="background:#d97706;">🔢 গণিত (বিস্তারিত নিয়ম + শর্টকাট) • ${mt.topic}</span>
           <div class="qa-q">প্রশ্ন: ${mt.q}</div>
           <div class="qa-a">✅ উত্তর: ${mt.a}</div>
-          <div class="qa-exp"><strong>📝 বিস্তারিত নিয়ম (Details Process):</strong><br/>${mt.process}</div>
+          <div class="qa-exp"><strong>📝 বিস্তারিত নিয়ম:</strong><br/>${mt.process}</div>
           <div class="math-shortcut">${mt.shortcut}</div>
-        </div>
-        <div class="ad-strip" style="margin:12px 0;">
-          <div style="flex:1;">
-            <span class="ad-badge">SPONSORED AD</span>
-            <div style="font-size:13px;font-weight:700;color:#92400e;">📚 WB Primary TET স্পেশাল গাইড ও ফ্রি অফার</div>
-          </div>
-          <a href="${state.adLink}" target="_blank" class="btn btn-yellow" style="padding:6px 10px;font-size:12px;">👉 দেখুন</a>
         </div>
         <div class="qa-card bn-c">
           <span class="qa-tag" style="background:#059669;">🇧🇩 বাংলা • ${bn.topic}</span>
@@ -621,14 +598,8 @@
           <div class="qa-a">✅ উত্তর: ${evs.a}</div>
           <div class="qa-exp"><strong>💡 ব্যাখ্যা:</strong> ${evs.exp}</div>
         </div>
-        <div class="ad-strip blue-ad" style="margin:12px 0;">
-          <div style="flex:1;">
-            <span class="ad-badge">BONUS OFFER</span>
-            <div style="font-size:13px;font-weight:700;color:#1e3a8a;">⚡ আজকের বোনাস কুইজ ও স্পন্সর ডিল চেক করুন</div>
-          </div>
-          <a href="${state.adLink}" target="_blank" class="btn btn-primary" style="width:auto;padding:6px 10px;font-size:12px;">👉 খুলুন</a>
-        </div>
       `;
+      window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     function openOrUnlockDay(targetDay) {
@@ -636,7 +607,7 @@
       if (state.unlockedDays.includes(targetDay)) {
         renderDay(targetDay);
       } else {
-        triggerAdModal("🔒", `Day ${targetDay} ফ্রি আনলক করুন`, `একটি ছোট বিজ্ঞাপন দেখে Day ${targetDay} সম্পূর্ণ ফ্রি আনলক করুন!`, () => {
+        requireAdToProceed("🔒", `Day ${targetDay} আনলক করুন`, `Day ${targetDay}-এর পড়া শুরু করতে নিচের বাটনে ক্লিক করে একটি ছোট বিজ্ঞাপন দেখুন।`, () => {
           if (!state.unlockedDays.includes(targetDay)) state.unlockedDays.push(targetDay);
           saveState();
           renderDay(targetDay);
@@ -658,8 +629,11 @@
         state.completedDays.push(currentDay);
         saveState();
       }
-      triggerAdModal("🎉", `Day ${currentDay} সম্পন্ন হয়েছে!`, "দারুণ! পরের দিনের প্রস্তুতিতে যেতে বিজ্ঞাপন দেখে Continue করুন।", () => {
-        openOrUnlockDay(Math.min(90, currentDay + 1));
+      const nextD = Math.min(90, currentDay + 1);
+      requireAdToProceed("🎉", `Day ${currentDay} সম্পন্ন হয়েছে!`, `এবার Day ${nextD}-এ এগিয়ে যেতে নিচের বাটনে ক্লিক করে বিজ্ঞাপন দেখুন।`, () => {
+        if (!state.unlockedDays.includes(nextD)) state.unlockedDays.push(nextD);
+        saveState();
+        renderDay(nextD);
       });
     });
 
@@ -671,47 +645,79 @@
       });
     });
 
-    // SUBJECT-WISE TAB (With In-Feed Ads after every 3 items for higher revenue)
+    // SUBJECT-WISE TAB WITH PAGINATION + MANDATORY AD GATE TO ADVANCE PAGES
+    function getSubArray() {
+      if (activeSubFilter === "MATH") return MATH_DATA;
+      if (activeSubFilter === "CDP") return CDP_DATA;
+      if (activeSubFilter === "BN") return BN_DATA;
+      if (activeSubFilter === "EN") return EN_DATA;
+      return EVS_DATA;
+    }
+
     function renderSubjectQa() {
       const box = document.getElementById("subjectQaList");
-      const adHtml = `<div class="ad-strip" style="margin:10px 0;"><div style="flex:1;"><span class="ad-badge">SPONSORED AD</span><div style="font-size:12px;font-weight:700;color:#92400e;">🎯 ফ্রি স্টাডি মেটেরিয়াল সাপোর্ট করতে এখানে ক্লিক করুন</div></div><a href="${state.adLink}" target="_blank" class="btn btn-yellow" style="padding:5px 10px;font-size:11px;">👉 দেখুন</a></div>`;
+      const arr = getSubArray();
+      const totalPages = Math.ceil(arr.length / SUB_PER_PAGE);
+      if (subCurrentPage > totalPages) subCurrentPage = totalPages;
+      if (subCurrentPage < 1) subCurrentPage = 1;
+
+      document.getElementById("subPageInfo").textContent = `পেজ ${subCurrentPage} / ${totalPages} (মোট ${arr.length}টি প্রশ্ন)`;
+
+      const startIdx = (subCurrentPage - 1) * SUB_PER_PAGE;
+      const slice = arr.slice(startIdx, startIdx + SUB_PER_PAGE);
 
       if (activeSubFilter === "MATH") {
-        box.innerHTML = MATH_DATA.map((mt, i) => `
+        box.innerHTML = slice.map((mt, i) => `
           <div class="qa-card math-c">
-            <span class="qa-tag" style="background:#d97706;">🔢 গণিত #${i+1} • ${mt.topic}</span>
+            <span class="qa-tag" style="background:#d97706;">🔢 গণিত #${startIdx + i + 1} • ${mt.topic}</span>
             <div class="qa-q">${mt.q}</div>
             <div class="qa-a">✅ উত্তর: ${mt.a}</div>
             <div class="qa-exp"><strong>📝 বিস্তারিত নিয়ম:</strong><br/>${mt.process}</div>
             <div class="math-shortcut">${mt.shortcut}</div>
           </div>
-          ${(i + 1) % 3 === 0 ? adHtml : ""}
         `).join("");
       } else {
-        const map = { CDP: [CDP_DATA, "cdp-c", "#7c3aed", "🧠 CDP"], BN: [BN_DATA, "bn-c", "#059669", "🇧🇩 বাংলা"], EN: [EN_DATA, "en-c", "#2563eb", "🇬🇧 English"], EVS: [EVS_DATA, "evs-c", "#0891b2", "🌿 EVS"] };
-        const [arr, cls, col, lbl] = map[activeSubFilter];
-        box.innerHTML = arr.map((it, i) => `
+        const meta = { CDP: ["cdp-c", "#7c3aed", "🧠 CDP"], BN: ["bn-c", "#059669", "🇧🇩 বাংলা"], EN: ["en-c", "#2563eb", "🇬🇧 English"], EVS: ["evs-c", "#0891b2", "🌿 EVS"] };
+        const [cls, col, lbl] = meta[activeSubFilter];
+        box.innerHTML = slice.map((it, i) => `
           <div class="qa-card ${cls}">
-            <span class="qa-tag" style="background:${col};">${lbl} #${i+1} • ${it.topic}</span>
+            <span class="qa-tag" style="background:${col};">${lbl} #${startIdx + i + 1} • ${it.topic}</span>
             <div class="qa-q">${it.q}</div>
             <div class="qa-a">✅ উত্তর: ${it.a}</div>
             <div class="qa-exp"><strong>💡 ব্যাখ্যা:</strong> ${it.exp}</div>
           </div>
-          ${(i + 1) % 3 === 0 ? adHtml : ""}
         `).join("");
       }
+      window.scrollTo({ top: 0, behavior: "smooth" });
     }
+
+    document.getElementById("btnSubPrevPage").addEventListener("click", () => {
+      if (subCurrentPage > 1) { subCurrentPage--; renderSubjectQa(); }
+    });
+
+    document.getElementById("btnSubNextPage").addEventListener("click", () => {
+      const totalPages = Math.ceil(getSubArray().length / SUB_PER_PAGE);
+      if (subCurrentPage < totalPages) {
+        requireAdToProceed("📖", `পেজ ${subCurrentPage + 1} খুলুন`, "পরবর্তী ৫টি গুরুত্বপূর্ণ প্রশ্নোত্তর পড়তে নিচের বাটনে ক্লিক করে বিজ্ঞাপন দেখুন।", () => {
+          subCurrentPage++;
+          renderSubjectQa();
+        });
+      } else {
+        alert("✅ এই বিষয়ের সব পেজ পড়া সম্পন্ন হয়েছে!");
+      }
+    });
 
     document.querySelectorAll("#subFilterPills .pill").forEach(btn => {
       btn.addEventListener("click", () => {
         document.querySelectorAll("#subFilterPills .pill").forEach(b => b.classList.remove("active"));
         btn.classList.add("active");
         activeSubFilter = btn.dataset.sub;
+        subCurrentPage = 1;
         renderSubjectQa();
       });
     });
 
-    // SPECIAL MEDIA LIBRARY (PDF + IMAGE + TEXT) WITH AD UNLOCK
+    // SPECIAL MEDIA LIBRARY (PDF + IMAGE + TEXT)
     function renderSpecialMedia() {
       const box = document.getElementById("specialMediaList");
       const all = getAllMedia();
@@ -726,7 +732,7 @@
         const isUnlocked = state.unlockedMedia.includes(item.id);
         let bodyHtml = "";
         if (!isUnlocked && (item.pdfData || item.imgData || item.driveLink)) {
-          bodyHtml = `<button class="btn btn-yellow" style="width:100%;margin-top:6px;" onclick="unlockMediaItem(${item.id})">🎬 ছোট বিজ্ঞাপন দেখে ফ্রি খুলুন</button>`;
+          bodyHtml = `<button class="btn btn-yellow" style="width:100%;margin-top:6px;" onclick="unlockMediaItem(${item.id})">🎬 বিজ্ঞাপন দেখে ফ্রি আনলক করুন</button>`;
         } else {
           let imgPart = item.imgData ? `<img src="${item.imgData}" class="media-thumb" onclick="openViewer(${item.id})" alt="Note Image" />` : "";
           let btns = `<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px;">`;
@@ -743,19 +749,12 @@
           btns += `</div>`;
           bodyHtml = `${imgPart}${item.text ? `<div class="qa-exp">${item.text}</div>` : ""}${btns}`;
         }
-
-        return `
-          <div class="media-card">
-            <span class="qa-tag">${item.sub} • ${item.type}</span>
-            <div class="qa-q">${item.title}</div>
-            ${bodyHtml}
-          </div>
-        `;
+        return `<div class="media-card"><span class="qa-tag">${item.sub} • ${item.type}</span><div class="qa-q">${item.title}</div>${bodyHtml}</div>`;
       }).join("");
     }
 
     function unlockMediaItem(id) {
-      triggerAdModal("📂", "স্পেশাল নোট আনলক করুন", "একটি ছোট বিজ্ঞাপন দেখে এই PDF/ছবিটি সম্পূর্ণ ফ্রি খুলুন!", () => {
+      requireAdToProceed("📂", "স্পেশাল নোট আনলক করুন", "এই PDF/ছবিটি ফ্রি খুলতে নিচের বাটনে ক্লিক করে বিজ্ঞাপন দেখুন।", () => {
         if (!state.unlockedMedia.includes(id)) state.unlockedMedia.push(id);
         saveState();
         renderSpecialMedia();
@@ -767,11 +766,8 @@
       if (!item) return;
       document.getElementById("viewerTitle").textContent = item.title;
       const body = document.getElementById("viewerBody");
-      if (item.imgData) {
-        body.innerHTML = `<img src="${item.imgData}" style="max-width:100%;max-height:100%;object-fit:contain;" />`;
-      } else if (item.pdfData) {
-        body.innerHTML = `<iframe src="${item.pdfData}" style="width:100%;height:100%;border:none;background:#fff;"></iframe>`;
-      }
+      if (item.imgData) body.innerHTML = `<img src="${item.imgData}" style="max-width:100%;max-height:100%;object-fit:contain;" />`;
+      else if (item.pdfData) body.innerHTML = `<iframe src="${item.pdfData}" style="width:100%;height:100%;border:none;background:#fff;"></iframe>`;
       document.getElementById("viewerModal").classList.add("open");
     }
 
@@ -789,65 +785,82 @@
       });
     });
 
-    // MOCK TEST
-    const mockBank = [
-      { sub: "CDP", q: "মাথা থেকে পায়ের দিকে শিশুর বিকাশকে কোন নীতি বলে?", opts: ["Proximodistal", "Cephalocaudal", "Spiral", "Random"], ans: 1 },
-      { sub: "CDP", q: "Revised Bloom's Taxonomy-এর সর্বোচ্চ স্তর কোনটি?", opts: ["Evaluate", "Analyze", "Create", "Apply"], ans: 2 },
-      { sub: "MATH", q: "প্রথম ৫০টি স্বাভাবিক সংখ্যার (1+2+...+50) যোগফল কত?", opts: ["1225", "1275", "1300", "2550"], ans: 1 },
-      { sub: "MATH", q: "চিনির দাম 25% বাড়লে খরচ একই রাখতে ব্যবহার কত % কমাতে হবে?", opts: ["25%", "20%", "15%", "30%"], ans: 1 },
-      { sub: "MATH", q: "A একটি কাজ 10 দিনে ও B 15 দিনে করলে দুজনে একসাথে কত দিনে করবে?", opts: ["5 দিনে", "6 দিনে", "8 দিনে", "12 দিনে"], ans: 1 },
-      { sub: "BN", q: "ভাষার চারটি দক্ষতার মধ্যে কোন দুটি গ্রহণমূলক (Receptive)?", opts: ["কথন ও লিখন", "শ্রবণ ও পঠন", "পঠন ও লিখন", "শ্রবণ ও কথন"], ans: 1 },
-      { sub: "BN", q: "'নাবিক' শব্দের সঠিক সন্ধিবিচ্ছেদ কোনটি?", opts: ["নৌ + ইক", "না + বিক", "নব + ইক", "নৌ + বিক"], ans: 0 },
-      { sub: "EN", q: "Who introduced 'Communicative Competence'?", opts: ["Skinner", "Dell Hymes", "Piaget", "Thorndike"], ans: 1 },
-      { sub: "EN", q: "He is fond ___ reading books.", opts: ["in", "at", "of", "on"], ans: 2 },
-      { sub: "EVS", q: "মিনামাটা (Minamata) রোগ কোন ধাতুর দূষণে হয়?", opts: ["আর্সেনিক", "ক্যাডমিয়াম", "পারদ (Mercury)", "সীসা"], ans: 2 }
-    ];
-
+    // MOCK TEST WITH FULL WRONG/RIGHT ANSWER REVIEW
     let activeQs = [];
     let mockIv = null;
 
     document.getElementById("btnStartMock").addEventListener("click", () => {
       const sub = document.getElementById("mockSubSelect").value;
-      activeQs = sub === "ALL" ? [...mockBank] : mockBank.filter(x => x.sub === sub);
+      activeQs = sub === "ALL" ? [...MOCK_BANK] : MOCK_BANK.filter(x => x.sub === sub);
       document.getElementById("mockSetupCard").style.display = "none";
-      document.getElementById("mockResultCard").style.display = "none";
+      document.getElementById("mockResultArea").style.display = "none";
       document.getElementById("mockActiveArea").style.display = "block";
+      document.getElementById("mockTitleLbl").textContent = `মক টেস্ট (${activeQs.length}টি প্রশ্ন)`;
+
       document.getElementById("mockQContainer").innerHTML = activeQs.map((q, i) => `
         <div class="qa-card">
           <div class="qa-q">${i+1}. [${q.sub}] ${q.q}</div>
-          ${q.opts.map((o, oi) => `<label style="display:block;padding:7px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:5px;cursor:pointer;"><input type="radio" name="mq_${i}" value="${oi}" /> ${o}</label>`).join("")}
+          ${q.opts.map((o, oi) => `<label style="display:block;padding:8px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:6px;cursor:pointer;background:#fff;"><input type="radio" name="mq_${i}" value="${oi}" style="width:auto;margin:0 8px 0 0;" />${o}</label>`).join("")}
         </div>
       `).join("");
+
       clearInterval(mockIv);
       let sec = activeQs.length * 60;
       mockIv = setInterval(() => {
         sec--;
         document.getElementById("mockTimerLbl").textContent = `${String(Math.floor(sec/60)).padStart(2,"0")}:${String(sec%60).padStart(2,"0")}`;
-        if (sec <= 0) { clearInterval(mockIv); showMockScore(); }
+        if (sec <= 0) { clearInterval(mockIv); showMockScoreAndReview(); }
       }, 1000);
     });
 
-    function showMockScore() {
+    function showMockScoreAndReview() {
       clearInterval(mockIv);
-      let sc = 0;
+      let rightCnt = 0, wrongCnt = 0, skipCnt = 0;
+      let reviewHtml = "";
+
       activeQs.forEach((q, i) => {
         const sel = document.querySelector(`input[name="mq_${i}"]:checked`);
-        if (sel && Number(sel.value) === q.ans) sc++;
+        const userAnsIdx = sel ? Number(sel.value) : -1;
+        const isCorrect = userAnsIdx === q.ans;
+
+        if (userAnsIdx === -1) skipCnt++;
+        else if (isCorrect) rightCnt++;
+        else wrongCnt++;
+
+        const cardCls = isCorrect ? "rev-right" : "rev-wrong";
+        const statusTxt = userAnsIdx === -1 ? "⚪ উত্তর দেননি" : (isCorrect ? "✅ সঠিক উত্তর" : "❌ ভুল উত্তর");
+        const userAnsTxt = userAnsIdx === -1 ? "কোনোটিই নির্বাচন করেননি" : q.opts[userAnsIdx];
+        const correctAnsTxt = q.opts[q.ans];
+
+        reviewHtml += `
+          <div class="qa-card ${cardCls}">
+            <span class="qa-tag" style="background:${isCorrect ? '#16a34a' : '#dc2626'};">${statusTxt} • ${q.sub}</span>
+            <div class="qa-q">${i+1}. ${q.q}</div>
+            <div style="font-size:13px;margin-bottom:4px;"><strong>আপনার উত্তর:</strong> <span style="color:${isCorrect ? '#15803d' : '#b91c1c'};font-weight:700;">${userAnsTxt}</span></div>
+            ${!isCorrect ? `<div style="font-size:14px;margin-bottom:6px;color:#15803d;font-weight:700;">✅ সঠিক উত্তর: ${correctAnsTxt}</div>` : ""}
+            <div class="qa-exp"><strong>💡 ব্যাখ্যা:</strong> ${q.exp}</div>
+          </div>
+        `;
       });
+
       document.getElementById("mockActiveArea").style.display = "none";
-      document.getElementById("mockResultCard").style.display = "block";
-      document.getElementById("mockScoreText").textContent = `আপনার স্কোর: ${sc} / ${activeQs.length}`;
+      document.getElementById("mockResultArea").style.display = "block";
+      document.getElementById("mockScoreText").textContent = `আপনার স্কোর: ${rightCnt} / ${activeQs.length}`;
+      document.getElementById("mockSummaryStats").textContent = `✅ সঠিক: ${rightCnt}টি  |  ❌ ভুল: ${wrongCnt}টি  |  ⚪ বাদ: ${skipCnt}টি`;
+      document.getElementById("mockReviewList").innerHTML = reviewHtml;
+      window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     document.getElementById("btnSubmitMock").addEventListener("click", () => {
-      triggerAdModal("🏆", "মক টেস্ট সাবমিট হয়েছে!", "আপনার ফলাফল দেখতে নিচের বাটনে চাপুন।", showMockScore);
+      requireAdToProceed("🏆", "মক টেস্টের ফলাফল ও সঠিক উত্তর দেখুন", "আপনার স্কোর এবং ভুল-সঠিক উত্তরের সম্পূর্ণ ব্যাখ্যা দেখতে নিচের বাটনে ক্লিক করে বিজ্ঞাপন দেখুন।", showMockScoreAndReview);
     });
+
     document.getElementById("btnRetakeMock").addEventListener("click", () => {
-      document.getElementById("mockResultCard").style.display = "none";
+      document.getElementById("mockResultArea").style.display = "none";
       document.getElementById("mockSetupCard").style.display = "block";
     });
 
-    // ADMIN STUDIO: PDF + IMAGE (AUTO-COMPRESSED) + TEXT UPLOAD & 1-CLICK SELF-BAKING EXPORT
+    // ADMIN STUDIO
     document.getElementById("btnOpenAdmin").addEventListener("click", () => {
       if (prompt("Admin PIN দিন:") === "1234") {
         document.getElementById("adminPanel").style.display = "block";
@@ -897,18 +910,14 @@
         alert("✅ সফলভাবে যুক্ত হয়েছে! সবার ফোনে পাঠাতে নিচে থেকে আপডেট করা index.html ডাউনলোড করুন।");
       }
 
-      if (imgFile) {
-        compressImageToDataUrl(imgFile, (dataUrl) => finalizeAdd("IMAGE", "", dataUrl));
-      } else if (pdfFile) {
+      if (imgFile) compressImageToDataUrl(imgFile, (dataUrl) => finalizeAdd("IMAGE", "", dataUrl));
+      else if (pdfFile) {
         if (pdfFile.size > 3 * 1024 * 1024) return alert("⚠️ PDF ৩ MB-এর বড়! Google Drive লিংক দিন।");
         const r = new FileReader();
         r.onload = (e) => finalizeAdd("PDF", e.target.result, "");
         r.readAsDataURL(pdfFile);
-      } else if (driveLink) {
-        finalizeAdd("PDF", "", "");
-      } else {
-        finalizeAdd("TEXT", "", "");
-      }
+      } else if (driveLink) finalizeAdd("PDF", "", "");
+      else finalizeAdd("TEXT", "", "");
     });
 
     document.getElementById("btnSaveAdmin").addEventListener("click", () => {
@@ -916,7 +925,7 @@
       state.bannerTitle = document.getElementById("adminBannerTitle").value.trim() || BAKED_SETTINGS.bannerTitle;
       state.waNum = document.getElementById("adminWaNum").value.trim() || BAKED_SETTINGS.waNum;
       saveState();
-      alert("✅ অ্যাড ও WhatsApp সেটিংস সেভ হয়েছে!");
+      alert("✅ সেটিংস সেভ হয়েছে!");
     });
 
     document.getElementById("btnExportUpdatedApp").addEventListener("click", () => {
@@ -941,11 +950,11 @@
       a.href = URL.createObjectURL(blob);
       a.download = "index.html";
       a.click();
-      alert("✅ আপডেট করা index.html ডাউনলোড হয়েছে! এবার GitHub-এ আপলোড করে Commit changes দিন।");
+      alert("✅ আপডেট করা index.html ডাউনলোড হয়েছে!");
     });
 
     document.getElementById("btnShareApp").addEventListener("click", () => {
-      const txt = `📚 WB Primary In-Service TET-এর ৯০ দিনের ১০০% ফ্রি প্রস্তুতি অ্যাপ!\n✅ ৫টি বিষয়ের সহজ প্রশ্নোত্তর ও ব্যাখ্যা\n✅ গণিতের বিস্তারিত নিয়ম ও Shortcut Rule\n✅ স্পেশাল PDF, নোটসের ছবি ও অনলাইন মক টেস্ট\n\nএখনই ওপেন করুন: ${window.location.href}`;
+      const txt = `📚 WB Primary In-Service TET-এর ৯০ দিনের ১০০% ফ্রি প্রস্তুতি অ্যাপ!\n✅ ১২৫+ প্রশ্নোত্তর, ব্যাখ্যা ও Math Shortcut\n✅ ৫০টি প্রশ্নের মক টেস্ট (ভুল ও সঠিক উত্তরের ব্যাখ্যাসহ)\n\nএখনই খুলুন: ${window.location.href}`;
       if (navigator.share) navigator.share({ title: "WB In-Service TET", text: txt }).catch(() => {});
       else window.open("https://wa.me/?text=" + encodeURIComponent(txt), "_blank");
     });
